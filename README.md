@@ -282,7 +282,7 @@ https://github.com/goldikolb/pflegebegutachtung_schulung, Lizenz CC BY 4.0
 ```
 
 **Nicht** unter dieser Lizenz stehen die fremden Dateien im Ordner `raw/`. Dazu gehören die Begutachtungs-Richtlinien, Berichte, Studien und Unterlagen des Medizinischen Dienstes.
-Für sie gelten die Rechte der jeweiligen Herausgeber. Die Schrift DM Sans steht unter der SIL Open Font License (`praesentation/assets/fonts/OFL.txt`).
+Für sie gelten die Rechte der jeweiligen Herausgeber. Das gilt auch für die drei Diagramme aus der WIdO-Studie in der Präsentation (`praesentation/assets/img/wido-abb*.png`, © WIdO 2026); sie sind dort als Zitat mit Quellenangabe eingebunden. Die Schrift DM Sans steht unter der SIL Open Font License (`praesentation/assets/fonts/OFL.txt`).
 
 ## Autor
 

@@ -54,3 +54,7 @@ Chronologisches Tagebuch. Jeder Eintrag beginnt mit `## [Datum] art | Titel` (ar
 ## [2026-12-08] praesentation | Neue PNOG-Folie zu § 14, Quelle umbenannt
 - Neue Folie 51 „Sechs Monate mit hoher Wahrscheinlichkeit“ (PNOG-RefE, Art. 1 Nr. 15, S. 31; Begründung S. 190); sgb-xi-14 um fremdanamnestische Angaben ergänzt.
 - Nicht öffentliche Lehrquelle heißt jetzt überall „Kursunterlage“ (Seite quelle-kursunterlage), identifizierende Angaben entfernt. PPTX neu gebaut (67 Folien).
+
+## [2026-12-08] praesentation | WIdO-Diagramme zu den Schwellenwerten
+- Drei neue PNOG-Folien nach „Höhere Schwellenwerte“: Abb. 2 (echte Punkteverteilung 2024, WIdO 2026, S. 9) mit 20,5 % aus Tab. 3, Abb. 3 (Zunahme 2017–2024, S. 10) und Abb. 4 (Simulation, S. 15) mit „bis zu doppelt so viele“ (S. 19).
+- Diagramme als Bildzitat aus dem PDF ausgeschnitten; README-Lizenzabschnitt ergänzt; Agenda PNOG jetzt 9 Folien. PPTX neu gebaut (70 Folien).
