@@ -2,7 +2,7 @@
 typ: konzept
 titel: Schwellenwert-Effekt – Häufungen an den Pflegegrad-Grenzen
 kurz: Was die WIdO-Studie 2026 zu Häufungen direkt über den Schwellenwerten und zu Widersprüchen knapp darunter zeigt – mit Zahlen und Folgen für die Beratung.
-stand: 2026-12-07
+stand: 2026-12-08
 quellen: [raw/studien/wido_pflegebegutachtung.pdf]
 tags: [widerspruch, schwellenwert, bunching, statistik, wido, pnog]
 pnog: ja
@@ -142,10 +142,55 @@ Was man an der Kurve noch sieht:
 
 Die Studie hat geprüft, ob die Häufung einfach aus der Rechenlogik entsteht. Dazu hat sie Gutachten simuliert. Die Simulation nutzt die echten Verteilungen der Modulpunkte und die echten Zusammenhänge zwischen den Modulen (WIdO 2026, S. 12). Siehe [[korrelationen-der-module]].
 
+### Die Frage hinter der Simulation
+
+Liegen so viele Gutachten knapp über der Schwelle, weil das Instrument so rechnet? Denkbar wäre: Durch die Gewichtung und das 1,25er-Raster kommen manche Gesamtpunktzahlen von selbst häufiger heraus. Dann wäre die Häufung „mechanisch“ und hätte mit dem Verhalten von Menschen nichts zu tun. Genau das prüft die Simulation (WIdO 2026, S. 12, Methodik Schritt 2).
+
+### So funktioniert die Simulation
+
+> [!example] Einfach erklärt
+> Der Computer „würfelt“ sehr viele künstliche Gutachten. Echte Menschen gibt es dabei nicht. Die Würfel sind aber an echte Daten angepasst. Am Ende wird ganz normal mit der gesetzlichen Gewichtung gerechnet. Dann vergleicht man: Sieht die gewürfelte Verteilung aus wie die echte?
+
+| Schritt | Was passiert | Beleg |
+|---|---|---|
+| 1. Rohpunkte erzeugen | Für jedes künstliche Gutachten werden ungewichtete Modulpunkte (Rohpunkte) erzeugt. | WIdO 2026, S. 12 |
+| 2. An echte Daten anpassen | Jedes Modul bekommt seine Rohpunkte so häufig, wie sie in den echten Gutachten von AOK-Versicherten 2024 vorkommen. | WIdO 2026, S. 12 |
+| 3. Zusammenhänge übernehmen | Module, die zusammenhängen, hängen auch in der Simulation zusammen. Beispiel: Wer in Modul 4 (Selbstversorgung) stark eingeschränkt ist, ist es oft auch in Modul 1 (Mobilität). Die Korrelationen wurden an die echten Werte angepasst. | WIdO 2026, S. 12; Abb. 6, S. 24 |
+| 4. Gewichten und zählen | Die Rohpunkte werden mit dem gesetzlichen Verfahren in gewichtete Gesamtpunkte umgerechnet. Das ergibt die simulierte Verteilung (Abb. 4). | WIdO 2026, S. 12 und S. 15 |
+| 5. Vergleichen | Simulierte und echte Verteilung werden Punktwert für Punktwert verglichen (Abb. 5). Die Differenz gilt als der Teil, der auf Anreize und Verhalten zurückgeht. | WIdO 2026, S. 12 und S. 15 |
+
+Die simulierte Verteilung ist eine „kontrafaktische“ Verteilung. Das heißt: So sähe es aus, wenn niemand auf die Schwellen reagieren würde (WIdO 2026, S. 12).
+
+### Warum die Simulation trotzdem aussagekräftig ist
+
+Ein naheliegender Einwand: Die Simulation beruht auf echten Daten, und die sind ja schon verschoben. Die Studie antwortet so (WIdO 2026, S. 14):
+
+- Die Verschiebungen betreffen meist nur ein bis zwei Punkte in **einem** Modul.
+- Welches Modul das ist, wechselt von Gutachten zu Gutachten.
+- Darum verändern sie die Häufigkeit der Modulpunkte und die Zusammenhänge zwischen den Modulen kaum, selbst bei Millionen Fällen. Sie werden erst in der Gesamtpunktzahl direkt an der Schwelle sichtbar.
+
+Auch ein Selektionseffekt (wer einen Antrag stellt, hat schon Einschränkungen) erklärt die Spitzen nicht. Er kann die ganze Verteilung verschieben, aber keine Häufung an ganz bestimmten Punktwerten erzeugen (WIdO 2026, S. 14).
+
+### Wie gut passt die Simulation?
+
+Die Studie hat geprüft, ob die künstlichen Gutachten realistisch sind (WIdO 2026, S. 14 und Anhang S. 23):
+
+- Verglichen wurden die Verteilung der Modulpunkte, die Zusammenhänge zwischen den Modulen und die Kombinationen von Modulpunkten, die zu einem bestimmten Punktwert führen.
+- Die 15 häufigsten Kombinationen (für „kein Pflegegrad“ und PG 1 bis 3) stimmen weitgehend überein: zwischen Simulation, AOK-Daten und einer weiteren Studie (Nolting et al. 2026).
+- Der mittlere Modellfehler ist klein (MAE 0,36 ungewichtet, 0,27 nach Fallzahlen gewichtet; Werte unter 0,2 bis 0,5 gelten als kleiner Fehler).
+- Grenze: Seltene Kombinationen bildet die Simulation weniger gut ab. Für die Frage nach der Häufung an den Schwellen ist das laut Studie nicht entscheidend.
+
+### Was die Simulation ergibt
+
 - Ergebnis: In der Simulation wäre „kaum Bunching zu erwarten“ (WIdO 2026, S. 14).
 - In den echten Daten liegen direkt vor der Schwelle systematisch weniger Fälle und direkt danach deutlich mehr als in der Simulation (WIdO 2026, S. 14).
 - Die tatsächliche Zahl der Personen direkt über den Schwellen ist „bis zu doppelt so groß“ wie erwartet (WIdO 2026, S. 19).
 - Die Abweichungen liegen in einem Bereich von ein bis zwei Modulpunkten um die Schwelle. Dort genügt oft eine kleine Änderung in einem einzigen Modul für den höheren Pflegegrad (WIdO 2026, S. 14).
+
+> [!warning] Was die Simulation nicht zeigt
+> Die Simulation zeigt nur: Am Rechenweg liegt es nicht. **Warum** sich die Fälle an den Schwellen häufen, zeigt sie nicht. Die Studie nennt mögliche Gründe, weist aber keinen nach (WIdO 2026, S. 19). Siehe den nächsten Abschnitt.
+
+Die Studie nutzt neben der Simulation zwei weitere Vergleiche, um den Umfang zu schätzen: eine statistische Schätzung der „Überschussmasse“ an den Schwellen (Excess-Mass-Schätzung) und die Verteilung von 2017 als Vergleichsjahr mit wenig Erfahrung im neuen System (WIdO 2026, S. 12–13).
 
 Abbildung 5 zeigt die Abweichung je Punktwert. Aus der Abbildung abgelesen: Bei 12,5 Punkten liegen die echten Daten ca. 2 Prozentpunkte über der Simulation, bei 11,25 Punkten ca. 2 Prozentpunkte darunter (WIdO 2026, S. 15, Abb. 5; Werte aus Abbildung nicht sicher lesbar).
 

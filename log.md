@@ -58,3 +58,6 @@ Chronologisches Tagebuch. Jeder Eintrag beginnt mit `## [Datum] art | Titel` (ar
 ## [2026-12-08] praesentation | WIdO-Diagramme zu den Schwellenwerten
 - Drei neue PNOG-Folien nach „Höhere Schwellenwerte“: Abb. 2 (echte Punkteverteilung 2024, WIdO 2026, S. 9) mit 20,5 % aus Tab. 3, Abb. 3 (Zunahme 2017–2024, S. 10) und Abb. 4 (Simulation, S. 15) mit „bis zu doppelt so viele“ (S. 19).
 - Diagramme als Bildzitat aus dem PDF ausgeschnitten; README-Lizenzabschnitt ergänzt; Agenda PNOG jetzt 9 Folien. PPTX neu gebaut (70 Folien).
+
+## [2026-12-08] ingest | WIdO-Simulation im Wiki erklärt
+- schwellenwert-effekt, Befund 4: Frage hinter der Simulation, Ablauf in fünf Schritten, Einwand „echte Daten sind schon verschoben“, Qualitätsprüfung (Anhang S. 23) und Grenzen ergänzt (WIdO 2026, S. 12–15, 19, 23).
