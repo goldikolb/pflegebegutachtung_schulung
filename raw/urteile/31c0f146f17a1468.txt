@@ -1,0 +1,533 @@
+Bundessozialgericht | 2024-09-05 | Urteil | B 3 P 9/22 R
+Quellenstatus: Offene Zweitquelle
+Quellen:
+https://de.openlegaldata.io/case/bsg-2024-09-05-b-3-p-922-r
+
+--- Entscheidungstext ---
+
+(Soziale Pflegeversicherung - pflegebedürftiger Mensch mit Behinderung in besonderer
+            Wohnform der Eingliederungshilfe - Begrenzung der Höhe der Pauschalleistung auch für
+            Selbstzahler - Verfassungsmäßigkeit)
+Tenor
+Die Revision wird zurückgewiesen.
+Kosten sind auch im Revisionsverfahren nicht zu erstatten.
+Tatbestand
+1
+Im Streit steht der Anspruch auf Pflegegeld nach
+§ 37 SGB XI
+anstelle der Leistung
+                  nach
+§ 43a SGB XI
+.
+2
+Der 1951 geborene, nach dem Pflegegrad 3 pflegebedürftige Kläger ist bei der beklagten
+                  Pflegekasse pflegeversichert und daneben beihilfeberechtigt (je zur Hälfte). Er ist
+                  von Geburt an geistig behindert und lebt seit 1998 in einer Lebensgemeinschaft, die
+                  Menschen mit Behinderungen neben Wohnraumüberlassung Leistungen der Eingliederungshilfe
+                  erbringt. Der Kläger bewohnt dort auf vertraglicher Grundlage ein Einzelzimmer und
+                  nimmt Leistungen ua der Pflege und Betreuung in Anspruch. Er ist in die Hilfebedarfsgruppe
+                  3 eingestuft. Den Leistungen und den Entgelten hierfür liegen nach dem vom Kläger
+                  mit der Lebensgemeinschaft abgeschlossenen Wohn- und Betreuungsvertrag die Leistungs-
+                  und Vergütungsvereinbarung der Lebensgemeinschaft mit dem Träger der Eingliederungshilfe
+                  sowie der Bayerische Rahmenvertrag für teilstationäre und stationäre Leistungen zugrunde.
+                  Die Kosten seiner Versorgung in der Lebensgemeinschaft trägt der Kläger selbst. Eine
+                  Kostenübernahme durch den Träger der Eingliederungshilfe hat dieser mit Blick auf
+                  das zu berücksichtigende Einkommen und Vermögen des Klägers abgelehnt.
+3
+Zum 1.1.2020 beantragte der Kläger die Zahlung von Pflegegeld nach dem Pflegegrad
+                  3 anstelle der ihm bislang gezahlten geringeren Pauschalleistung nach
+§ 43a SGB XI
+(jeweils hälftig neben dem Beihilfeanspruch). Die Beklagte lehnte einen Anspruch auf
+                  Pflegegeld ab und zahlte weiterhin die Leistung nach
+§ 43a SGB XI
+an den Kläger, der
+                  in einer Räumlichkeit nach
+§ 71 Abs 4 Nr 3 SGB XI
+lebe (“besondere Wohnform“) und
+                  bei dem deshalb keine häusliche Pflege vorliege
+(Bescheid vom 20.5.2020; Widerspruchsbescheid vom 20.10.2020)
+.
+4
+Das SG hat die Klage abgewiesen
+(Gerichtsbescheid vom 30.7.2021)
+und das LSG die Berufung zurückgewiesen
+(Urteil vom 22.9.2022)
+: Auf Pflegegeld bestehe nur bei häuslicher Pflege Anspruch. Diese liege nicht vor,
+                  wenn Pflegebedürftige in einer Räumlichkeit nach
+§ 71 Abs 4 Nr 3 SGB XI
+gepflegt würden.
+                  Die Lebensgemeinschaft, in der der Kläger lebe, Leistungen der Eingliederungshilfe
+                  in Anspruch nehme und gepflegt werde, sei bis 31.12.2019 als vollstationäre Einrichtung
+                  der Eingliederungshilfe zu qualifizieren gewesen und ab 1.1.2020 als Räumlichkeit
+                  nach
+§ 71 Abs 4 Nr 3 SGB XI
+anzusehen, nachdem sich mit dem Rechtswechsel im Eingliederungshilferecht
+                  Änderungen in ihrem Leistungsangebot nicht ergeben hätten. Statt des begehrten Pflegegelds
+                  habe der Kläger weiterhin Anspruch auf die Leistung nach
+§ 43a SGB XI
+, der nicht entgegenstehe,
+                  dass der Träger der Eingliederungshilfe eine Leistungsbewilligung abgelehnt habe,
+                  sondern er die ihm auf vertraglicher Grundlage erbrachten Eingliederungshilfeleistungen
+                  der Lebensgemeinschaft selbst zahle. Verfassungsrecht werde durch den Ausschluss vom
+                  Pflegegeld nicht verletzt.
+5
+Mit seiner vom LSG zugelassenen Revision rügt der Kläger die Verletzung von §§ 36,
+                  37 iVm
+§ 71 SGB XI
+. Diese Vorschriften seien seit dem 1.1.2020 so zu interpretieren,
+                  dass der pflegebedürftige Kläger in Räumlichkeiten einer Einrichtung der Eingliederungshilfe
+                  über eine eigene Häuslichkeit verfüge. Hilfsweise erstrebt der Kläger die Aussetzung
+                  des Verfahrens zur Einholung der Entscheidung des BVerfG, ob der Leistungsausschluss
+                  vom Pflegegeld für Menschen mit Behinderungen, die ihnen erbrachte Leistungen einer
+                  Einrichtung der Eingliederungshilfe selbst zahlen, verfassungswidrig ist.
+6
+Der Kläger beantragt,
+das Urteil des Bayerischen Landessozialgerichts vom 22. September 2022 und den Gerichtsbescheid
+                           des Sozialgerichts Nürnberg vom 30. Juli 2021 aufzuheben sowie den Bescheid der Beklagten
+                           vom 20. Mai 2020 in Gestalt des Widerspruchsbescheids vom 20. Oktober 2020 zu ändern
+                           und die Beklagte zu verurteilen, ihm ab 1. Januar 2020 hälftiges Pflegegeld nach dem
+                           Pflegegrad 3 oder höhere Leistungen nach dem SGB XI bis zur Höhe des hälftigen Pflegegelds
+                           nach Pflegegrad 3 unter Anrechnung der gezahlten hälftigen Pauschale nach
+§ 43a SGB
+XI zu zahlen,
+hilfsweise,
+das Verfahren nach
+Art 100 Abs 1 GG
+auszusetzen und die Entscheidung des Bundesverfassungsgerichts
+                           einzuholen, ob der Leistungsausschluss vom Pflegegeld für Menschen mit Behinderungen,
+                           die ihnen erbrachte Leistungen einer Einrichtung der Eingliederungshilfe selbst zahlen,
+                           nach § 36 Abs 4 Satz 1 Halbsatz 2 in Verbindung mit
+§ 43a SGB XI
+wegen einer Verletzung
+                           von
+Art 2 Abs 1 GG
+und
+Art 3 GG
+verfassungswidrig ist.
+7
+Die Beklagte verteidigt die angegriffene Entscheidung und beantragt,
+die Revision zurückzuweisen.
+Entscheidungsgründe
+8
+Die Revision des Klägers ist unbegründet
+(
+§ 170 Abs 1 Satz 1 SGG
+)
+. Er hat weder Anspruch auf Pflegegeld noch sonst auf höhere Leistungen nach dem SGB
+                  XI bis zur Höhe des Pflegegelds nach dem Pflegegrad 3. Anspruch hat er auf die Pauschalleistung
+                  nach
+§ 43a SGB XI
+.
+9
+1. Streitgegenstand des Revisionsverfahrens sind neben den vorinstanzlichen Entscheidungen
+                  die bezeichneten Bescheide der Beklagten, soweit dadurch das vom Kläger begehrte Pflegegeld
+                  nach dem Pflegegrad 3 abgelehnt worden ist. Der Sache nach begehrt er entweder dieses
+                  Pflegegeld oder sonst höhere Leistungen nach dem SGB XI bis zur Höhe des Pflegegelds
+                  nach Pflegegrad 3 (jeweils hälftig).
+10
+In zeitlicher Hinsicht ist Streitgegenstand der zutreffend erhobenen kombinierten
+                  Anfechtungs- und Leistungsklage
+(
+§ 54 Abs 1 Satz 1, Abs 4 SGG
+)
+auf die - wie hier - teilweise Ablehnung der begehrten Pflegeleistungen grundsätzlich
+                  die gesamte Spanne zwischen der erstmaligen Geltendmachung des Anspruchs bis zur letzten
+                  mündlichen Verhandlung vor dem Tatsachengericht
+(vgl BSG vom 17.2.2022 -
+B 3 P 6/20 R
+- SozR 4-3300 § 140 Nr 1 RdNr 10)
+, hier also der Zeitraum vom 1.1.2020 bis 22.9.2022.
+11
+2. Pflegebedürftige der Pflegegrade 2 bis 5 haben bei häuslicher Pflege Anspruch auf
+                  häusliche Pflegehilfe als Sachleistung und können anstelle der häuslichen Pflegehilfe
+                  ein Pflegegeld beantragen
+(§ 36 Abs 1 Satz 1,
+§ 37 Abs 1 Satz 1 SGB XI
+)
+. Häusliche Pflegehilfe und damit an deren Stelle Pflegegeld sind auch zulässig, wenn
+                  Pflegebedürftige nicht in ihrem eigenen Haushalt gepflegt werden; sie sind nicht zulässig,
+                  wenn Pflegebedürftige in einer stationären Pflegeeinrichtung oder in einer Einrichtung
+                  oder in Räumlichkeiten iS des
+§ 71 Abs 4 SGB XI
+gepflegt werden
+(
+§ 36 Abs 4 Satz 1 SGB XI
+idF des PSG III vom 23.12.2016, BGBl I 3191)
+. Räumlichkeiten iS von
+§ 71 Abs 4 Nr 3 SGB XI
+(idF des PpSG vom 11.12.2018, BGBl I 2394)
+sind solche, in denen der Zweck des Wohnens von Menschen mit Behinderungen und der
+                  Erbringung von Leistungen der Eingliederungshilfe für diese im Vordergrund steht
+(a)
+, auf deren Überlassung das Wohn- und Betreuungsvertragsgesetz (WBVG) Anwendung findet
+(b)
+und in denen der Umfang der Gesamtversorgung der dort wohnenden Menschen mit Behinderungen
+                  durch Leistungserbringer regelmäßig einen Umfang erreicht, der weitgehend der Versorgung
+                  in einer vollstationären Einrichtung entspricht
+(c)
+.
+12
+Inhaltlich erfahren die in § 71 Abs 4 Nr 3 Buchst c SGB XI in der ab 1.1.2020 geltenden
+                  Fassung genannten Merkmale und Kriterien eine Konkretisierung durch die auf
+§ 71 Abs
+                  5 SGB XI
+gestützten Richtlinien des GKV-Spitzenverbands vom 11.11.2019 (im Folgenden:
+                  Richtlinien). Soweit sich diese innerhalb des durch Gesetz und Verfassung vorgegebenen
+                  Rahmens halten, woran der Senat hier keinen Zweifel hat, sind sie als Konkretisierung
+                  des Gesetzes zur Vermeidung von Ungleichbehandlung zu beachten
+(vgl zu Richtlinien nach
+§ 17 Abs 1 SGB XI
+BSG vom 22.2.2024 -
+B 3 P 1/22 R
+- vorgesehen
+                     für BSGE und SozR, RdNr 18 ff)
+. Der Umfang einer Gesamtversorgung, der weitgehend der Versorgung in einer vollstationären
+                  Einrichtung entspricht, wird danach erreicht, wenn ein Leistungserbringer Unterkunft
+                  und Verpflegung, Leistungen der Eingliederungshilfe, die räumliche und sächliche Ausstattung
+                  sowie ggf allgemeine Pflegeleistungen zur Verfügung stellt
+(Ziff 3 Abs 1 der Richtlinien)
+. Maßgebend für das Vorliegen des Umfangs einer Gesamtversorgung, der weitgehend der
+                  Versorgung in einer vollstationären Einrichtung entspricht, ist nicht die tatsächliche
+                  Inanspruchnahme, sondern das zwischen dem Leistungsberechtigten und Leistungserbringer
+                  vertraglich verpflichtende Vorhalten und Vergüten eines entsprechenden Leistungsangebots,
+                  das im Bedarfsfall in Anspruch genommen werden kann
+(Ziff 3 Abs 7 der Richtlinien)
+.
+13
+3. Nach der auf seinen mit Verfahrensrügen nicht angegriffenen Feststellungen beruhenden
+                  Würdigung des LSG lebt der pflegebedürftige Kläger in einer solchen "besonderen Wohnform"
+                  der Eingliederungshilfe und werden ihm dort Leistungen der Eingliederungshilfe einschließlich
+                  Pflegeleistungen erbracht.
+14
+Nach den Feststellungen des LSG und den von ihm in Bezug genommenen Feststellungen
+                  des SG
+(vgl zu deren Einbeziehung durch das Revisionsgericht BSG vom 17.11.2005 - B 11a/11
+                     AL 69/04 R -
+BSGE 95, 232
+= SozR 4-4300 § 144 Nr 11, RdNr 14)
+findet das WBVG Anwendung, weil sich die Lebensgemeinschaft in dem Wohn- und Betreuungsvertrag
+                  vom 30.6.2010, angepasst durch Vertrag vom 10.12.2019 zum 1.1.2020, dazu verpflichtet
+                  hat, dem Kläger Wohnraum zu überlassen und selbst Pflege- und Betreuungsleistungen
+                  zu erbringen, die der Bewältigung eines durch Behinderung bedingten Hilfebedarfs dienen.
+                  Sie stellt ihm Wohnraum (Einzelzimmer im Haus "S.", Gemeinschaftsräume einschließlich
+                  deren Reinigung bzw Unterstützung des Klägers hierbei) und Verpflegung, Angebote und
+                  Maßnahmen der Begleitung, Assistenz, Hilfe, Förderung oder Pflege sowie die Bereitstellung
+                  betriebsnotwendiger Anlagen zur Verfügung (Anlage 0 § 3 des Vertrags: "Leistungen
+                  der Dorfgemeinschaft M."). Die Unterbringung und Versorgung der in den Räumlichkeiten
+                  der Lebensgemeinschaft wohnenden Menschen mit Behinderungen erfolgt ausweislich der
+                  mit dem Träger der Eingliederungshilfe geschlossenen Leistungsvereinbarung nach §§
+                  123 ff SGB IX grundsätzlich ganztägig an 365 Tagen pro Jahr, wobei der Zweck des Wohnens
+                  von Menschen mit Behinderungen und der Erbringung von Leistungen der Eingliederungshilfe
+                  für diese iS von § 71 Abs 4 Nr 3 Buchst a SGB XI im Vordergrund steht; die Kostentragung
+                  für die Leistungen der Pflege und Betreuung durch den Kläger folgt der Vergütungsvereinbarung
+                  nach
+§§ 123 ff SGB IX in Übereinstimmung mit § 15 Abs 3 WBVG
+. Schließlich hat sich
+                  nach den Feststellungen des LSG zum Stichtag der Einführung des Bundesteilhabegesetzes
+                  (BTHG) am 1.1.2020 an dem geschuldeten Leistungsangebot der Lebensgemeinschaft nichts
+                  geändert, sodass die auch vom Gesetzgeber des PSG III in den Materialien zum Ausdruck
+                  kommende
+(vgl BT-Drucks 18/9518 S 72)
+Annahme greift, dass eine Einrichtung, die am 31.12.2019 als vollstationäre Einrichtung
+                  der Hilfe für behinderte Menschen nach § 43a iVm
+§ 71 Abs 4 SGB XI
+aF anerkannt gewesen
+                  ist, zum 1.1.2020 eine Räumlichkeit nach
+§ 71 Abs 4 Nr 3 SGB XI
+ist
+(Ziff 3 Abs 1 der Richtlinien)
+. Die hierauf gestützte Würdigung des LSG, dass damit der Umfang der Gesamtversorgung
+                  der in der Lebensgemeinschaft wohnenden Menschen mit Behinderungen durch den Leistungserbringer
+                  regelmäßig einen Umfang erreicht, der weitgehend der Versorgung in einer vollstationären
+                  Einrichtung entspricht, ist revisionsrechtlich nicht zu beanstanden.
+15
+Ein Anspruch auf Pflegegeld ist danach mangels häuslicher Pflege ausgeschlossen. Insbesondere
+                  steht dem nicht entgegen, dass der Kläger die ihm erbrachten Leistungen der Eingliederungshilfe
+                  selbst zahlt. Der Begriff der Räumlichkeit in
+§ 71 Abs 4 Nr 3 SGB XI
+knüpft allein
+                  an den Ort an, an dem gepflegt wird, nicht aber daran, wer die Kosten der Eingliederungshilfeleistungen
+                  trägt.
+16
+4. Anspruch hat der Kläger auf die Leistung nach
+§ 43a SGB XI
+, die ihm von der Beklagten
+                  auch bewilligt und gezahlt worden ist (hälftig neben dem Beihilfeanspruch).
+17
+a) Nach
+§ 43a SGB XI
+in der ab 1.1.2020 geltenden Fassung des PSG III übernimmt die
+                  Pflegekasse für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären
+                  Einrichtung iS des
+§ 71 Abs 4 Nr 1 SGB XI
+, in der die Teilhabe am Arbeitsleben, an
+                  Bildung oder die soziale Teilhabe, die schulische Ausbildung oder die Erziehung von
+                  Menschen mit Behinderungen im Vordergrund des Einrichtungszwecks stehen, zur Abgeltung
+                  der in
+§ 43 Abs 2 SGB XI
+genannten Aufwendungen 15 Prozent der nach Teil 2 Kapitel
+                  8 des SGB IX vereinbarten Vergütung
+(Satz 1)
+. Die Aufwendungen der Pflegekasse dürfen im Einzelfall je Kalendermonat 266 Euro
+                  nicht überschreiten
+(Satz 2)
+. Die Sätze 1 und 2 gelten auch für Pflegebedürftige der Pflegegrade 2 bis 5 in Räumlichkeiten
+                  iS des
+§ 71 Abs 4 Nr 3 SGB XI
+, die Leistungen der Eingliederungshilfe für Menschen
+                  mit Behinderungen nach Teil 2 des SGB IX erhalten
+(Satz 3)
+.
+18
+Die Leistung nach
+§ 43a SGB XI
+für Pflegebedürftige der Pflegegrade 2 bis 5 in Räumlichkeiten
+                  im Sinne des
+§ 71 Abs 4 Nr 3 SGB XI
+, die Leistungen der Eingliederungshilfe erhalten,
+                  ist eine pflegegradunabhängige pauschale Beteiligung der Pflegekasse an pflegebedingten
+                  Aufwendungen in Höhe von maximal 266 Euro im Monat. Nach der Rechtsprechung des Senats
+                  ist sie ein Individualanspruch der Versicherten auf Beteiligung der Pflegekassen an
+                  den Pflegekosten in Einrichtungen der Eingliederungshilfe in begrenztem Umfang
+(vgl BSG vom 11.11.2021 -
+B 3 P 2/20 R
+-
+BSGE 133, 141
+= SozR 4-3300 § 43a Nr 2,
+                     RdNr 19).
+Nach ihrer Konzeption ist diese Leistung ein finanzieller Ausgleich dafür, dass auch
+                  in den "besonderen Wohnformen" der Eingliederungshilfe Leistungen der Pflegeversicherung
+                  grundsätzlich nicht erbracht werden, sondern Pflegeleistungen auf gesetzlicher Grundlage
+                  Bestandteil der Fachleistungen der Eingliederungshilfe sind
+(
+§ 13 Abs 3 Satz 3 Halbsatz 2 SGB XI
+und
+§ 103 Abs 1 Satz 1 SGB IX
+, jeweils idF des
+                     BTHG vom 23.12.2016, BGBl I 3234).
+19
+b) Soweit die Eingliederungshilfe nach dem Prinzip der Leistungen aus einer Hand als
+                  integralen Bestandteil "auch die Pflegeleistungen in der Einrichtung" umfasst, kann
+                  das nur als Verpflichtung der Träger der Eingliederungshilfe verstanden werden, im
+                  Außenverhältnis zu den Leistungsberechtigten in deren Interesse auch die im begrenzten
+                  Umfang des
+§ 43a SGB XI
+mit den Mitteln der Pflegeversicherung zu finanzierende Pflege
+                  sicherzustellen
+(vgl näher BSG vom 11.11.2021 -
+B 3 P 2/20 R
+-
+BSGE 133, 141
+= SozR 4-3300 § 43a Nr
+                     2, RdNr 13 ff mwN)
+; dies ist in den Leistungsvereinbarungen zwischen dem Einrichtungsträger und dem
+                  Träger der Eingliederungshilfe zu berücksichtigen
+(vgl dazu Fuchs in DVfR, Fachbeitrag A5-2023, 1, 6)
+.
+20
+c) Dem Individualanspruch des Klägers auf die Leistung nach
+§ 43a SGB XI
+steht nicht
+                  entgegen, dass der Träger der Eingliederungshilfe zwar seinen Anspruch auf Eingliederungshilfe
+                  für grundsätzlich gegeben gehalten, eine Kostenübernahme aber wegen zu berücksichtigenden
+                  Einkommens und Vermögens abgelehnt hat, und der Kläger die vom Leistungserbringer
+                  erhaltenen Leistungen einschließlich Pflegeleistungen, die ihm auf vertraglicher Grundlage
+                  erbracht werden, daher vollständig selbst zahlt.
+21
+Auch Selbstzahler erhalten iS des
+§ 43a Satz 3 SGB XI
+Leistungen der Eingliederungshilfe.
+                  Sie haben dem Grunde nach einen Rechtsanspruch auf diese Leistungen, wie sich aus
+§ 99 Abs 1 SGB IX
+ergibt
+(vgl Wehrhahn in jurisPK-SGB IX, 4. Aufl 2023, § 99 RdNr 13, Stand 30.4.2024)
+. Danach erhalten Leistungen der Eingliederungshilfe Menschen mit Behinderungen iS
+                  von
+§ 2 Abs 1 Satz 1 und 2 SGB IX
+, die wesentlich in der gleichberechtigten Teilhabe
+                  an der Gesellschaft eingeschränkt sind (wesentliche Behinderung) oder von einer solchen
+                  wesentlichen Behinderung bedroht sind, wenn und solange nach der Besonderheit des
+                  Einzelfalls Aussicht besteht, dass die Aufgabe der Eingliederungshilfe nach
+§ 90 SGB
+IX erfüllt werden kann. Nach
+§ 92 SGB IX
+sowie den Regelungen des Kapitels 9 des SGB
+                  IX, denen die Einzelheiten der Beitragsbemessung zu entnehmen sind
+(vgl Frerichs in Hauck/Noftz,
+§ 92 SGB IX
+RdNr 11, Stand März 2024)
+, ist zu den Leistungen der Eingliederungshilfe ein Beitrag aus Einkommen und Vermögen
+                  aufzubringen.
+22
+Danach sind auch Vermögende wie der Kläger, der die Kosten der Leistungen der Eingliederungshilfe
+                  in voller Höhe selbst zahlt, nicht vom Erhalt dieser Leistungen ausgeschlossen, sondern
+                  nur von deren Kostenübernahme. Entsprechend richten sich die zwischen dem Kläger und
+                  der Lebensgemeinschaft in dem Wohn- und Betreuungsvertrag vereinbarten Inhalte der
+                  Eingliederungshilfe sowie die damit verbundene Vergütung - in gleicher Weise wie bei
+                  anderen Leistungsberechtigten - nach den Vereinbarungen zwischen der Lebensgemeinschaft
+                  als Leistungserbringer und dem Bezirk M als Träger der Eingliederungshilfe. Der Kläger
+                  zahlt selbst für die ihm auf vertraglicher Grundlage erbrachten Leistungen der Eingliederungshilfe,
+                  die als integralen Bestandteil - entsprechend
+§ 13 Abs 3 Satz 3 Halbsatz 2 SGB XI
+und
+§ 103 Abs 1 Satz 1 SGB IX
+- auch Pflegeleistungen umfassen; hierfür erhält er
+                  - anstelle des Einrichtungsträgers oder des Trägers der Eingliederungshilfe - den
+                  pauschalen, der Höhe nach gesetzlich begrenzten Ausgleich von der Pflegekasse unmittelbar.
+23
+d) Ergänzend zu dem pauschalen Individualanspruch nach
+§ 43a SGB XI
+steht dem Kläger
+                  ein Anspruch auf ungekürztes Pflegegeld anteilig für die Tage zu, an denen er sich
+                  nicht in der Räumlichkeit aufhält, sondern in einer häuslichen Umgebung, und er dort
+                  gepflegt und betreut wird
+,
+wobei die Tage der An- und Abreise als volle Tage der häuslichen Pflege gelten
+(
+§ 37 Abs 2 SGB XI
+,
+§ 38 Satz 5 SGB XI
+,
+§ 43a Satz 4 SGB XI
+)
+.
+24
+5. Der pflegegradunabhängige Anspruch nach
+§ 43a SGB XI
+ist auch für den Kläger als
+                  Selbstzahler seiner Eingliederungshilfeleistungen auf 266 Euro im Monat begrenzt.
+                  Die Begrenzung der Höhe der Pauschalleistung für pflegebedürftige Menschen mit Behinderungen
+                  in "besonderen Wohnformen" der Eingliederungshilfe gegen die Pflegekasse begegnet
+                  auch für Selbstzahler der Eingliederungshilfeleistungen keinen verfassungsrechtlichen
+                  Bedenken.
+25
+a) Der Gesetzgeber hat bei sozialpolitischen Entscheidungen auf dem Gebiet des Sozialversicherungsrechts
+                  grundsätzlich eine besonders weite Gestaltungsfreiheit, die nur einer eingeschränkten
+                  verfassungsrechtlichen Kontrolle unterliegt. Sozialpolitische Entscheidungen des Gesetzgebers
+                  sind hinzunehmen, solange seine Erwägungen weder offensichtlich fehlsam noch mit der
+                  Wertordnung des GG unvereinbar sind. Der Gleichheitssatz verbietet nur eine Verteilung
+                  von Leistungen nach unsachlichen Gesichtspunkten
+(vgl letztens nur BVerfG  vom 20.3.2023 -
+1 BvR 172/22
+, juris RdNr 7 mwN aus
+                     der Rechtsprechung des BVerfG; vgl zur Differenzierung der Leistungshöhe zwischen
+                     Pflegesachleistung und Pflegegeld bereits BVerfG  vom 26.3.2014 -
+1 BvR 1133/12
+-
+NZS 2014, 414
+, juris RdNr 17 ff)
+.
+26
+b) Es verstößt danach nicht gegen den allgemeinen Gleichheitssatz des
+Art 3 Abs 1
+                  GG
+, Leistungen für Pflegebedürftige in Räumlichkeiten der Eingliederungshilfe anders
+                  auszugestalten als bei häuslicher Pflege oder Pflege in stationären Pflegeeinrichtungen,
+                  weil die Differenzierung der Art der Leistungen der Pflegeversicherung nach dem Ort
+                  der Pflegeleistungen angesichts der je nach Ort unterschiedlichen Strukturen der Sicherstellung
+                  der Pflege kein unsachlicher Gesichtspunkt ist.
+§ 43a SGB XI
+weicht auch nicht von
+                  den allgemeinen Regelungsstrukturen der Pflegeversicherung - insbesondere Ortsbezogenheit
+                  und keine vollständige Bedarfsdeckung auch bei pflegegradabhängigen Leistungen - ab.
+                  Bezogen auf unterschiedliche Pflegeversicherungsleistungen in einer zugelassenen Pflegeeinrichtung
+                  und einer Einrichtung der Behindertenhilfe hat der Senat bereits darauf verwiesen,
+                  dass der Gesetzgeber mit der Regelung des
+§ 43a SGB XI
+- wegen der in einer Behinderteneinrichtung
+                  im Vordergrund stehenden Maßnahmen, die der Integration des Behinderten in die Gesellschaft
+                  dienen und nicht in die Zuständigkeit der Pflegeversicherung fallender Kosten hierfür
+                  - eine sachlich gerechtfertigte Differenzierung vorgenommen hat
+(BSG vom 26.4.2001 -
+B 3 P 11/00 R
+- SozR 3-1100 Art 3 Nr 169, juris RdNr 24)
+. Dies zeigt auch die Entstehungsgeschichte des
+§ 43a SGB XI
+(vgl hierzu letztens BSG vom 11.11.2021 -
+B 3 P 2/20 R
+-
+BSGE 133, 141
+= SozR 4-3300
+                     § 43a Nr 2, RdNr 16 mwN)
+und dessen weitere Entwicklung, nach der die Regelung ein Baustein eines in sich schlüssigen
+                  Regelungskomplexes und Leistungssystems ist
+(vgl dazu Fuchs in DVfR, Fachbeitrag A5-2023, 1, 8 ff)
+. In diesem ist es verfassungsrechtlich auch nicht geboten, hinsichtlich der Höhe
+                  der Leistung zwischen Menschen mit Behinderungen, die ihnen erbrachte Leistungen der
+                  Eingliederungshilfe selbst zahlen, und denen, deren Kosten hierfür vom Träger der
+                  Eingliederungshilfe übernommen werden, zu differenzieren.
+27
+Es begründet zudem keinen Gleichheitsverstoß durch das Pflegeversicherungsrecht, dass
+                  das Eingliederungshilferecht seit 1.1.2020 mit der Konzentration auf das Prinzip der
+                  Personenzentrierung von der Differenzierungslogik nach dem Ort der Leistungserbringung
+                  abgewichen ist
+(vgl dazu Bieback in Grube/Wahrendorf/Flint, SGB XII, 8. Aufl 2024,
+§ 90 SGB IX
+RdNr
+                     12)
+; normativ wird für die Leistungen der Pflegeversicherung weiterhin an den Ort angeknüpft,
+                  an dem die Pflegeleistungen erbracht werden
+.
+Auch unter Berücksichtigung der neuen Struktur der Eingliederungshilfe nach dem BTHG
+                  und ihrer Erbringung in "Räumlichkeiten" ("besondere Wohnformen") hat der Gesetzgeber
+                  mit der Anknüpfung an die vormalige Gesetzeslage
+(vgl BT-Drucks 18/9522 S 278)
+daran festgehalten, dass Pflegeleistungen integraler Bestandteil der Eingliederungshilfe
+                  sind, an deren Kosten sich die Pflegeversicherung in begrenztem Umfang beteiligt.
+                  Die Änderung des
+§ 71 Abs 4 Nr 3 SGB XI
+zielte darauf ab, "die gleichen Rechtswirkungen
+                  wie bisher zu erzielen"
+(BT-Drucks 18/9518 S 72).
+28
+Strengere Maßstäbe ergeben sich vorliegend nicht aus dem besonderen Gleichheitssatz
+                  in
+Art 3 Abs 3 Satz 2 GG
+bzw dem Diskriminierungsverbot des Art 5 Abs 2 UN-BRK
+(vgl zur Bedeutung und Wirkung der Vorschriften der UN-Behindertenkonvention BSG vom
+                     6.3.2012 -
+B 1 KR 10/11 R
+-
+BSGE 110, 194
+= SozR 4-1100 Art 3 Nr 69, RdNr 16 ff)
+. Die Abgrenzungsregelungen zwischen Pflegeversicherung und Eingliederungshilfe knüpfen
+                  schon nicht benachteiligend an eine Behinderung an, sondern an die Leistungs- und
+                  Finanzierungsverantwortung verschiedener Leistungsträger im gegliederten Sozialleistungssystem.
+29
+c) Die diesen Regelungen zugrunde liegenden Typisierungen und Pauschalierungen werden
+                  - auch mit Blick auf Freiheitsgrundrechte - verfassungswidrig nicht dadurch, dass
+                  pflegebedürftige Personen in Räumlichkeiten nach
+§ 71 Abs 4 Nr 3 SGB XI
+Leistungen
+                  der Eingliederungshilfe vom Leistungserbringer iS des
+§ 43a SGB XI
+"erhalten", diese
+                  wegen zu berücksichtigenden Einkommens und Vermögens aber selbst zahlen, der Träger
+                  der Eingliederungshilfe also keine Kosten übernimmt. Dies gebietet verfassungsrechtlich
+                  weder, dass Selbstzahler statt des Anspruchs auf die Leistung nach
+§ 43a SGB XI
+Anspruch
+                  auf Pflegegeld haben müssten, obwohl sie nicht iS des SGB XI im häuslichen Umfeld
+                  gepflegt werden, noch dass die Leistung nach
+§ 43a SGB XI
+für Selbstzahler von Leistungen
+                  der Eingliederungshilfe einschließlich Pflegeleistungen auf die Höhe des pflegegradabhängigen
+                  Pflegegelds angehoben werden müsste. Dennoch mögliche höhere Leistungen der Pflegeversicherung
+                  für diese Personengruppe vorzusehen, kommt allein dem Gesetzgeber zu.
+30
+d) Soweit der Kläger auch eine Verletzung des
+Art 2 Abs 1 GG
+geltend macht, kommt
+                  ein verfassungsrechtlich rechtfertigungsbedürftiger Eingriff in dessen Schutzbereich
+                  hier schon deshalb nicht in Betracht, weil der Kläger die Einrichtung, in der er lebt,
+                  selbst ausgewählt hat
+(vgl für hiervon abweichende Konstellationen
+§ 103 Abs 1 Satz 2 SGB IX
+und zur Kritik
+                     hieran noch nach der Rechtslage bis 31.12.2019 Welti, Sozialrecht aktuell 2012, 189,
+                     195 ff).
+31
+Die Kostenentscheidung beruht auf
+§ 193 SGG
+.
+Volltext anzeigen

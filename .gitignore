@@ -1,0 +1,11 @@
+# Nicht öffentlich: Originaldokumente
+raw/secret
+raw/dummy_gutachten
+
+# Persönliche Einstellungen und Systemdateien
+/.obsidian
+.DS_Store
+~$*
+node_modules/
+.claude/settings.local.json
+raw/privat

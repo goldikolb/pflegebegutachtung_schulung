@@ -1,0 +1,173 @@
+/* Gestaltung nach design/DESIGN-minimax.md – neutral, schwarz/weiß, Akzentfarben je Block */
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: normal;
+}
+
+:root {
+  --ink: #0a0a0a;
+  --charcoal: #222222;
+  --slate: #45515e;
+  --steel: #5f5f5f;
+  --stone: #8e8e93;
+  --muted: #a8aab2;
+  --canvas: #ffffff;
+  --surface: #f7f8fa;
+  --surface-soft: #f2f3f5;
+  --hairline: #e5e7eb;
+  --coral: #ff5530;
+  --magenta: #ea5ec1;
+  --blue: #1456f0;
+  --blue-200: #bfdbfe;
+  --purple: #a855f7;
+  --success: #1ba673;
+  --accent: var(--ink);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #111; overflow: hidden; }
+body { font-family: "DM Sans", system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+
+/* Bühne: Folien werden in 1920 × 1080 gebaut und passend skaliert */
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+.slide {
+  position: absolute; inset: 0; background: var(--canvas);
+  padding: 96px 128px 120px; display: none; flex-direction: column;
+}
+.slide.active { display: flex; }
+.slide > aside.notes { display: none; }
+
+/* Blockfarben (Identität je Block) */
+.b-start   { --accent: var(--ink); }
+.b-grund   { --accent: var(--blue); }
+.b-formen  { --accent: var(--purple); }
+.b-ueber   { --accent: var(--success); }
+.b-gutacht { --accent: var(--purple); }
+.b-widerspruch { --accent: var(--coral); }
+.b-pnog    { --accent: var(--magenta); }
+.b-kinder  { --accent: var(--blue); }
+.b-brain   { --accent: var(--ink); }
+
+/* Kopf- und Fußzeile */
+.slide .footer {
+  position: absolute; left: 128px; right: 128px; bottom: 44px;
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
+  font-size: 20px; color: var(--stone);
+}
+.pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px solid var(--hairline); border-radius: 9999px; padding: 8px 20px;
+  font-size: 20px; font-weight: 600; color: var(--charcoal); background: var(--canvas);
+}
+.pill .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.source { font-size: 20px; color: var(--steel); flex: 1; text-align: right; }
+.source::before { content: "Quelle: "; font-weight: 600; color: var(--charcoal); }
+.num { font-variant-numeric: tabular-nums; min-width: 48px; text-align: right; }
+
+/* Typografie (für Beamer hochskaliert) */
+.kicker { font-size: 24px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; }
+h1.hero { font-size: 120px; font-weight: 600; line-height: 1.05; letter-spacing: -4px; }
+h1 { font-size: 72px; font-weight: 600; line-height: 1.1; letter-spacing: -2px; margin-bottom: 48px; }
+h2 { font-size: 44px; font-weight: 600; line-height: 1.2; letter-spacing: -1px; }
+h3 { font-size: 34px; font-weight: 600; line-height: 1.25; }
+p, li { font-size: 34px; line-height: 1.4; color: var(--charcoal); }
+.lead { font-size: 40px; line-height: 1.35; color: var(--slate); max-width: 1400px; }
+.small { font-size: 26px; color: var(--steel); }
+.muted { color: var(--stone); }
+strong { font-weight: 700; color: var(--ink); }
+.accent { color: var(--accent); }
+
+/* Bausteine */
+.grow { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.row { display: flex; gap: 32px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+
+.card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 16px; padding: 40px; }
+.card h3 { margin-bottom: 16px; }
+.card p { font-size: 28px; color: var(--slate); }
+.card-color { border-radius: 32px; padding: 44px; color: #fff; }
+.card-color h3, .card-color p, .card-color strong { color: #fff; }
+.card-color h3 { margin-bottom: 16px; }
+.card-color p { font-size: 28px; opacity: 0.95; }
+.bg-coral { background: var(--coral); }
+.bg-magenta { background: var(--magenta); }
+.bg-blue { background: var(--blue); }
+.bg-purple { background: var(--purple); }
+.bg-ink { background: var(--ink); }
+.bg-success { background: var(--success); }
+
+.tag { display: inline-block; border-radius: 9999px; padding: 6px 18px; font-size: 22px; font-weight: 600; background: var(--canvas); color: var(--ink); margin-bottom: 20px; }
+.tag.dark { background: var(--ink); color: #fff; }
+.tag.line { background: transparent; border: 2px solid currentColor; }
+
+.bignum { font-size: 120px; font-weight: 600; letter-spacing: -3px; line-height: 1; }
+.icon { display: block; width: 72px; height: 72px; margin-bottom: 24px; }
+.card-color .icon { stroke: #fff; }
+.icon { stroke: var(--ink); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.callout {
+  margin-top: 40px; border-radius: 9999px; background: var(--ink); color: #fff;
+  font-size: 30px; font-weight: 600; padding: 22px 40px; align-self: flex-start;
+}
+
+/* Ablauf (Flussdiagramm in Pills) */
+.flow { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.flow .step { border: 2px solid var(--ink); border-radius: 9999px; padding: 18px 32px; font-size: 30px; font-weight: 600; background: #fff; }
+.flow .step.fill { background: var(--accent); border-color: var(--accent); color: #fff; }
+.flow .arrow { font-size: 36px; color: var(--stone); }
+.flow .sub { display: block; font-size: 22px; font-weight: 500; color: var(--steel); }
+.flow .step.fill .sub { color: #fff; opacity: 0.85; }
+
+/* Zeitstrahl */
+.timeline { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0; position: relative; margin-top: 40px; }
+.timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 30px; height: 4px; background: var(--hairline); }
+.timeline .t { position: relative; padding-right: 32px; }
+.timeline .t .d { width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 700; position: relative; }
+.timeline .t .d.hollow { background: #fff; border: 4px solid var(--accent); color: var(--accent); }
+.timeline .t h3 { margin-top: 28px; font-size: 32px; }
+.timeline .t p { font-size: 26px; color: var(--steel); margin-top: 8px; }
+
+/* Listen ohne Aufzählungszeichen */
+ul.clean { list-style: none; display: flex; flex-direction: column; gap: 24px; }
+ul.clean li { padding-left: 48px; position: relative; }
+ul.clean li::before { content: ""; position: absolute; left: 0; top: 18px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); }
+ul.clean li.no::before { background: none; border: 3px solid var(--stone); }
+
+/* Navigation und Übersicht */
+#progress { position: fixed; left: 0; bottom: 0; height: 4px; background: #fff; opacity: 0.6; transition: width .2s; z-index: 5; }
+#overview {
+  position: fixed; inset: 0; background: rgba(10,10,10,0.94); display: none; overflow: auto; z-index: 10;
+  padding: 48px; font-family: "DM Sans", sans-serif;
+}
+#overview.open { display: block; }
+#overview h2 { color: #fff; font-size: 28px; margin-bottom: 8px; }
+#overview .hint { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
+#overview .block { margin-bottom: 28px; }
+#overview .block h3 { color: var(--muted); font-size: 15px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; }
+#overview .items { display: flex; flex-wrap: wrap; gap: 8px; }
+#overview button {
+  font: inherit; font-size: 15px; color: #fff; background: #222; border: 1px solid #333; border-radius: 9999px;
+  padding: 8px 16px; cursor: pointer;
+}
+#overview button.current { background: #fff; color: #000; }
+#overview button .n { color: var(--muted); margin-right: 6px; }
+#notes {
+  position: fixed; left: 0; right: 0; bottom: 0; max-height: 40vh; overflow: auto; z-index: 8; display: none;
+  background: #fffbe6; border-top: 2px solid #e5c100; padding: 20px 32px; font-size: 18px; line-height: 1.5;
+}
+#notes.open { display: block; }
+#notes li { font-size: 18px; margin-left: 20px; }
+#notes p { font-size: 18px; }
+#help { position: fixed; right: 16px; top: 12px; color: #777; font: 13px "DM Sans", sans-serif; z-index: 4; }
+
+@media print {
+  html, body { background: #fff; overflow: visible; height: auto; }
+  #stage { position: static; transform: none !important; width: auto; height: auto; }
+  .slide { display: flex !important; position: relative; width: 1920px; height: 1080px; page-break-after: always; }
+  #progress, #overview, #notes, #help { display: none !important; }
+  @page { size: 1920px 1080px; margin: 0; }
+}

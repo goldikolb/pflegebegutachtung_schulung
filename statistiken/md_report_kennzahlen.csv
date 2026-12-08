@@ -1,0 +1,42 @@
+kennzahl;wert_datenjahr_2024_prozent;wert_datenjahr_2025_prozent;quelle
+Antragsart ambulant: Erstgutachten;47,9;47,3;MD-Report 2025 und 2026, je S. 8
+Antragsart ambulant: Hoeherstufungsgutachten;40,2;40,0;MD-Report 2025 und 2026, je S. 8
+Antragsart ambulant: Sonstige;11,8;12,7;MD-Report 2025 und 2026, je S. 8 (Abbildung)
+Antragsart stationaer: Erstgutachten;12,3;11,3;MD-Report 2025 und 2026, je S. 8
+Antragsart stationaer: Hoeherstufungsgutachten;81,3;81,9;MD-Report 2025 und 2026, je S. 8
+Antragsart stationaer: Sonstige;6,4;6,8;MD-Report 2025 und 2026, je S. 8 (Abbildung)
+Beantragte Leistung: Pflegegeld;57,4;59,6;MD-Report 2025 und 2026, je S. 9
+Beantragte Leistung: ambulante Sachleistungen;11,6;11,2;MD-Report 2025 und 2026, je S. 9
+Beantragte Leistung: Kombinationsleistungen;20,4;19,3;MD-Report 2025 und 2026, je S. 9
+Beantragte Leistung: vollstationaer;10,2;9,4;MD-Report 2025 und 2026, je S. 9
+Beantragte Leistung: sonstige;0,5;0,4;MD-Report 2025 und 2026, je S. 9
+Hoeherstufungsantrag: hoeherer Pflegegrad;73,4;69,0;MD-Report 2025 und 2026, je S. 13
+Hoeherstufungsantrag: gleicher Pflegegrad;25,7;30,0;MD-Report 2025 und 2026, je S. 13
+Hoeherstufungsantrag: niedrigerer Pflegegrad;0,9;1,0;MD-Report 2025 und 2026, je S. 13
+Mindestens eine Empfehlung: alle Begutachtungen;62,8;64,0;MD-Report 2025 und 2026, je S. 19
+Mindestens eine Empfehlung: Erstbegutachtungen;82,7;82,3;MD-Report 2025 und 2026, je S. 19
+Heilmittelempfehlung: alle Begutachtungen;48,8;47,7;MD-Report 2025 und 2026, je S. 20 (Abbildung)
+Heilmittelempfehlung: Erstbegutachtungen;62,8;59,4;MD-Report 2025 und 2026, je S. 20 (Abbildung)
+Heilmittel: Physiotherapie;39,2;37,5;MD-Report 2025 und 2026, je S. 20
+Heilmittel: Ergotherapie;34,8;34,0;MD-Report 2025 und 2026, je S. 20
+Heilmittel: Stimm-, Sprech-, Sprach- und Schlucktherapie;1,3;1,3;MD-Report 2025 und 2026, je S. 20 (Abbildung)
+Heilmittel: andere therapeutische Massnahmen;11,6;10,8;MD-Report 2025 und 2026, je S. 20 (Abbildung)
+Rehabilitationsempfehlung: alle Begutachtungen;3,4;3,7;MD-Report 2025 und 2026, je S. 21
+Rehabilitationsempfehlung: Erstbegutachtungen;5,6;5,9;MD-Report 2025 und 2026, je S. 21
+Reha-Art: geriatrische Rehabilitation;62,0;64,1;MD-Report 2025 und 2026, je S. 21
+Reha-Art: indikationsspezifische Rehabilitation;38,0;35,9;MD-Report 2025 und 2026, je S. 21 (Abbildung)
+Hilfsmittelempfehlung: alle Begutachtungen;25,0;25,8;MD-Report 2025 und 2026, je S. 22 (Abbildung)
+Hilfsmittelempfehlung: Erstbegutachtungen;43,0;43,6;MD-Report 2025 und 2026, je S. 22
+Hilfsmittel bei Erstbegutachtung: Gehhilfen;17,5;18,3;MD-Report 2025 und 2026, je S. 22 (Abbildung)
+Hilfsmittel bei Erstbegutachtung: Bade- und Duschhilfen;13,5;25,8;MD-Report 2025 und 2026, je S. 22 (Abbildung; 2025: Text nennt 'ueber 14 Prozent', Abbildung 25,8 - Widerspruch in der Quelle)
+Hilfsmittel bei Erstbegutachtung: Pflegehilfsmittel zur selbststaendigeren Lebensfuehrung/Mobilitaet;7,7;8,0;MD-Report 2025 und 2026, je S. 22 (Abbildung)
+Hilfsmittel bei Erstbegutachtung: Toilettenhilfen;7,5;7,6;MD-Report 2025 und 2026, je S. 22 (Abbildung)
+Hilfsmittel bei Erstbegutachtung: Kranken- und Behindertenfahrzeuge;3,0;;MD-Report 2025 und 2026, je S. 22 (Abbildung; 2025 nicht unter den fuenf haeufigsten)
+Hilfsmittel bei Erstbegutachtung: Adaptionshilfen;;6,0;MD-Report 2025 und 2026, je S. 22 (Abbildung; 2024 nicht unter den fuenf haeufigsten)
+Weitere Empfehlungen: praeventive Massnahmen;19,6;19,1;MD-Report 2025 und 2026, je S. 23
+Weitere Empfehlungen: Verbesserung/Veraenderung der pflegerischen Situation;17,4;18,3;MD-Report 2025 und 2026, je S. 23
+Weitere Empfehlungen: wohnumfeldverbessernde Massnahmen;4,7;4,7;MD-Report 2025 und 2026, je S. 23 (Abbildung)
+Weitere Empfehlungen: verhaltensbezogene Primaerpraevention (§ 20 Abs. 4 Nr. 1 SGB V);4,0;4,4;MD-Report 2025 und 2026, je S. 23 (Abbildung)
+Weitere Empfehlungen: edukative Massnahmen;1,1;0,9;MD-Report 2025 und 2026, je S. 23 (Abbildung)
+Versichertenbefragung Gesamtzufriedenheit: Hausbesuch;86,5;86,1;MD-Report 2025 und 2026, je S. 31 (Abbildung)
+Versichertenbefragung Gesamtzufriedenheit: Telefoninterview;83,6;83,9;MD-Report 2025 und 2026, je S. 31 (Abbildung)

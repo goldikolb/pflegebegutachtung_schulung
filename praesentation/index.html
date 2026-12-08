@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pflegebegutachtung – und wie baue ich mir ein Second Brain?</title>
+<link rel="stylesheet" href="assets/deck.css">
+<style>
+  /* Folienspezifisch */
+  .weights { display: flex; height: 200px; border-radius: 24px; overflow: hidden; margin-top: 16px; }
+  .weights > div { display: flex; flex-direction: column; justify-content: center; padding: 0 24px; border-right: 4px solid #fff; color: var(--ink); }
+  .weights > div:last-child { border-right: 0; }
+  .weights .pct { font-size: 52px; font-weight: 600; letter-spacing: -1px; }
+  .weights .lbl { font-size: 22px; font-weight: 600; }
+  .weights .m4 { background: var(--blue); color: #fff; }
+  .weights .m5 { background: var(--blue-200); }
+  .weights .mx { background: var(--surface-soft); }
+  .weights-legend { display: grid; grid-template-columns: 10fr 15fr 40fr 20fr 15fr; margin-top: 20px; }
+  .weights-legend div { font-size: 24px; color: var(--slate); padding: 0 24px 0 4px; line-height: 1.3; }
+
+  .scale { position: relative; margin-top: 40px; }
+  .scale .bar { display: flex; height: 150px; border-radius: 24px; overflow: hidden; }
+  .scale .bar > div { display: flex; align-items: center; justify-content: center; font-size: 34px; font-weight: 600; border-right: 4px solid #fff; color: #fff; }
+  .scale .bar > div:last-child { border-right: 0; }
+  .scale .ticks { position: relative; height: 70px; }
+  .scale .ticks span { position: absolute; top: 16px; transform: translateX(-50%); font-size: 34px; font-weight: 600; }
+  .scale .ticks span.end { color: var(--stone); font-weight: 500; }
+  .wflow { display: flex; align-items: center; gap: 14px; margin-top: 24px; }
+  .wflow .step { border: 2px solid var(--ink); border-radius: 9999px; padding: 16px 26px; font-size: 28px; font-weight: 600; background: #fff; white-space: nowrap; }
+  .wflow .step.fill { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .wflow .step.dashed { border-style: dashed; }
+  .wflow .sub { display: block; font-size: 21px; font-weight: 500; color: var(--steel); }
+  .wflow .step.fill .sub { color: #fff; opacity: .85; }
+  .wflow .arrow { font-size: 36px; color: var(--stone); }
+  .wflow .fork { display: flex; flex-direction: column; gap: 20px; }
+
+  /* Formular-Auszug (Überleitungsbogen) */
+  .form { display: grid; grid-template-columns: repeat(3, 1fr); border: 2px solid var(--ink); border-radius: 16px; overflow: hidden; background: #fff; }
+  .form .f { padding: 18px 24px 20px; border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+  .form .f:nth-child(3n) { border-right: 0; }
+  .form .f:nth-last-child(-n+3) { border-bottom: 0; }
+  .form .l { font-size: 19px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--stone); margin-bottom: 6px; }
+  .form .v { font-size: 27px; line-height: 1.3; color: var(--ink); }
+  .form .hand { font-style: italic; }
+  .form .x { display: inline-block; border: 2px solid var(--ink); border-radius: 6px; padding: 0 10px; font-weight: 700; }
+  .calc { display: grid; grid-template-columns: auto 1fr auto; gap: 14px 28px; align-items: baseline; font-size: 30px; }
+  .calc .m { font-weight: 600; }
+  .calc .w { color: var(--steel); font-size: 24px; }
+  .calc .p { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .doclink { display: inline-flex; align-items: center; gap: 14px; border: 2px solid var(--accent); color: var(--accent); border-radius: 9999px; padding: 14px 28px; font-size: 26px; font-weight: 600; text-decoration: none; background: #fff; }
+  .doclink:hover { background: var(--accent); color: #fff; }
+  .doclink svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .doclinks { display: flex; gap: 20px; }
+  .calc .rule { grid-column: 1 / -1; height: 3px; background: var(--ink); }
+  .ul-tight li::before { top: 14px; }
+  /* Block 3 */
+  .card .quote { font-size: 26px; font-style: italic; color: var(--charcoal); margin-bottom: 18px; line-height: 1.35; }
+  .stufen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; flex: 1; align-content: center; margin-top: -24px; }
+  .stufe { border-radius: 32px; padding: 40px 36px; min-height: 520px; }
+  .stufe .n { font-size: 160px; font-weight: 600; line-height: 1; letter-spacing: -4px; margin-bottom: 32px; }
+  .stufe h3 { margin-bottom: 16px; color: inherit; }
+  .stufe p { font-size: 27px; color: inherit; opacity: .9; }
+  ul.hilfe { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  ul.hilfe li { font-size: 27px; line-height: 1.3; padding-left: 28px; position: relative; color: inherit; }
+  ul.hilfe li::before { content: "–"; position: absolute; left: 0; }
+  .card-color ul.hilfe li { color: #fff; }
+  .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 16px; margin-top: 8px; }
+  .week .d { border: 3px solid var(--purple); border-radius: 20px; padding: 22px 8px; text-align: center; font-size: 32px; font-weight: 700; color: var(--purple); }
+  .week .d.on { background: var(--purple); color: #fff; }
+  .week .d span { display: block; font-size: 21px; font-weight: 500; margin-top: 6px; }
+  .sc h3 { font-size: 30px; margin-bottom: 20px; }
+  .sc .r { font-size: 25px; padding: 10px 0; border-top: 1px solid rgba(0,0,0,.08); display: flex; gap: 16px; align-items: baseline; }
+  .card-color.sc .r { border-top-color: rgba(255,255,255,.3); }
+  .sc .r b { min-width: 28px; font-size: 30px; }
+  .quiz .card { padding: 32px 36px; }
+  .quiz .q { font-size: 44px; font-weight: 700; color: var(--purple); margin-bottom: 12px; display: flex; align-items: center; gap: 20px; }
+  .quiz .card p { font-size: 27px; color: var(--charcoal); }
+  .quiz .ans { display: inline-flex; width: 64px; height: 64px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; font-size: 36px; }
+  .quiz .lbl { font-size: 26px; font-weight: 600; color: var(--ink); }
+  .ans.a0 { background: var(--stone); } .ans.a1 { background: #c79bfa; } .ans.a2 { background: var(--purple); } .ans.a3 { background: #5b1d9e; }
+  /* Block 3c: Module */
+  .mod h1 { margin-bottom: 28px; }
+  .bri { font-size: 28px; line-height: 1.4; color: var(--charcoal); border-left: 6px solid var(--accent); padding: 2px 0 2px 28px; max-width: 1600px; margin-bottom: 32px; }
+  .krit { width: 100%; border-collapse: collapse; }
+  .krit th { white-space: nowrap; font-size: 21px; font-weight: 600; color: var(--steel); text-align: center; vertical-align: bottom; line-height: 1.25; padding: 0 10px 12px; border-bottom: 3px solid var(--ink); }
+  .krit th.k { text-align: left; }
+  .krit td { font-size: 28px; line-height: 1.25; color: var(--ink); padding: 8px 10px; border-bottom: 1px solid var(--hairline); }
+  .krit td.z { color: var(--steel); width: 100px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .krit td.p { text-align: center; width: 200px; }
+  .krit.m5 td.p { width: 170px; }
+  .krit tr.hl td { background: #f6eefe; }
+  .krit tr.hl td.k { font-weight: 700; }
+  .pt { display: inline-flex; min-width: 46px; height: 46px; padding: 0 10px; border-radius: 9999px; align-items: center; justify-content: center; color: #fff; font-size: 25px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .pt.s0 { background: var(--stone); } .pt.s1 { background: #c79bfa; } .pt.s2 { background: var(--purple); } .pt.s3 { background: #5b1d9e; }
+  .cnt { display: inline-block; min-width: 86px; border: 2px dashed var(--muted); border-radius: 10px; padding: 3px 10px; color: var(--stone); font-size: 22px; }
+  .mul { font-size: 26px; font-weight: 700; color: var(--purple); }
+  .krit-note { font-size: 24px; color: var(--steel); margin-top: 18px; }
+  .m5calc { display: grid; grid-template-columns: repeat(4, 1fr) ; gap: 20px; }
+  .m5calc .card { padding: 26px 28px; }
+  .m5calc .tag { margin-bottom: 10px; }
+  .m5calc h3 { font-size: 26px; margin-bottom: 10px; color: var(--steel); font-weight: 600; }
+  .m5calc .r { font-size: 23px; padding: 7px 0; border-top: 1px solid rgba(0,0,0,.08); display: flex; gap: 14px; align-items: baseline; line-height: 1.25; }
+  .m5calc .r b { min-width: 24px; font-size: 27px; color: var(--purple); }
+  .wstrip { display: grid; grid-template-columns: 260px repeat(5, 1fr); gap: 10px; margin-top: 26px; align-items: stretch; }
+  .wstrip .h { font-size: 24px; font-weight: 600; line-height: 1.3; align-self: center; }
+  .wstrip .c { border-radius: 18px; padding: 12px 16px; text-align: center; color: #fff; }
+  .wstrip .c small { display: block; font-size: 20px; opacity: .9; }
+  .wstrip .c b { font-size: 40px; font-weight: 700; color: #fff; }
+  .ex .card, .ex .card-color { padding: 40px 44px; }
+  .ex .line { font-size: 32px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+  .ex .card .line { color: var(--charcoal); }
+  .ex .big { display: flex; align-items: baseline; gap: 18px; margin-top: 24px; }
+  .ex .big .bignum { font-size: 132px; }
+  .ex .big span { font-size: 30px; font-weight: 600; }
+  .flow-sm .step { font-size: 25px; padding: 13px 18px; white-space: nowrap; }
+  .flow-sm .arrow { font-size: 28px; }
+  /* Block 5: PNOG */
+  .pg5 { display: grid; grid-template-columns: 220px repeat(5, 1fr); gap: 14px; align-items: stretch; }
+  .pg5 .h { font-size: 26px; font-weight: 600; color: var(--steel); align-self: center; }
+  .pg5 .c { border-radius: 20px; padding: 18px 20px; text-align: center; font-size: 48px; font-weight: 600; font-variant-numeric: tabular-nums; background: var(--surface); border: 1px solid var(--hairline); }
+  .pg5 .c.hd { background: none; border: 0; font-size: 28px; padding: 0 0 4px; color: var(--ink); }
+  .pg5 .c.new { background: var(--magenta); border-color: var(--magenta); color: #fff; }
+  .pg5 .c small { display: block; font-size: 20px; font-weight: 500; opacity: .85; }
+  .anl { width: 100%; border-collapse: collapse; }
+  .anl th { font-size: 22px; font-weight: 600; color: var(--steel); text-align: center; padding: 0 8px 12px; border-bottom: 3px solid var(--ink); white-space: nowrap; }
+  .anl th.k, .anl td.k { text-align: left; }
+  .anl td { font-size: 30px; text-align: center; padding: 12px 8px; border-bottom: 1px solid var(--hairline); font-variant-numeric: tabular-nums; }
+  .anl td.k { font-weight: 600; }
+  .anl td.f { color: var(--steel); font-size: 24px; text-align: left; }
+  .anl td.chg { color: var(--magenta); font-weight: 700; }
+  .anl tr.w td { color: var(--stone); font-size: 24px; border-bottom: 3px solid var(--hairline); }
+
+  /* Block 6: Kinder */
+  .mx { border-collapse: separate; border-spacing: 8px; }
+  .mx th { font-size: 20px; font-weight: 600; color: var(--steel); line-height: 1.2; padding: 4px 6px; white-space: nowrap; }
+  .mx th.rh { text-align: right; padding-right: 14px; }
+  .mx td { width: 104px; height: 74px; border-radius: 14px; text-align: center; font-size: 34px; font-weight: 700; color: #fff; }
+  .mx td.e { background: var(--surface-soft); }
+  .mx .v0 { background: var(--stone); } .mx .v1 { background: var(--blue-200); color: var(--ink); } .mx .v2 { background: #6f9bf7; } .mx .v3 { background: var(--blue); }
+  .mx caption { caption-side: top; text-align: left; font-size: 22px; font-weight: 600; color: var(--blue); padding: 0 0 6px 8px; }
+  .pgk { display: grid; grid-template-columns: auto auto auto; gap: 10px 36px; align-items: center; font-size: 30px; font-variant-numeric: tabular-nums; }
+  .pgk .h { font-size: 22px; font-weight: 600; color: var(--steel); }
+  .pgk .up { font-weight: 700; color: var(--blue); }
+
+  /* Block 7: Second Brain */
+  .layer .card { padding: 40px 40px 36px; }
+  .layer code, .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 26px; background: var(--surface-soft); border-radius: 8px; padding: 2px 10px; }
+  .card-color .mono { background: rgba(255,255,255,.15); color: #fff; }
+  .layer .who { font-size: 22px; font-weight: 600; color: var(--stone); margin-top: 20px; text-transform: uppercase; letter-spacing: .04em; }
+  .card-color .who { color: #fff; opacity: .75; }
+  .stat { text-align: left; }
+  .stat .bignum { font-size: 132px; }
+  .stat p { font-size: 30px; color: var(--slate); margin-top: 12px; }
+  .say { font-size: 28px; font-style: italic; color: var(--charcoal); background: var(--surface-soft); border-radius: 16px; padding: 16px 22px; margin: 6px 0 18px; }
+  .card-color .say { background: rgba(255,255,255,.15); color: #fff; }
+  .raster { display: grid; grid-template-columns: 1fr auto; gap: 0; }
+  .raster div { font-size: 28px; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .raster div:nth-child(2n) { text-align: right; color: var(--steel); font-variant-numeric: tabular-nums; }
+  .raster .hl { font-weight: 700; color: var(--coral); }
+
+  .lane { display: grid; grid-template-columns: 290px 1fr; gap: 28px; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--hairline); }
+  .lane:last-of-type { border-bottom: 0; }
+  .lane .nm { font-size: 36px; font-weight: 700; line-height: 1.15; }
+  .lane .nm small { display: block; font-size: 23px; font-weight: 500; color: var(--steel); margin-top: 8px; line-height: 1.3; }
+  .lane .flow .step { font-size: 28px; padding: 16px 26px; white-space: nowrap; }
+  .lane .flow .step.grey { border-color: var(--muted); color: var(--steel); border-style: dashed; }
+  .lane .flow .arrow { font-size: 30px; }
+  .graph { flex: 1; display: flex; align-items: center; justify-content: center; margin-top: -10px; min-height: 0; }
+  .graph img { max-width: 100%; max-height: 700px; border-radius: 20px; border: 1px solid var(--hairline); }
+  .graph .ph { display: none; width: 100%; height: 640px; border: 3px dashed var(--muted); border-radius: 24px; align-items: center; justify-content: center; flex-direction: column; text-align: center; font-size: 30px; color: var(--stone); line-height: 1.5; }
+  .graph.missing img { display: none; } .graph.missing .ph { display: flex; }
+
+  /* Block 8 */
+  .ph-link { display: inline-flex; align-items: center; gap: 14px; border: 2px dashed var(--muted); color: var(--stone); border-radius: 9999px; padding: 14px 28px; font-size: 26px; font-weight: 600; text-decoration: none; }
+  .ph-link svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .ph-link { white-space: nowrap; }
+  .bigurl { font-size: 44px; font-weight: 600; letter-spacing: -0.5px; color: var(--ink); text-decoration: none; border-bottom: 4px solid var(--ink); align-self: flex-start; }
+  .entwurf { display: inline-block; border: 2px solid var(--magenta); color: var(--magenta); border-radius: 9999px; padding: 6px 18px; font-size: 22px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- ============ BLOCK 0 · EINSTIEG ============ -->
+
+<section class="slide b-start" data-title="Titel">
+  <div class="grow">
+    <div class="kicker">Schulung für angehende Pflegeberaterinnen und Pflegeberater</div>
+    <h1 class="hero">Pflegebegutachtung</h1>
+    <h1 class="hero muted" style="margin-top: 8px;">– und wie baue ich mir<br>ein Second Brain?</h1>
+  </div>
+  <aside class="notes">
+    <p>Begrüßung. Zwei Teile: Fachwissen zur Begutachtung und am Ende ein Werkzeug zum Weiterlernen (Second Brain).</p>
+  </aside>
+</section>
+
+<section class="slide b-start" data-title="Ablauf">
+  <h1>Ablauf</h1>
+  <div class="grid-4" style="flex: 1; align-content: center;">
+    <div class="card"><div class="tag dark">1</div><h3>Grundlagen</h3><p>Begriffe, Pflegegrade, Antragsarten, Begutachtungsformen</p></div>
+    <div class="card"><div class="tag dark">2</div><h3>Überleitungs&shy;gutachten</h3><p>Eilverfahren aus dem Krankenhaus</p></div>
+    <div class="card"><div class="tag dark">3</div><h3>Das Gutachten</h3><p>Aufbau, Selbständigkeit, Module 1–6</p></div>
+    <div class="card-color bg-coral"><div class="tag">4</div><h3>Widerspruch</h3><p>Fall Frau P.: Gutachten und Widerspruch</p></div>
+    <div class="card-color bg-magenta"><div class="tag">5</div><h3>PNOG</h3><p>Was sich ändern soll</p></div>
+    <div class="card"><div class="tag dark">6</div><h3>Kinder</h3><p>Was anders ist</p></div>
+    <div class="card-color bg-ink"><div class="tag">7</div><h3>Second Brain</h3><p>Wissen mit KI ordnen</p></div>
+    <div class="card"><div class="tag dark">8</div><h3>Abschluss</h3><p>Links und Fragen</p></div>
+  </div>
+  <aside class="notes">
+    <p>4–5 Stunden mit Pausen. Themen können je nach Gruppe kürzer oder länger werden.</p>
+  </aside>
+</section>
+
+<section class="slide b-start" data-title="Wer hatte schon ein Gutachten?">
+  <div class="grow">
+    <h1 class="hero">Wer hatte schon<br>ein Gutachten<br><span class="accent" style="color: var(--coral);">in der Hand?</span></h1>
+  </div>
+  <aside class="notes">
+    <p>Handzeichen. Nachfragen: Eigenes Gutachten, von Angehörigen, beruflich? Was war schwer zu verstehen?</p>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 1 · GRUNDLAGEN ============ -->
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Kapitel: Grundlagen">
+  <div class="grow">
+    <div class="kicker">Block 1</div>
+    <h1 class="hero">Grundlagen</h1>
+  </div>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Wer ist pflegebedürftig?" data-source="§ 14 Abs. 1 SGB XI · BRi 2026, S. 48–49">
+  <h1>Wer ist pflegebedürftig?</h1>
+  <div class="grid-3" style="margin-top: 24px;">
+    <div class="card-color bg-blue"><div class="bignum">1</div><h3 style="margin-top: 24px;">Gesundheitlich bedingt?</h3></div>
+    <div class="card-color bg-blue"><div class="bignum">2</div><h3 style="margin-top: 24px;">Hilfe durch andere nötig?</h3></div>
+    <div class="card-color bg-blue"><div class="bignum">3</div><h3 style="margin-top: 24px;">Mindestens 6&nbsp;Monate?</h3></div>
+  </div>
+  <div class="callout">Es zählt nicht die Krankheit, sondern die Selbständigkeit.</div>
+  <aside class="notes">
+    <ul>
+      <li>§ 14 Abs. 1 SGB XI: gesundheitlich bedingte Beeinträchtigung der Selbständigkeit oder Fähigkeiten, Hilfe durch andere, auf Dauer (voraussichtlich mind. 6 Monate), Mindestschwere nach § 15 (ab 12,5 Punkten).</li>
+      <li>Blindheit oder eine Lähmung der Beine begründen allein noch keine Pflegebedürftigkeit (BRi 2026, S. 49).</li>
+      <li>6 Monate rechnen ab Eintritt, nicht ab Antrag. Entscheidung schon vorher möglich, wenn vorhersehbar (BRi 2026, S. 48).</li>
+      <li>Grad der Behinderung, Erwerbsminderung, Rente: zählen nicht (BRi 2026, S. 49).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Sechs Module, unterschiedlich gewichtet" data-source="§ 15 Abs. 2 und 3 SGB XI">
+  <h1>Sechs Module – unterschiedlich gewichtet</h1>
+  <div class="grow" style="justify-content: flex-start; margin-top: 40px;">
+    <div class="weights">
+      <div class="mx" style="flex: 10;"><span class="pct">10 %</span></div>
+      <div class="mx" style="flex: 15;"><span class="pct">15 %</span></div>
+      <div class="m4" style="flex: 40;"><span class="pct">40 %</span><span class="lbl">Selbstversorgung</span></div>
+      <div class="m5" style="flex: 20;"><span class="pct">20 %</span></div>
+      <div class="mx" style="flex: 15;"><span class="pct">15 %</span></div>
+    </div>
+    <div class="weights-legend">
+      <div><strong>M1</strong><br>Mobilität</div>
+      <div><strong>M2 oder M3</strong><br>Kognition / Verhalten – nur der höhere Wert zählt</div>
+      <div><strong>M4</strong><br>Selbstversorgung: Waschen, Anziehen, Essen, Toilette …</div>
+      <div><strong>M5</strong><br>Krankheit und Therapie</div>
+      <div><strong>M6</strong><br>Alltag und soziale Kontakte</div>
+    </div>
+    <div class="callout" style="margin-top: 64px;">Summe: 0 bis 100 Gesamtpunkte</div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Gewichtung laut § 15 Abs. 2 SGB XI: 10 / 15 (M2 und M3 zusammen) / 40 / 20 / 15 Prozent.</li>
+      <li>Aus M2 und M3 zählt nur der höhere gewichtete Wert (§ 15 Abs. 3 Satz 2 SGB XI).</li>
+      <li>Rechenweg: Einzelpunkte je Kriterium → Summe je Modul → Punktbereich 0–4 → gewichtete Punkte (Anlage 2) → Gesamtpunkte. Details im Wiki: berechnung-des-pflegegrads.</li>
+      <li>Haushalt und außerhäusliche Aktivitäten (F 6) bringen keine Punkte (BRi 2026, S. 51).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Pflegegrade und Schwellenwerte" data-source="§ 15 Abs. 3 Satz 4 SGB XI · BRi 2026, S. 98">
+  <h1>Pflegegrade und Schwellenwerte</h1>
+  <div class="grow" style="justify-content: flex-start;">
+    <div class="scale">
+      <div class="bar">
+        <div style="flex: 12.5; background: var(--surface-soft); color: var(--stone); font-size: 26px;">kein PG</div>
+        <div style="flex: 14.5; background: #8fb0f8;">PG 1</div>
+        <div style="flex: 20.5; background: #5b8af4;">PG 2</div>
+        <div style="flex: 22.5; background: #3470f2;">PG 3</div>
+        <div style="flex: 20; background: var(--blue);">PG 4</div>
+        <div style="flex: 10; background: #0d3aa6;">PG 5</div>
+      </div>
+      <div class="ticks">
+        <span class="end" style="left: 0; transform: none;">0</span>
+        <span style="left: 12.5%;">12,5</span>
+        <span style="left: 27%;">27</span>
+        <span style="left: 47.5%;">47,5</span>
+        <span style="left: 70%;">70</span>
+        <span style="left: 90%;">90</span>
+        <span class="end" style="left: 100%; transform: translateX(-100%);">100</span>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top: 56px;">
+      <div class="card"><h3>„ab“ gehört dazu</h3><p>27,0 Punkte = Pflegegrad 2</p></div>
+      <div class="card"><h3>Immer die Punkte nennen lassen</h3><p>12,5 und 26,25 Punkte sind beide Pflegegrad 1</p></div>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Geltendes Recht: 12,5 / 27 / 47,5 / 70 / 90 Gesamtpunkte (§ 15 Abs. 3 Satz 4 SGB XI).</li>
+      <li>Höchster möglicher Wert unter 27 ist 26,25 (eigene Rechnung aus Anlage 2) – wer so knapp liegt, bei dem lohnt der genaue Blick.</li>
+      <li>Sonderregeln: Kinder bis 18 Monate einen Grad höher (§ 15 Abs. 7); Gebrauchsunfähigkeit beider Arme und Beine = PG 5 (§ 15 Abs. 4).</li>
+      <li>PNOG will die Schwellen anheben – kommt in Block 5.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Erstantrag" data-source="§ 18 Abs. 1, § 18c Abs. 1, § 142a Abs. 2 SGB XI · BRi 2026, S. 221–222">
+  <div class="kicker">Antragsart</div>
+  <h1>Erstantrag</h1>
+  <div class="timeline">
+    <div class="t"><div class="d">1</div><h3>Antrag</h3><p>bei der Pflegekasse</p></div>
+    <div class="t"><div class="d">2</div><h3>Auftrag an den MD</h3><p>spätestens 3. Arbeitstag</p></div>
+    <div class="t"><div class="d">3</div><h3>Hausbesuch</h3><p>Gutachten mit Empfehlung</p></div>
+    <div class="t"><div class="d">4</div><h3>Bescheid</h3><p>spätestens nach 25 Arbeitstagen</p></div>
+  </div>
+  <div class="callout" style="margin-top: 96px;">Kein Telefon, kein Video.</div>
+  <aside class="notes">
+    <ul>
+      <li>Vorversicherungszeit: 2 Jahre in den letzten 10 Jahren (§ 33 Abs. 2 SGB XI).</li>
+      <li>Frist verpasst: 70 Euro je begonnener Woche (§ 18c Abs. 5 SGB XI), außer die Kasse hat es nicht zu vertreten.</li>
+      <li>Nach 20 Arbeitstagen ohne Begutachtung: Liste mit drei unabhängigen Gutachtern (§ 18 Abs. 3 SGB XI).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Höherstufungsantrag" data-source="BRi 2026, S. 22, 30, 98, 222">
+  <div class="kicker">Antragsart</div>
+  <h1>Höherstufungsantrag</h1>
+  <div class="grid-3" style="margin-top: 16px;">
+    <div class="card"><h3>Mehr Hilfe nötig</h3><p>Die Person stellt den Antrag.</p></div>
+    <div class="card"><h3>Vorgutachten liegt bei</h3><p>Was hat sich seitdem verändert?</p></div>
+    <div class="card"><h3>Telefon / Video möglich</h3><p>ab 14 Jahren, mit Zustimmung</p></div>
+  </div>
+  <div class="callout" style="background: var(--coral);">Achtung: Das Ergebnis kann auch niedriger ausfallen.</div>
+  <aside class="notes">
+    <ul>
+      <li>Praxisbegriffe: „Änderungsantrag“, „Verschlimmerungsantrag“ – stehen nicht in BRi oder SGB XI.</li>
+      <li>Der MD bewertet die Entwicklung seit dem Vorgutachten (BRi 2026, S. 30). Möglich: höher, gleich oder niedriger (BRi 2026, S. 30, 98).</li>
+      <li>Beratung: Vor dem Antrag die aktuelle Situation ehrlich gegen das Vorgutachten halten.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Wiederholungsbegutachtung" data-source="BRi 2026, S. 22, 143 · § 18a Abs. 2 Satz 4 SGB XI">
+  <div class="kicker">Ohne Antrag</div>
+  <h1>Wiederholungsbegutachtung</h1>
+  <div class="grid-2" style="margin-top: 16px;">
+    <div class="card-color bg-blue"><h3>Die Pflegekasse fragt nach</h3><p>Nur bei konkreten Hinweisen, dass der Pflegegrad nicht mehr stimmt.</p></div>
+    <div class="card"><h3>Nie allein wegen Zeitablaufs</h3><p>Das sagt die BRi ausdrücklich.</p></div>
+  </div>
+  <div class="callout">Vorbereitet im Gutachten unter F 9 „Prognose“.</div>
+  <aside class="notes">
+    <ul>
+      <li>BRi 2026, S. 22 und 143: Eine Wiederholungsbegutachtung, „die sich allein am Zeitablauf orientiert, ist unzulässig“.</li>
+      <li>Gesetz: „in angemessenen Zeitabständen zu wiederholen“ (§ 18a Abs. 2 Satz 4 SGB XI). Spannung zwischen beiden Aussagen; für die Praxis gilt die engere BRi.</li>
+      <li>Praxisbegriffe: Nachbegutachtung, Folgebegutachtung.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Rückstufung" data-source="BRi 2026, S. 30–31">
+  <div class="kicker">Niedrigerer Pflegegrad</div>
+  <h1>Rückstufung</h1>
+  <div class="grid-2" style="margin-top: 16px;">
+    <div class="card"><div class="tag dark">Gutachten</div><h3>Inwiefern und wodurch hat sich etwas verbessert?</h3><p>Muss begründet sein.</p></div>
+    <div class="card"><div class="tag dark">Pflegekasse</div><h3>Anhörung vor dem Bescheid</h3><p>Die Person darf Stellung nehmen.</p></div>
+  </div>
+  <div class="callout">Begründung fehlt? → genau hinschauen.</div>
+  <aside class="notes">
+    <ul>
+      <li>Wege zur Rückstufung: Wiederholungsbegutachtung, Höherstufungsantrag, Ablauf einer Befristung, Widerspruchsgutachten (BRi 2026, S. 22, 30–31; § 33 Abs. 1 SGB XI).</li>
+      <li>BRi unterscheidet: wesentliche Änderung (Aufhebung zu einem Datum) und von Anfang an falsch (gänzliche Rücknahme) (BRi 2026, S. 30–31).</li>
+      <li>Rechtsdetails kommen aus der Rechtsprechung – im Wiki: urteile-rueckstufung-und-aufhebung.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Widerspruch: der Weg durch den MD" data-source="BRi 2026, S. 31 · Kursunterlage, S. 246–247">
+  <h1>Widerspruch: der Weg durch den MD</h1>
+  <div class="wflow">
+    <div class="wcol">
+      <div class="step">Widerspruch<span class="sub">an die Pflegekasse · i. d. R. 1 Monat</span></div>
+    </div>
+    <span class="arrow">→</span>
+    <div class="wcol">
+      <div class="step fill">1. Erstgutachter<span class="sub">Neue Aspekte? Ändert ggf. selbst</span></div>
+    </div>
+    <span class="arrow">→</span>
+    <div class="wcol">
+      <div class="step fill">2. Neuer Gutachter<span class="sub">nicht beteiligt · liest alles</span></div>
+    </div>
+    <span class="arrow">→</span>
+    <div class="wcol fork">
+      <div class="step">Neue Begutachtung<span class="sub">Regel: Hausbesuch</span></div>
+      <div class="step dashed">Aktenlage<span class="sub">nur wenn eindeutig</span></div>
+    </div>
+  </div>
+  <div class="grid-2" style="margin-top: 72px;">
+    <div class="card"><h3>Der MD empfiehlt, die Kasse entscheidet</h3><p>Abhilfe – sonst Widerspruchsausschuss, danach Klage</p></div>
+    <div class="card"><h3>Formlos und ohne Begründung</h3><p>Die Begründung kann nachkommen.</p></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Auftrag und Kopie des Widerspruchs gehen zuerst an die Erstgutachter. Sie prüfen, ob sie „aufgrund neuer Aspekte zu einem anderen Ergebnis“ kommen (BRi 2026, S. 31). Wenn ja: Gutachten nach Aktenlage mit abweichender Einschätzung (Kursunterlage, S. 246, 300).</li>
+      <li>Bleiben sie dabei: Widerspruchsgutachten durch eine bei der Vorbegutachtung nicht beteiligte Person, in häuslicher Umgebung bzw. im Pflegeheim (BRi 2026, S. 31).</li>
+      <li>Aktenlage nur ausnahmsweise: Vorgutachten stellt die Pflegesituation ausreichend dar, persönliche Begutachtung bringt keine neuen Erkenntnisse. Detailliert begründen (BRi 2026, S. 31). Auch nach Aktenlage: Ablehnung oder Stattgabe möglich.</li>
+      <li>Widerspruch geht an die Pflegekasse, nicht an den MD. Frist laut Rechtsbehelfsbelehrung, im Regelfall ein Monat (Kursunterlage, S. 246; WIdO 2026, S. 11).</li>
+      <li>Kasse hilft ab (Abhilfebescheid) oder gibt an den Widerspruchsausschuss → Widerspruchsbescheid → Klage beim Sozialgericht (Kursunterlage, S. 247).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-grund" data-block="Grundlagen" data-title="Widerspruch: drei mögliche Ergebnisse" data-source="BRi 2026, S. 31, 98–99">
+  <h1>Widerspruch: drei mögliche Ergebnisse</h1>
+  <div class="grid-3" style="margin-top: 8px;">
+    <div class="card"><div class="tag dark">Abgelehnt</div><h3>Vorgutachten bestätigt</h3><p>gleicher Pflegegrad</p></div>
+    <div class="card-color bg-blue"><div class="tag">Stattgegeben</div><h3>Vorgutachten war falsch</h3><p>höherer Pflegegrad schon ab der ersten Begutachtung</p></div>
+    <div class="card-color bg-coral"><div class="tag">Verschlechterung</div><h3>Damals richtig – inzwischen mehr Hilfe nötig</h3><p>höherer Pflegegrad ab dem Zeitpunkt der Änderung</p></div>
+  </div>
+  <div class="callout">Bei Verschlechterung muss das Gutachten sagen: ab wann genau – und warum.</div>
+  <aside class="notes">
+    <ul>
+      <li>Das Widerspruchsgutachten muss angeben, ob das Vorgutachten bestätigt wird, ob wegen einer zwischenzeitlichen Veränderung aktuell ein anderer Pflegegrad empfohlen wird oder ob die Voraussetzungen schon bei der Vorbegutachtung bestanden (BRi 2026, S. 99).</li>
+      <li>Die zwischenzeitliche Entwicklung ist zu würdigen und der Zeitpunkt eventueller Änderungen zu benennen (BRi 2026, S. 31). Ob und ab wann welche Änderung besteht, ist zu dokumentieren (BRi 2026, S. 98).</li>
+      <li>Fall 3: Dem Widerspruch selbst wird nicht stattgegeben, aber der Pflegegrad steigt ab dem Datum der Verschlechterung (Kursunterlage, S. 248–249). Viele Widersprüche sind eigentlich Höherstufungsanträge (Kursunterlage, S. 248).</li>
+      <li>Beratung: Bei Verschlechterung möglichst genau festhalten, seit wann – Arztbriefe, Krankenhausaufenthalte, Pflegetagebuch.</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 1a · BEGUTACHTUNGSFORMEN ============ -->
+
+<section class="slide b-formen" data-block="Begutachtungsformen" data-title="Vier Formen der Begutachtung" data-source="§ 18a Abs. 2, § 142a SGB XI · BRi 2026, S. 25–26, 221–224 · Bayern: Praxisstand">
+  <h1>Vier Formen der Begutachtung</h1>
+  <div class="grid-4" style="flex: 1; align-content: center; margin-top: -24px;">
+    <div class="card-color bg-ink">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      <div class="tag">Hausbesuch</div>
+      <h3>Regelfall</h3>
+      <p>alle Antragsarten</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2"/></svg>
+      <div class="tag dark">Telefoninterview</div>
+      <h3>Nur Höherstufung oder Wiederholung</h3>
+      <p>ab 14 Jahren, mit Zustimmung</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+      <div class="tag dark">Aktenlage</div>
+      <h3>Ausnahme</h3>
+      <p>wenn Besuch nicht möglich oder Lage eindeutig</p>
+    </div>
+    <div class="card-color bg-purple">
+      <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>
+      <div class="tag">Videobegutachtung</div>
+      <h3>Rechtlich möglich</h3>
+      <p>in Bayern noch nicht umgesetzt</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top: 0;">Erstantrag, Widerspruch, Kind unter 14: nie am Telefon.</div>
+  <aside class="notes">
+    <ul>
+      <li>Hausbesuch ist der Regelfall (§ 18a Abs. 2 Satz 1 SGB XI; BRi 2026, S. 221).</li>
+      <li>Wahlrecht: Der Wunsch nach Hausbesuch geht vor (§ 142a Abs. 4 Satz 2 SGB XI). Der MD muss darüber informieren.</li>
+      <li>Telefon ausgeschlossen u. a. bei: Erstantrag, Widerspruch, Kind unter 14, Vorgutachten ohne Pflegebedürftigkeit, Vorgutachten nach Hausbesuch älter als 36 Monate (BRi 2026, S. 222–223).</li>
+      <li>Unterstützungsperson Pflicht bei kognitiven, psychischen oder sprachlichen Problemen und bei Jugendlichen 14–17 (BRi 2026, S. 222).</li>
+      <li>Aktenlage: nicht möglich (z. B. verstorben), nicht zumutbar (z. B. Hospiz), eindeutige Informationslage (BRi 2026, S. 223–224).</li>
+      <li>Video: „strukturiertes telefonisches Interview, das auch per Videotelefonie durchgeführt werden kann“ (§ 142a Abs. 4 SGB XI). Umsetzung in Bayern: noch nicht (Praxisstand Dozent).</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 2 · ÜBERLEITUNGSGUTACHTEN ============ -->
+
+<section class="slide b-ueber" data-block="Überleitungsgutachten" data-title="Kapitel: Überleitungsgutachten">
+  <div class="grow">
+    <div class="kicker">Block 2</div>
+    <h1 class="hero">Überleitungs&shy;gutachten</h1>
+    <p class="lead" style="margin-top: 32px;">Aus dem Krankenhaus direkt in die Pflege</p>
+  </div>
+</section>
+
+<section class="slide b-ueber" data-block="Überleitungsgutachten" data-title="Das Eilverfahren" data-source="MD Bayern: Überleitungsverfahren im Fokus 2026, S. 12–13, 31 · § 18a Abs. 5 SGB XI">
+  <div class="kicker">Eilverfahren aus Krankenhaus oder Reha</div>
+  <h1>Der Weg des Überleitungsbogens</h1>
+  <div class="timeline">
+    <div class="t"><div class="d">1</div><h3>Krankenhaus füllt den Bogen aus</h3><p>frühestens 7 Tage vor der Entlassung</p></div>
+    <div class="t"><div class="d">2</div><h3>Pflegekasse</h3><p>beauftragt den MD</p></div>
+    <div class="t"><div class="d">3</div><h3>MD entscheidet nach Bogen</h3><p>ohne Hausbesuch</p></div>
+    <div class="t"><div class="d hollow">4</div><h3>Reguläre Begutachtung</h3><p>folgt immer danach</p></div>
+  </div>
+  <div class="callout" style="margin-top: 88px;">Nicht bei: privat versichert · schon Pflegegrad 2 oder höher · schon einmal Eilverfahren</div>
+  <div class="doclinks" style="margin-top: 32px;"><a class="doclink" href="../raw/ueberleitgutachten/Krankenhauserleitbogen_interaktiv_blanko.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/></svg>Blankoformular öffnen (FB.752 – 01.26)</a></div>
+  <aside class="notes">
+    <ul>
+      <li>Ziel: nahtloser Übergang in Reha, Heim, Kurzzeitpflege oder nach Hause. Es zählt der Hilfebedarf, der voraussichtlich bleibt – nicht der akute Zustand nach der OP (MD Bayern Fokus 2026, S. 11–12).</li>
+      <li>Den Bogen füllt das Krankenhaus bzw. die Reha-Einrichtung aus, nicht die Familie. Die versicherte Person oder der Betreuer unterschreibt die Einwilligung (Erläuterungen 2021, S. 1).</li>
+      <li>Aktuelles Formular FB.752 – 01.26: geht an die Pflegekasse, nicht mehr direkt an den MD (Blanko-Bogen 01.26, S. 1).</li>
+      <li>Frist: Begutachtung spätestens am 5. Arbeitstag nach Antragseingang, wenn die Person im Krankenhaus oder in der Reha ist (§ 18a Abs. 5 SGB XI; BRi 2026, S. 32). Kurzzeitpflege direkt danach mit geplanter Rückkehr nach Hause: 10 Arbeitstage, Hausbesuch dann in der Kurzzeitpflege (§ 18a Abs. 7 SGB XI; MD Bayern Fokus 2026, S. 32).</li>
+      <li>Schon Pflegegrad 2 oder höher: Höherstufungsantrag statt Überleitung (Fokus S. 31). Entlassdatum ist Pflicht (Fokus S. 15).</li>
+      <li>Alle Unterlagen öffentlich: md-bayern.de/leistungserbringer/ueberleitungsgutachten. Sie stammen vom MD Bayern – andere MD können abweichen.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-ueber" data-block="Überleitungsgutachten" data-title="Vier mögliche Ergebnisse" data-source="MD Bayern: Überleitungsverfahren im Fokus 2026, S. 12, 31">
+  <h1>Vier mögliche Ergebnisse</h1>
+  <div class="grid-4" style="flex: 1; align-content: center; margin-top: -24px;">
+    <div class="card-color bg-success">
+      <div class="tag">Ergebnis</div>
+      <h3>mindestens Pflegegrad&nbsp;1</h3>
+      <p>Voraussetzungen für PG 1 erfüllt</p>
+    </div>
+    <div class="card-color bg-success">
+      <div class="tag">Ergebnis</div>
+      <h3>mindestens Pflegegrad&nbsp;2</h3>
+      <p>Voraussetzungen für PG 2 erfüllt</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">Ergebnis</div>
+      <h3>kein Dauerzustand</h3>
+      <p>Hilfebedarf voraussichtlich unter 6&nbsp;Monaten</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">Ergebnis</div>
+      <h3>kein Pflegegrad</h3>
+      <p>unter 12,5 Punkten</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top: 0;">„Mindestens“ heißt: Der genaue Pflegegrad kommt erst beim Hausbesuch.</div>
+  <aside class="notes">
+    <ul>
+      <li>Der MD prüft nur Mindestanforderungen – mehr als PG 2 gibt es im Eilverfahren nicht (Fokus S. 12).</li>
+      <li>Nach der Eilbegutachtung folgt immer eine Begutachtung zu Hause oder im Heim, unabhängig vom Ergebnis (Fokus S. 31). Darauf genauso vorbereiten wie auf einen Erstantrag.</li>
+      <li>Kreuzt das Krankenhaus „kein Dauerzustand“ an, gibt es im Eilverfahren keinen Pflegegrad. Dann bleibt der normale Antrag.</li>
+      <li>Widerspruch: nur bei der Pflegekasse, nicht beim MD (Fokus S. 31).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-ueber" data-block="Überleitungsgutachten" data-title="Rätsel: der Musterbogen" data-source="Ausgefüllter Musterbogen FB.752 – 06.21 (synthetisch, Auszug)">
+  <div class="kicker">Rätsel · synthetisches Beispiel</div>
+  <h1 style="margin-bottom: 28px;">Was entscheidet der MD?</h1>
+  <div class="form">
+    <div class="f"><div class="l">Beantragt</div><div class="v">vollstationäre Pflege (§ 43)</div></div>
+    <div class="f"><div class="l">Entlassung</div><div class="v">in die Kurzzeitpflege, am Tag nach dem Antrag</div></div>
+    <div class="f"><div class="l">Pflegebegründende Diagnose</div><div class="v hand">„Z. n. Beckenringfraktur“</div></div>
+    <div class="f"><div class="l">Einschränkungen</div><div class="v hand">„benötigt Unterstützung beim Heben schwerer Gegenstände“</div></div>
+    <div class="f"><div class="l">Dauerzustand</div><div class="v"><span class="x">&nbsp;&nbsp;</span> ja &nbsp;&nbsp;<span class="x">X</span> nein</div></div>
+    <div class="f"><div class="l">Mobilität</div><div class="v">selbständig – nur Fortbewegen: geringe, punktuelle Hilfe</div></div>
+    <div class="f"><div class="l">Selbstversorgung</div><div class="v">selbständig – außer Unterkörper ankleiden (überwiegend) und Toilette (punktuell)</div></div>
+    <div class="f"><div class="l">Kognition</div><div class="v">alles vorhanden / unbeeinträchtigt</div></div>
+    <div class="f"><div class="l">Verhaltensauffälligkeiten</div><div class="v hand">„Die Patientin hat eine Katze“</div></div>
+    <div class="f"><div class="l">Behandlungspflege</div><div class="v">Medikation: Häufigkeit leer · Injektion 1× täglich</div></div>
+    <div class="f"><div class="l">Sonstiges</div><div class="v hand">„Thomboseprophylaxe“</div></div>
+    <div class="f"><div class="l">Formular</div><div class="v">Version 06.21, an den MD gefaxt</div></div>
+  </div>
+  <div class="doclinks" style="margin-top: 28px;"><a class="doclink" href="../raw/ueberleitgutachten/ausgefuelltes_formular_18new.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/></svg>Ausgefülltes Formular öffnen</a><a class="doclink" href="../raw/ueberleitgutachten/Krankenhauserleitbogen_interaktiv_blanko.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/></svg>Blankoformular zum Vergleich</a></div>
+  <aside class="notes">
+    <ul>
+      <li>Frage an die Gruppe: „Welches Ergebnis erwarten Sie – und was fehlt dem MD, um es festzustellen?“ Zwei Minuten in Paaren.</li>
+      <li>Der Bogen ist synthetisch: alle Personenangaben erfunden. Er nutzt die alte Formularversion 06.21. Ankreuzungen am Seitenbild ausgewertet.</li>
+      <li>Die beiden Knöpfe öffnen die Original-PDFs in einem neuen Tab. Zurück zur Präsentation: Tab schließen.</li>
+      <li>„Thomboseprophylaxe“ steht im Bogen so geschrieben.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-ueber" data-block="Überleitungsgutachten" data-title="Auflösung: Musterbogen" data-source="eigene Überschlagsrechnung nach Anlage 1 und 2 zu § 15 SGB XI · MD Bayern Fokus 2026, S. 12, 24–30">
+  <div class="kicker">Auflösung</div>
+  <h1 style="margin-bottom: 40px;">Rechnerisch Pflegegrad 1 – trotzdem keiner</h1>
+  <div class="grid-2" style="gap: 64px; flex: 1;">
+    <div>
+      <div class="calc">
+        <span class="m">M1</span><span class="w">Fortbewegen punktuell</span><span class="p">0</span>
+        <span class="m">M4</span><span class="w">Ankleiden unten, Toilette</span><span class="p">10</span>
+        <span class="m">M5</span><span class="w">1 Injektion täglich</span><span class="p">5</span>
+        <span class="rule"></span>
+        <span class="m">Summe</span><span class="w"></span><span class="p">15</span>
+      </div>
+      <div class="card-color bg-ink" style="margin-top: 40px; padding: 36px 40px;">
+        <h3 style="margin-bottom: 8px;">Dauerzustand: nein</h3>
+        <p>→ Ergebnis „kein Dauerzustand“. Kein Pflegegrad im Eilverfahren.</p>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 24px;">Was dem MD fehlt</h3>
+      <ul class="clean ul-tight" style="gap: 14px;">
+        <li style="font-size: 29px;">Diagnose ohne Folgen beschrieben</li>
+        <li style="font-size: 29px;">Kreuze ohne Stichwort – welche Hilfe?</li>
+        <li style="font-size: 29px;">Katze statt Verhalten</li>
+        <li style="font-size: 29px;">Medikation ohne Zahl</li>
+        <li style="font-size: 29px;">Thromboseprophylaxe unter „Sonstiges“</li>
+        <li style="font-size: 29px;">Heim beantragt – aber kein Dauerzustand?</li>
+        <li style="font-size: 29px;">altes Formular, falscher Empfänger</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Überschlag des Wikis, keine Begutachtung: Stufen des Bogens mit den Stufen des Instruments gleichgesetzt. M1: Fortbewegen überwiegend selbständig = 1 Einzelpunkt → 0 gewichtete Punkte. M4: Unterkörper 2 + Toilette 2 = 4 → 10. M5: 1 Injektion täglich = 1 → 5. Summe 15.</li>
+      <li>Rechnerisch knapp „mindestens PG 1“ – aber der Bogen kreuzt selbst „kein Dauerzustand“ an. Gezählt wird nur, was voraussichtlich mindestens 6 Monate nötig ist (Fokus S. 12, 27).</li>
+      <li>Gute Angaben laut MD (Fokus S. 16, 24–26): Diagnose mit Folgen („Z. n. Apoplex mit Hemiparese rechts, Schluckstörung, Harninkontinenz, beginnende Demenz“), zu jedem Kreuz ein Stichwort („Hilfe beim Transfer aus dem Bett“), Behandlungspflege mit Kreuz und Zahl, unter Sonstiges die Wohnsituation („lebt mit betagter Ehefrau, Pflegedienst geplant“).</li>
+      <li>Häufiger Fehler laut MD: Die Krankenhausdiagnose ist oft nicht die pflegebegründende Diagnose (Fokus S. 29).</li>
+      <li>Für die Beratung: Beim Sozialdienst nachfragen – „Ist der Überleitungsantrag gestellt, mit welchem Entlassdatum, welche Diagnosen stehen drin?“</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 3a · GUTACHTEN LESEN ============ -->
+
+<section class="slide b-gutacht" data-block="Gutachten lesen" data-title="Kapitel: Gutachten lesen">
+  <div class="grow">
+    <div class="kicker">Block 3</div>
+    <h1 class="hero">Das Gutachten lesen</h1>
+    <p class="lead" style="margin-top: 32px;">Aufbau · Fall Frau P. · Wie wird Selbständigkeit bewertet?</p>
+  </div>
+</section>
+
+<section class="slide b-gutacht" data-block="Gutachten lesen" data-title="Aufbau F 1 bis F 9" data-source="BRi 2026, S. 39–41, 225–255">
+  <h1>Erheben – Bewerten – Empfehlen</h1>
+  <div class="grow" style="margin-top: -48px;">
+  <div class="grid-3">
+    <div class="card-color bg-purple">
+      <div class="tag">F 1 – F 3</div>
+      <h3>Erheben</h3>
+      <p>Vorgeschichte und Versorgung · eigener Befund · Diagnosen</p>
+    </div>
+    <div class="card-color bg-ink">
+      <div class="tag">F 4 – F 6</div>
+      <h3>Bewerten</h3>
+      <p>sechs Module · Punkte und Pflegegrad · Haushalt (ohne Punkte)</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">F 7 – F 9</div>
+      <h3>Empfehlen</h3>
+      <p>Reha und Prävention · Hilfsmittel · Prognose</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top: 48px;">Jede Bewertung in F 4 braucht eine Grundlage in F 1 oder F 2.</div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Das Formulargutachten folgt einer festen Reihenfolge: Kopf mit Stammdaten, dann F 1 bis F 9 (BRi 2026, S. 41).</li>
+      <li>F 1 = Angaben anderer (Versicherte, Angehörige, Pflegekraft, Fremdbefunde). F 2 = was die Gutachterin selbst sieht. F 3 = ein oder zwei pflegebegründende Diagnosen mit ICD-10 (BRi 2026, S. 39, 46, 231).</li>
+      <li>Plausibilitätsprüfung ist Pflicht: Das Ergebnis muss sich nachvollziehbar aus den dokumentierten Informationen ableiten lassen (BRi 2026, S. 40).</li>
+      <li>Fehlende Ankreuzfelder sind kein Fehler – übernommen wird nur, was zutrifft (BRi 2026, S. 39).</li>
+      <li>Kopf prüfen: richtige Antragsart? Erledigungsart (Hausbesuch, Telefon, Aktenlage)? Verzögerungsgründe (BRi 2026, S. 225–227).</li>
+      <li>F 6 (außerhäusliche Aktivitäten, Haushalt) bringt keine Punkte (BRi 2026, S. 51).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Gutachten lesen" data-title="Fall Frau P. auf einen Blick" data-source="Fall Frau P., anonymisiertes Gutachten Juni 2026, S. 1–7, F 5">
+  <div class="kicker">Unser Fall für heute</div>
+  <h1>Frau P.</h1>
+  <div class="grid-2" style="gap: 64px; flex: 1; align-items: center; margin-top: -32px;">
+    <ul class="clean">
+      <li>Erstantrag, Hausbesuch</li>
+      <li>lebt mit ihrem Mann, Sohn im selben Haus</li>
+      <li>Knie links kaputt, Stürze, Rollator</li>
+      <li>seit Monaten Ängste und Panik</li>
+      <li>betreut ihren Mann mit – „phasenweise überfordert“</li>
+    </ul>
+    <div class="card-color bg-purple" style="text-align: center; padding: 56px;">
+      <div class="bignum" style="font-size: 180px;">12,5</div>
+      <h3 style="margin-top: 16px;">Punkte = Pflegegrad 1</h3>
+      <p style="margin-top: 8px;">genau auf der untersten Schwelle</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Anonymisiertes Gutachten aus der Sammlung, nicht öffentlich. Name und Daten sind ersetzt.</li>
+      <li>Hauptdiagnosen: Gonarthrose links (M17.9), Angst und depressive Störung gemischt (F41.2) (Fall Frau P., F 3).</li>
+      <li>Kombinationsleistung beantragt. Begutachtet von einer Pflegefachkraft im häuslichen Umfeld. Befragt: Antragstellerin und ein Sohn (Fall Frau P., S. 1–3).</li>
+      <li>Der Ehemann wurde ebenfalls begutachtet (Fall Herr P.) – beide Gutachten zusammen lesen.</li>
+      <li>Ergebnis: 12,5 Punkte, PG 1, keine Befristung (F 5). Aus diesem Gutachten entsteht in Block 4 der Widerspruch.</li>
+      <li>Original bei Bedarf live im Adobe Reader zeigen (nur lokal, nicht im öffentlichen Repo).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Gutachten lesen" data-title="Frau P.: F 1 bis F 3" data-source="Fall Frau P., F 1.2 (S. 3–4), F 2 (S. 6–7), F 3 (S. 7)">
+  <div class="kicker">Fall Frau P. · Erhebung</div>
+  <h1 style="margin-bottom: 40px;">Was steht in F 1 bis F 3?</h1>
+  <div class="grid-3" style="flex: 1;">
+    <div class="card">
+      <div class="tag dark">F 1 · Anamnese</div>
+      <p class="quote">„Ängste und wiederholte Panikattacken mehrmals wöchentlich“</p>
+      <p class="quote">„zusätzlich helfe ihr die Anwesenheit ihres Sohnes“</p>
+      <p class="quote">„komme aktuell etwas mit ihrer Medikation durcheinander“</p>
+      <p class="quote">„Terminplanung erfolge gemeinsam mit dem Sohn“</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">F 2 · Befund</div>
+      <p class="quote">„ausreichend orientiert“</p>
+      <p class="quote">„Ängste: es werden Problemlagen benannt, kein personeller Interventionsbedarf“</p>
+      <p class="quote">Aufstehen „sehr beschwerlich“</p>
+    </div>
+    <div class="card-color bg-purple">
+      <div class="tag">F 3 · Diagnosen</div>
+      <h3>Gonarthrose links</h3>
+      <p style="margin-bottom: 28px;">M17.9</p>
+      <h3>Angst und depressive Störung, gemischt</h3>
+      <p>F41.2</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top: 32px;">Diese Sätze brauchen wir wieder – beim Widerspruch.</div>
+  <aside class="notes">
+    <ul>
+      <li>Frage an die Gruppe: „Was fällt Ihnen auf, wenn Sie F 1 neben F 2 legen?“</li>
+      <li>F 1 schildert Panikattacken mehrmals wöchentlich; F 2 sagt „kein personeller Interventionsbedarf“ – ohne Begründung.</li>
+      <li>F 3 erkennt die psychische Erkrankung als pflegebegründend an. In Modul 3 gibt es trotzdem 0 Punkte (F 4.3). Eine Diagnose in F 3 muss sich in den Modulen wiederfinden.</li>
+      <li>Weitere Angaben F 1: Stürze, zuletzt vor 2–3 Monaten; Rollator nur sporadisch; Hilfe beim Wannentransfer; „Alltagsgestaltung und Planungen in die Zukunft seien mit Unterstützung möglich“.</li>
+      <li>F 2 außerdem: Aufstehen nur mit gereichter Hand oder nach mehreren Versuchen; Treppe „in sichernder Begleitung möglich“; Dusche/Wanne „mit personeller Hilfe“.</li>
+      <li>Vorsicht, kommt in Block 4: „bloße Anwesenheit“ einer Person zählt bei Ängsten nicht (BRi 2026, S. 70).</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 3b · BEURTEILUNG DER SELBSTÄNDIGKEIT (BRi 5.8.3) ============ -->
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Selbständig heißt: allein" data-source="BRi 2026, S. 51–52 (Kap. 5.8.2–5.8.3)">
+  <div class="kicker">BRi 5.8.3 · Beurteilung der Selbständigkeit</div>
+  <h1>Selbständig heißt: allein.</h1>
+  <div class="grid-3" style="flex: 1; align-content: center; margin-top: -24px;">
+    <div class="card">
+      <div class="tag dark">mit Rollator, Haltegriff, Toilettensitz</div>
+      <h3>selbständig</h3>
+      <p>Hilfsmittel machen nicht unselbständig</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">langsam, mühsam, mit Pausen</div>
+      <h3>selbständig</h3>
+      <p>erschwert ist nicht unselbständig</p>
+    </div>
+    <div class="card-color bg-purple">
+      <div class="tag">eine andere Person muss helfen</div>
+      <h3>Beeinträchtigung</h3>
+      <p>nur personelle Hilfe zählt</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top: 0;">Kernfrage: Was schaffen Sie ohne Hilfe einer anderen Person?</div>
+  <aside class="notes">
+    <ul>
+      <li>Selbständigkeit = Fähigkeit, eine Handlung allein durchzuführen, ohne Unterstützung anderer oder unter Nutzung von Hilfsmitteln (BRi 2026, S. 52).</li>
+      <li>„Selbständig“: Durchführung möglicherweise erschwert, verlangsamt oder nur mit Hilfsmitteln – entscheidend ist, dass keine personelle Hilfe nötig ist (BRi 2026, S. 52).</li>
+      <li>Personelle Hilfe = alle unterstützenden Handlungen einer anderen Person, die nötig sind, damit die Aktivität gelingt (BRi 2026, S. 52).</li>
+      <li>Für die Beratung: Familien glauben oft, der Rollator „zählt“. Er senkt die Bewertung nicht – er macht selbständig.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Bewertet wird das Können" data-source="BRi 2026, S. 49, 51–52">
+  <h1>Bewertet wird das Können</h1>
+  <div class="grid-2" style="flex: 1; align-content: center; margin-top: -48px;">
+    <div class="card"><h3>Können, nicht Tun</h3><p>„Das macht immer meine Tochter“ zählt nicht. Entscheidend: Könnte sie es allein?</p></div>
+    <div class="card"><h3>Wer hilft, ist egal</h3><p>Angehörige oder Pflegedienst – für die Punkte gleich.</p></div>
+    <div class="card"><h3>Auch was nicht vorkommt</h3><p>Treppe wird bewertet, auch im Erdgeschoss. Duschen auch ohne Dusche.</p></div>
+    <div class="card"><h3>Wohnung zählt nicht</h3><p>Enges Bad, Stufen, hohe Wanne: spielen in den Modulen keine Rolle.</p></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Bewertet wird, ob die Person die Handlung praktisch durchführen kann – unerheblich, welche Hilfe sie tatsächlich bekommt (BRi 2026, S. 51–52).</li>
+      <li>Annahme: Die Person möchte die Handlung ausführen (BRi 2026, S. 51).</li>
+      <li>Ob Pflegepersonen oder Pflegekräfte helfen, spielt für die Bewertung keine Rolle – nur für die Hilfeplanung (BRi 2026, S. 52).</li>
+      <li>Nicht ausgeübte Handlungen werden trotzdem bewertet: Treppensteigen im Erdgeschoss, Duschen/Baden ohne Dusche oder Wanne (BRi 2026, S. 51).</li>
+      <li>Gegebenheiten des Wohnumfelds werden in Modul 1 bis 6 nicht berücksichtigt – weder hemmend noch fördernd (BRi 2026, S. 49). Sie gehören in F 1.4 und F 8.3 (Wohnumfeld).</li>
+      <li>In der Regel braucht eine Handlung körperliche und geistige Fähigkeiten (BRi 2026, S. 52).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Die vier Stufen" data-source="BRi 2026, S. 52–54 · Anlage 1 zu § 15 SGB XI">
+  <h1>Die vier Stufen</h1>
+  <div class="stufen">
+    <div class="stufe" style="background: var(--surface-soft);"><div class="n">0</div><h3>selbständig</h3><p>allein – auch langsam, auch mit Rollator</p></div>
+    <div class="stufe" style="background: #e4d0fd;"><div class="n">1</div><h3>überwiegend selbständig</h3><p>macht das meiste selbst – braucht Anstoß, Handreichung, jemanden in der Nähe</p></div>
+    <div class="stufe" style="background: var(--purple); color: #fff;"><div class="n">2</div><h3>überwiegend unselbständig</h3><p>macht nur wenig selbst – ständige Anleitung oder viel Übernahme</p></div>
+    <div class="stufe" style="background: #5b1d9e; color: #fff;"><div class="n">3</div><h3>unselbständig</h3><p>macht (fast) nichts selbst</p></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Gilt für Modul 1, 4 und 6 (BRi 2026, S. 52). Modul 2, 3 und 5 haben eigene Skalen – kommt gleich.</li>
+      <li>1 = größter Teil selbst, „geringer, mäßiger Aufwand“ für die Pflegeperson (BRi 2026, S. 53).</li>
+      <li>2 = nur geringer Anteil selbst, aber Ressourcen vorhanden; umfassende Anleitung, aufwendige Motivation oder Übernahme eines erheblichen Teils (BRi 2026, S. 54).</li>
+      <li>3 = kann nicht selbst durchführen oder steuern, auch nicht in Teilen; minimale Beteiligung zählt nicht (BRi 2026, S. 54).</li>
+      <li>In Modul 4 zählen Essen, Trinken und Toilette mehr (Anlage 1 zu § 15 SGB XI).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Welche Hilfe – welche Stufe?" data-source="BRi 2026, S. 53–54">
+  <h1>Welche Hilfe – welche Stufe?</h1>
+  <div class="grid-3" style="flex: 1; align-content: center; margin-top: -40px;">
+    <div class="card" style="background: #f4ecfe; border-color: #e4d0fd;">
+      <div class="tag dark">1 · überwiegend selbständig</div>
+      <ul class="hilfe">
+        <li>Zurechtlegen, Richten</li>
+        <li>Auffordern, Anstoß geben</li>
+        <li>bei Entscheidungen helfen</li>
+        <li>zwischendurch kontrollieren</li>
+        <li>einzelne Handreichungen</li>
+        <li><strong>dabei sein aus Sicherheitsgründen</strong></li>
+      </ul>
+    </div>
+    <div class="card-color bg-purple">
+      <div class="tag">2 · überwiegend unselbständig</div>
+      <ul class="hilfe">
+        <li>aufwendig motivieren</li>
+        <li>umfassend anleiten: vormachen, lenkend begleiten</li>
+        <li>ständig beaufsichtigen, sofort eingreifen</li>
+        <li>erheblichen Teil übernehmen</li>
+      </ul>
+    </div>
+    <div class="card-color" style="background: #5b1d9e;">
+      <div class="tag">3 · unselbständig</div>
+      <ul class="hilfe">
+        <li>alles oder fast alles übernehmen</li>
+        <li>Anleitung und Aufsicht reichen nicht</li>
+        <li>minimale Beteiligung zählt nicht</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Stufe 1, wenn eine oder mehrere dieser Hilfen nötig sind (BRi 2026, S. 53). Beispiel Zurechtlegen: Die Seife kann nicht von der Ablage genommen werden, sie muss in die Hand gegeben werden.</li>
+      <li>Anwesenheit aus Sicherheitsgründen (Sturzgefahr, Krampfanfälle) wird oft vergessen – sie führt schon zu Stufe 1 (BRi 2026, S. 53).</li>
+      <li>Stufe 2: Zurechtlegen, wiederholte Aufforderungen oder punktuelle Hilfe genügen nicht mehr (BRi 2026, S. 54).</li>
+      <li>Aufwendige Motivation: vor allem bei psychischen Erkrankungen mit Antriebsminderung – auch wenn die Person körperlich alles kann (BRi 2026, S. 54).</li>
+      <li>Partielle vs. ständige Aufsicht: Unterschied nur im Ausmaß – ständige, unmittelbare Eingreifbereitschaft (BRi 2026, S. 54).</li>
+      <li>Für die Beratung: Die Familie soll die Hilfe mit diesen Wörtern beschreiben – Zurechtlegen, Auffordern, Beaufsichtigen, Anleiten, Motivieren, Übernehmen.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Schwankungen und Tagesform" data-source="BRi 2026, S. 43, 52">
+  <h1>Gute Tage, schlechte Tage</h1>
+  <div class="grow" style="margin-top: -48px;">
+  <div class="week">
+    <div class="d on">Mo<span>Anleitung</span></div>
+    <div class="d">Di<span>Anstoß</span></div>
+    <div class="d on">Mi<span>Anleitung</span></div>
+    <div class="d on">Do<span>Anleitung</span></div>
+    <div class="d">Fr<span>Anstoß</span></div>
+    <div class="d on">Sa<span>Anleitung</span></div>
+    <div class="d">So<span>Anstoß</span></div>
+  </div>
+  <p class="lead" style="margin-top: 28px;">Stufe 1 oder 2? Entscheidend ist die <strong>ganze Woche</strong>.</p>
+  <div class="grid-3" style="margin-top: 40px;">
+    <div class="card"><h3>seltener als 1× pro Woche</h3><p>zählt nicht</p></div>
+    <div class="card"><h3>kürzer als 6 Monate</h3><p>zählt nicht</p></div>
+    <div class="card-color bg-purple"><h3>Tagesform</h3><p>muss in F 1.2 stehen</p></div>
+  </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Tritt eine Beeinträchtigung regelmäßig mindestens einmal pro Woche auf, aber nicht täglich, oder wechselnd stark: Bei der Wahl zwischen Stufe 1 und 2 zählt die Gesamtheit der Aktivität im Wochenverlauf (BRi 2026, S. 52).</li>
+      <li>Eine feste Rechenregel (z. B. „4 von 7 Tagen“) nennt die BRi nicht. Die Woche auf der Folie ist ein Beispiel.</li>
+      <li>Nicht berücksichtigt: voraussichtlich unter 6 Monaten oder seltener als einmal pro Woche. Ausnahmen in Modul 3 und 5 (BRi 2026, S. 52).</li>
+      <li>Tagesformschwankungen sind in der Anamnese aufzunehmen (BRi 2026, S. 43).</li>
+      <li>Für die Beratung: Bei schwankendem Zustand eine Woche lang aufschreiben lassen – Pflegetagebuch. Begutachtet wird oft an einem guten Tag.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Andere Skalen in Modul 2, 3 und 5" data-source="BRi 2026, S. 52, 59–60, 68, 83 · Anlage 1 zu § 15 SGB XI">
+  <h1>Nicht jedes Modul zählt gleich</h1>
+  <div class="grid-4" style="flex: 1; align-content: center; margin-top: -40px;">
+    <div class="card sc">
+      <div class="tag dark">Modul 1 · 4 · 6</div>
+      <h3>Kann sie es allein?</h3>
+      <div class="r"><b>0</b>selbständig</div>
+      <div class="r"><b>1</b>überwiegend selbständig</div>
+      <div class="r"><b>2</b>überwiegend unselbständig</div>
+      <div class="r"><b>3</b>unselbständig</div>
+    </div>
+    <div class="card sc">
+      <div class="tag dark">Modul 2</div>
+      <h3>Ist die Fähigkeit da?</h3>
+      <div class="r"><b>0</b>vorhanden</div>
+      <div class="r"><b>1</b>größtenteils vorhanden</div>
+      <div class="r"><b>2</b>in geringem Maße</div>
+      <div class="r"><b>3</b>nicht vorhanden</div>
+    </div>
+    <div class="card-color bg-purple sc">
+      <div class="tag">Modul 3</div>
+      <h3>Wie oft braucht sie Hilfe?</h3>
+      <div class="r"><b>0</b>nie / sehr selten</div>
+      <div class="r"><b>1</b>1–3× in 2 Wochen</div>
+      <div class="r"><b>3</b>mehrmals pro Woche</div>
+      <div class="r"><b>5</b>täglich</div>
+    </div>
+    <div class="card sc">
+      <div class="tag dark">Modul 5</div>
+      <h3>Wie oft hilft jemand?</h3>
+      <div class="r"><b>×</b>pro Tag</div>
+      <div class="r"><b>×</b>pro Woche</div>
+      <div class="r"><b>×</b>pro Monat</div>
+      <div class="r" style="color: var(--steel);">nur ärztlich angeordnet</div>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Modul 2 bewertet Fähigkeiten (geistige Funktionen), keine Aktivitäten. Egal, ob die Fähigkeit verloren oder nie ausgebildet wurde (BRi 2026, S. 59–60).</li>
+      <li>Modul 3: Häufigkeit des personellen Unterstützungsbedarfs, nicht des Verhaltens selbst. Punktwerte springen 0 – 1 – 3 – 5. Hier zählt auch „selten“ (BRi 2026, S. 68).</li>
+      <li>Modul 3 ist für Frau P. wichtig: Panikattacken mehrmals wöchentlich mit aktiver Hilfe wären „häufig“ = 3 Punkte.</li>
+      <li>Modul 5: nur ärztlich angeordnete Maßnahmen, voraussichtlich mindestens 6 Monate; Häufigkeit als volle Zahl pro Tag, Woche oder Monat. Ausnahme 5.16 Diät: vierstufige Skala (BRi 2026, S. 83; Anlage 1).</li>
+      <li>Immer gilt: 0 = keine Beeinträchtigung, je höher, desto stärker (BRi 2026, S. 54).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Quiz: Welche Stufe?" data-source="Beispiele nach BRi 2026, S. 51–54">
+  <div class="kicker">Mini-Quiz</div>
+  <h1 style="margin-bottom: 40px;">Welche Stufe?</h1>
+  <div class="grid-3 quiz" style="flex: 1; align-content: center; margin-top: -24px;">
+    <div class="card"><div class="q">A</div><p>Er steht mit dem Rollator allein auf. Es dauert zwei Minuten.</p></div>
+    <div class="card"><div class="q">B</div><p>Sie wäscht sich allein. Die Seife muss man ihr in die Hand geben.</p></div>
+    <div class="card"><div class="q">C</div><p>Sie duscht allein. Wegen Sturzgefahr muss jemand im Bad sein.</p></div>
+    <div class="card"><div class="q">D</div><p>Die Tochter duscht die Mutter immer. Die Mutter könnte es allein.</p></div>
+    <div class="card"><div class="q">E</div><p>Depression: Beim Anziehen muss man sie die ganze Zeit motivieren. Körperlich kann sie alles.</p></div>
+    <div class="card"><div class="q">F</div><p>Er hilft beim Anziehen mit, indem er den Arm hebt. Alles andere macht die Frau.</p></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Die Gruppe ruft die Stufe (0 bis 3) zu. Auflösung auf der nächsten Folie.</li>
+      <li>Die Beispiele sind eigene Alltagsbeispiele, abgeleitet aus den Definitionen der BRi (S. 51–54). Nur B (Seife) ist fast wörtlich das Beispiel der BRi (S. 53).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht" data-block="Selbständigkeit" data-title="Quiz: Auflösung" data-source="BRi 2026, S. 51–54">
+  <div class="kicker">Auflösung</div>
+  <h1 style="margin-bottom: 40px;">Welche Stufe?</h1>
+  <div class="grid-3 quiz" style="flex: 1; align-content: center; margin-top: -24px;">
+    <div class="card"><div class="q">A <span class="ans a0">0</span><span class="lbl">selbständig</span></div><p>langsam, mit Hilfsmittel – trotzdem allein</p></div>
+    <div class="card"><div class="q">B <span class="ans a1">1</span><span class="lbl">überwiegend selbständig</span></div><p>Zurechtlegen, Richten</p></div>
+    <div class="card"><div class="q">C <span class="ans a1">1</span><span class="lbl">überwiegend selbständig</span></div><p>Anwesenheit aus Sicherheitsgründen</p></div>
+    <div class="card"><div class="q">D <span class="ans a0">0</span><span class="lbl">selbständig</span></div><p>Können zählt, nicht Tun</p></div>
+    <div class="card"><div class="q">E <span class="ans a2">2</span><span class="lbl">überwiegend unselbständig</span></div><p>aufwendige Motivation während der ganzen Aktivität</p></div>
+    <div class="card"><div class="q">F <span class="ans a3">3</span><span class="lbl">unselbständig</span></div><p>minimale Beteiligung zählt nicht</p></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>A: selbständig – erschwert, verlangsamt, mit Hilfsmittel; keine personelle Hilfe (BRi 2026, S. 52).</li>
+      <li>B: überwiegend selbständig – „unmittelbares Zurechtlegen, Richten von Gegenständen“; Beispiel Seife (BRi 2026, S. 53).</li>
+      <li>C: überwiegend selbständig – „Anwesenheit aus Sicherheitsgründen“, z. B. Sturzgefahr (BRi 2026, S. 53).</li>
+      <li>D: selbständig – bewertet wird, ob die Person die Handlung durchführen kann, nicht welche Hilfe sie tatsächlich bekommt (BRi 2026, S. 51–52).</li>
+      <li>E: überwiegend unselbständig – aufwendige Motivation, vor allem bei Antriebsminderung (BRi 2026, S. 54).</li>
+      <li>F: unselbständig – Pflegeperson übernimmt alle oder nahezu alle Teilhandlungen; minimale Beteiligung wird nicht berücksichtigt (BRi 2026, S. 54).</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 3c · MODULE 1–6 ============ -->
+
+<section class="slide b-gutacht" data-block="Module 1–6" data-title="Kapitel: Module 1–6">
+  <div class="grow">
+    <div class="kicker">Block 3c</div>
+    <h1 class="hero">Die sechs Module</h1>
+    <p class="lead" style="margin-top: 32px;">Kriterien und Ausprägungen nach den Begutachtungs-Richtlinien</p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Je Modul: der Originaltext der BRi zum Modul, darunter alle Kriterien mit ihren Ausprägungen und Einzelpunkten aus den Bewertungstabellen (BRi 2026, S. 99–111).</li>
+      <li>Die Ziffern folgen dem Formulargutachten: 4.1.1 = Modul 1, Kriterium 1.</li>
+      <li>Kinder-Kriterien (4.4.K, 4.5.K) kommen in Block 6.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 1: Mobilität" data-source="BRi 2026, S. 55, 99">
+  <div class="kicker">Modul 1 · Gewichtung 10 %</div>
+  <h1>Mobilität</h1>
+  <p class="bri">„Die Einschätzung richtet sich ausschließlich danach, ob die Person in der Lage ist, ohne personelle Unterstützung eine Körperhaltung einzunehmen/zu wechseln und sich fortzubewegen. Zu beurteilen sind hier ausschließlich motorische Aspekte wie Körperkraft, Balance, Bewegungskoordination et cetera und nicht die zielgerichtete Fortbewegung.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>selbständig</th><th>überwiegend<br>selbständig</th><th>überwiegend<br>unselbständig</th><th>unselbständig</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.1.1</td><td class="k">Positionswechsel im Bett</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.1.2</td><td class="k">Halten einer stabilen Sitzposition</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.1.3</td><td class="k">Umsetzen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.1.4</td><td class="k">Fortbewegen innerhalb des Wohnbereichs</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.1.5</td><td class="k">Treppensteigen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Gewichtete Punkte: Summe 0–1 → 0 · 2–3 → 2,5 · 4–5 → 5 · 6–9 → 7,5 · 10–15 → 10 (BRi 2026, S. 99).</li>
+      <li>Typische Fehler: „selbständig“, obwohl immer jemand zur Sicherheit dabei sein muss – das ist „überwiegend selbständig“ (S. 53, 57, 58).</li>
+      <li>Hilfsmittel allein = selbständig. Muss es jedes Mal angereicht werden, ist das personelle Hilfe (S. 52, 56, 57).</li>
+      <li>4.1.5 Treppensteigen wird immer bewertet, auch ohne Treppe in der Wohnung (S. 51).</li>
+      <li>Nur Motorik. Orientierung gehört zu 4.2.2 (S. 55, 57). Aufstehen/Zubettgehen gehört zu 4.6.2, nicht zu 4.1.1 (S. 56).</li>
+      <li>Sitzen: Maßstab ist etwa die Dauer einer Mahlzeit oder eines Waschvorgangs (S. 56). Gehen: Anhaltsgröße mindestens acht Meter (S. 57).</li>
+      <li>Sonderfall 4.1.B: Gebrauchsunfähigkeit beider Arme und Beine → Pflegegrad 5 auch ohne 90 Punkte (S. 58–59).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 2: Kognition (4.2.1–4.2.8)" data-source="BRi 2026, S. 59, 100–101">
+  <div class="kicker">Modul 2 · Gewichtung 15 %</div>
+  <h1>Kognitive Fähigkeiten</h1>
+  <p class="bri">„Die Einschätzung bezieht sich bei den Ziffern F 4.2.1 bis F 4.2.8 ausschließlich auf die kognitiven Funktionen und Aktivitäten und nicht auf die motorische Umsetzung.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>Fähigkeit<br>vorhanden/<br>unbeeinträchtigt</th><th>Fähigkeit<br>größtenteils<br>vorhanden</th><th>Fähigkeit in<br>geringem Maße<br>vorhanden</th><th>Fähigkeit<br>nicht<br>vorhanden</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.2.1</td><td class="k">Erkennen von Personen aus dem näheren Umfeld</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.2</td><td class="k">Örtliche Orientierung</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.3</td><td class="k">Zeitliche Orientierung</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.4</td><td class="k">Erinnern an wesentliche Ereignisse oder Beobachtungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.5</td><td class="k">Steuern von mehrschrittigen Alltagshandlungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.6</td><td class="k">Treffen von Entscheidungen im Alltag</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.7</td><td class="k">Verstehen von Sachverhalten und Informationen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.8</td><td class="k">Erkennen von Risiken und Gefahren</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Volltext BRi S. 59 (Auszug): „Zu beurteilen sind hier lediglich Aspekte wie Erkennen, Entscheiden oder Steuern als Denkprozesse. […] Ausschließliche Beeinträchtigungen der Mobilität oder der Sinnesfunktionen zum Beispiel des Sehens sind hier somit nicht zu bewerten.“</li>
+      <li>„Für die Bewertung ist unerheblich, ob ein zuvor selbständiger Erwachsener eine Fähigkeit verloren hat oder nie ausgebildet hat.“ Bei Schwankungen zählt die Gesamtheit im Wochenverlauf (S. 59).</li>
+      <li>Gewichtete Punkte: Summe 0–1 → 0 · 2–5 → 3,75 · 6–10 → 7,5 · 11–16 → 11,25 · 17–33 → 15 (S. 101).</li>
+      <li>Typische Fehler: Im kurzen Gespräch „klar“ → überall 0. Angaben der Angehörigen fehlen (S. 51, 59).</li>
+      <li>4.2.2: Schwierigkeiten draußen bei sicherer Orientierung in der Wohnung = schon 1 (S. 61). 4.2.3: Schwierigkeiten ohne Uhr/Kalender = 1 (S. 61–62).</li>
+      <li>4.2.5: Steuern der Schrittfolge, nicht Motorik (S. 63). 4.2.6: Entscheiden nur mit Anleitung oder vorgegebenen Alternativen = 2 (S. 64).</li>
+      <li>4.2.8: Wer Gefahren erkennt, aber körperlich nicht ausweichen kann, hat die Fähigkeit (S. 65).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 2: Kommunikation (4.2.9–4.2.11)" data-source="BRi 2026, S. 59, 100–101">
+  <div class="kicker">Modul 2 · Gewichtung 15 %</div>
+  <h1>Kommunikative Fähigkeiten</h1>
+  <p class="bri">„Bei den Kriterien zur Kommunikation – Ziffern F 4.2.9 bis F 4.2.11 – sind auch die Auswirkungen von Hör-, Sprech- oder Sprachstörungen zu berücksichtigen.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>Fähigkeit<br>vorhanden/<br>unbeeinträchtigt</th><th>Fähigkeit<br>größtenteils<br>vorhanden</th><th>Fähigkeit in<br>geringem Maße<br>vorhanden</th><th>Fähigkeit<br>nicht<br>vorhanden</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.2.9</td><td class="k">Mitteilen von elementaren Bedürfnissen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.10</td><td class="k">Verstehen von Aufforderungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.2.11</td><td class="k">Beteiligen an einem Gespräch</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <p class="krit-note">Höchstsumme Modul 2: 33 Punkte · aus Modul 2 und 3 zählt nur der höhere gewichtete Wert</p>
+  <aside class="notes">
+    <ul>
+      <li>Hör-, Sprech- und Sprachstörungen zählen nur bei 4.2.9 bis 4.2.11 mit – bei 4.2.1 bis 4.2.8 nicht (S. 59).</li>
+      <li>4.2.9: Fehlendes Durstgefühl gehört nicht hierher, sondern zu 4.4.9 Trinken (S. 66).</li>
+      <li>Abhängigkeit von der Tagesform ist bei 4.2.10 ausdrücklich „in geringem Maße vorhanden“ (S. 67).</li>
+      <li>Modul 2 und 3 werden nicht addiert: nur der höhere gewichtete Wert zählt (§ 15 Abs. 3 SGB XI; BRi 2026, S. 101).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 3: Verhalten (4.3.1–4.3.6)" data-source="BRi 2026, S. 68, 102">
+  <div class="kicker">Modul 3 · Gewichtung 15 %</div>
+  <h1>Verhaltensweisen und psychische Problemlagen</h1>
+  <p class="bri">„Im Mittelpunkt dieses Moduls steht die Frage, inwieweit die Person ihr Verhalten ohne personelle Unterstützung steuern kann.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>nie oder<br>sehr selten</th><th>selten<br>(1- bis 3-mal in<br>2 Wochen)</th><th>häufig<br>(2-mal bis mehrmals<br>wöchentlich,<br>nicht täglich)</th><th>täglich</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.3.1</td><td class="k">Motorisch geprägte Verhaltensauffälligkeiten</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.2</td><td class="k">Nächtliche Unruhe</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.3</td><td class="k">Selbstbeschädigendes und autoaggressives Verhalten</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.4</td><td class="k">Beschädigen von Gegenständen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.5</td><td class="k">Physisch aggressives Verhalten gegenüber anderen Personen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.6</td><td class="k">Verbale Aggression</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Volltext BRi S. 68 (Auszug): Es geht um Unterstützung bei der Bewältigung belastender Emotionen (z. B. Panikattacken), beim Abbau psychischer Spannungen, bei der Impulssteuerung, bei der Förderung positiver Emotionen, bei der Vermeidung von Gefährdungen, bei Tendenz zu selbstschädigendem Verhalten.</li>
+      <li>„Von fehlender Selbststeuerung ist auch dann auszugehen, wenn ein Verhalten zwar nach Aufforderung abgestellt wird, aber danach immer wieder aufs Neue auftritt“ (S. 68).</li>
+      <li>Nicht berücksichtigt: vorübergehende psychische Problemlagen und gezielte herausfordernde Verhaltensweisen, z. B. bei Beziehungsproblemen (S. 68).</li>
+      <li>Skala: Die Tabelle auf S. 102 schreibt „nie oder selten“, der Text auf S. 68 und 103 „nie oder sehr selten“. Gemeint ist dasselbe.</li>
+      <li>Typische Fehler: Gezählt wird die Häufigkeit des Unterstützungsbedarfs, nicht des Verhaltens (S. 68). Ruhige Person beim Hausbesuch → überall 0 (S. 51, 68).</li>
+      <li>4.3.2: Einschlafschwierigkeiten zählen nicht. Andere nächtliche Hilfen (Toilette, Lagern) gehören zu 4.6.2 (S. 69).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 3: Verhalten (4.3.7–4.3.13)" data-source="BRi 2026, S. 68, 102–103">
+  <div class="kicker">Modul 3 · Gewichtung 15 %</div>
+  <h1>Verhaltensweisen und psychische Problemlagen</h1>
+  <p class="bri">„Ausschlaggebend ist, ob und wie oft die Verhaltensweisen eine personelle Unterstützung notwendig machen.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>nie oder<br>sehr selten</th><th>selten<br>(1- bis 3-mal in<br>2 Wochen)</th><th>häufig<br>(2-mal bis mehrmals<br>wöchentlich,<br>nicht täglich)</th><th>täglich</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.3.7</td><td class="k">Andere pflegerelevante vokale Auffälligkeiten</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.8</td><td class="k">Abwehr pflegerischer und anderer unterstützender Maßnahmen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.9</td><td class="k">Wahnvorstellungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.10</td><td class="k">Ängste</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.11</td><td class="k">Antriebslosigkeit bei depressiver Stimmungslage</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.12</td><td class="k">Sozial inadäquate Verhaltensweisen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+      <tr><td class="z">4.3.13</td><td class="k">Sonstige pflegerelevante inadäquate Handlungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">3</span></td><td class="p"><span class="pt s3">5</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Die Kriterien sind nicht abschließend definiert, sondern beispielhaft erläutert. Bei Kombination wird ein Ereignis nur einmal erfasst, z. B. 4.3.2 oder 4.3.10 (S. 68).</li>
+      <li>Gewichtete Punkte: Summe 0 → 0 · 1–2 → 3,75 · 3–4 → 7,5 · 5–6 → 11,25 · 7–65 → 15 (S. 103). Ein „häufig“ (3) und ein „selten“ (1) reichen schon für 7,5.</li>
+      <li>4.3.8: Die willentliche, selbstbestimmte Ablehnung gehört nicht hierher (S. 70).</li>
+      <li>4.3.10 Ängste: Bloße Anwesenheit ohne aktive Unterstützung zählt nicht (S. 70) – das ist der Streitpunkt bei Frau P. Ängste können auch bei rein körperlichen Erkrankungen entstehen (S. 70).</li>
+      <li>4.3.11: Antriebslosigkeit ist eine sehr schwere Form; Impulsbedarf bei reiner Demenz ist nicht gemeint (S. 71).</li>
+      <li>„Etwa einmal pro Woche“ ist selten (1), „zweimal pro Woche“ ist schon häufig (3) (S. 68).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 4: Selbstversorgung (4.4.1–4.4.7)" data-source="BRi 2026, S. 104">
+  <div class="kicker">Modul 4 · Gewichtung 40 %</div>
+  <h1>Selbstversorgung</h1>
+  <p class="bri">„Die Ausprägungen des Kriteriums der Ziffer 4.4.8 sowie die Ausprägungen der Ziffern F 4.4.9 und F 4.4.10 werden wegen ihrer besonderen Bedeutung für die pflegerische Versorgung stärker gewichtet.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>selbständig</th><th>überwiegend<br>selbständig</th><th>überwiegend<br>unselbständig</th><th>unselbständig</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.4.1</td><td class="k">Waschen des vorderen Oberkörpers</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.2</td><td class="k">Körperpflege im Bereich des Kopfes (Kämmen, Zahnpflege/Prothesenreinigung, Rasieren)</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.3</td><td class="k">Waschen des Intimbereichs</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.4</td><td class="k">Duschen und Baden einschließlich Waschen der Haare</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.5</td><td class="k">An- und Auskleiden des Oberkörpers</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.6</td><td class="k">An- und Auskleiden des Unterkörpers</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.7</td><td class="k">Mundgerechtes Zubereiten der Nahrung und Eingießen von Getränken</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Modul 4 hat in der BRi keinen eigenen Einleitungstext; es beginnt mit den „Angaben zur Versorgung“: Sonde/parenterale Ernährung, Harn- und Stuhlkontinenz, künstliche Ableitung (S. 72). Das Zitat stammt aus den Bewertungsregeln (S. 104).</li>
+      <li>Gewichtete Punkte: Summe 0–2 → 0 · 3–7 → 10 · 8–18 → 20 · 19–36 → 30 · 37–54 → 40 (S. 105).</li>
+      <li>Typische Fehler: Seife oder Kleidung muss direkt angereicht werden → „überwiegend selbständig“, nicht „selbständig“ (S. 53, 74).</li>
+      <li>Aufforderung oder Erinnerung nötig, obwohl körperlich alles geht → nicht selbständig (S. 53).</li>
+      <li>4.4.4 Duschen: Anwesenheit aus Sicherheitsgründen → „überwiegend selbständig“ (S. 75).</li>
+      <li>4.4.5/4.4.6: Bewertung unabhängig davon, ob solche Kleidung getragen wird (S. 76). Die Kleiderwahl gehört zu 4.2.6.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 4: Selbstversorgung (4.4.8–4.4.13)" data-source="BRi 2026, S. 104–105">
+  <div class="kicker">Modul 4 · Gewichtung 40 %</div>
+  <h1>Selbstversorgung</h1>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>selbständig</th><th>überwiegend<br>selbständig</th><th>überwiegend<br>unselbständig</th><th>unselbständig</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="z">4.4.8</td><td class="k">Essen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">3</span></td><td class="p"><span class="pt s2">6</span></td><td class="p"><span class="pt s3">9</span></td></tr>
+      <tr class="hl"><td class="z">4.4.9</td><td class="k">Trinken</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">2</span></td><td class="p"><span class="pt s2">4</span></td><td class="p"><span class="pt s3">6</span></td></tr>
+      <tr class="hl"><td class="z">4.4.10</td><td class="k">Benutzen einer Toilette oder eines Toilettenstuhls</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">2</span></td><td class="p"><span class="pt s2">4</span></td><td class="p"><span class="pt s3">6</span></td></tr>
+      <tr><td class="z">4.4.11</td><td class="k">Bewältigen der Folgen einer Harninkontinenz und Umgang mit Dauerkatheter und Urostoma</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.4.12</td><td class="k">Bewältigen der Folgen einer Stuhlinkontinenz und Umgang mit Stoma</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <table class="krit" style="margin-top: 30px;">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>keine,<br>nicht täglich oder<br>nicht auf Dauer</th><th>täglich, zusätzlich<br>zu oraler Nahrung</th><th>ausschließlich<br>oder nahezu<br>ausschließlich</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.4.13</td><td class="k">Ernährung parenteral oder über Sonde</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s3">6</span></td><td class="p"><span class="pt s2">3</span></td></tr>
+    </tbody>
+  </table>
+  <p class="krit-note">4.4.11 und 4.4.12 zählen nur bei „überwiegend“ oder „komplett inkontinent“ oder künstlicher Ableitung · Höchstsumme 54</p>
+  <aside class="notes">
+    <ul>
+      <li>Essen zählt dreifach (0/3/6/9), Trinken und Toilette doppelt (0/2/4/6) (S. 104).</li>
+      <li>4.4.13: Zusätzlich zur oralen Nahrung = 6 Punkte, ausschließlich = 3 Punkte (S. 105). Grund: Bei zusätzlicher Sondenernährung ist der personelle Aufwand höher, weil immer wieder an- und abgestöpselt werden muss; ausschließliche Sondenernährung läuft schneller. Kann die Person die Sondenernährung selbst durchführen, gibt es 0 (S. 105).</li>
+      <li>4.4.11/4.4.12 gehen nur in die Summe ein bei „überwiegend inkontinent“, „komplett inkontinent“ oder künstlicher Ableitung von Stuhl oder Harn (S. 105).</li>
+      <li>Typische Fehler: Essen/Trinken nur motorisch geprüft – es zählt auch, ob die nötige Menge erkannt und aufgenommen wird (S. 78). Aspirationsgefahr mit ständiger Eingreifbereitschaft → „überwiegend unselbständig“ (S. 78–79).</li>
+      <li>4.4.10 wird auch bei Katheter oder Inkontinenzmaterial bewertet (S. 79). 4.4.8/4.4.9 auch bei Sondenernährung (S. 78).</li>
+      <li>Kontinenz-Stufen in F 4.4 („Angaben zur Versorgung“): ständig – überwiegend – überwiegend inkontinent – komplett inkontinent (S. 72). Der Schritt zu „überwiegend inkontinent“ entscheidet, ob 4.4.11 zählt.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 5: Kriterien 4.5.1–4.5.7" data-source="BRi 2026, S. 82–83, 106">
+  <div class="kicker">Modul 5 · Gewichtung 20 %</div>
+  <h1>Krankheits- und therapiebedingte Anforderungen</h1>
+  <p class="bri">„[…] insbesondere der „krankheitsbezogenen Arbeit“, die direkt auf die Kontrolle von Erkrankungen und Symptomen sowie auf die Durchführung therapeutischer Interventionen bezogen ist.“</p>
+  <table class="krit m5">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>entfällt oder<br>selbständig</th><th>pro Tag</th><th>pro Woche</th><th>pro Monat</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.5.1</td><td class="k">Medikation</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.2</td><td class="k">Injektionen (subcutan oder intramuskulär)</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.3</td><td class="k">Versorgung intravenöser Zugänge (zum Beispiel Port)</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.4</td><td class="k">Absaugen und Sauerstoffgabe</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.5</td><td class="k">Einreibungen oder Kälte- und Wärmeanwendungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.6</td><td class="k">Messung und Deutung von Körperzuständen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.7</td><td class="k">Körpernahe Hilfsmittel</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Volltext BRi S. 82 (Auszug): Es geht „ausdrücklich nicht darum, den Bedarf an Maßnahmen der häuslichen Krankenpflege beziehungsweise Behandlungspflege nach dem Fünften Buch einzuschätzen“. Der Hilfebedarf liegt häufig bei Anleitung, Motivation oder Schulung.</li>
+      <li>Was zählt: ärztlich angeordnet, auf eine Erkrankung ausgerichtet, voraussichtlich mindestens sechs Monate, nicht selbständig durchführbar (S. 83).</li>
+      <li>Eintrag: eine volle Zahl pro Tag oder Woche oder Monat (S. 83). Hilfe des Pflegedienstes zählt, auch wenn die Krankenkasse zahlt (S. 83).</li>
+      <li>Typische Fehler: Medikamente werden gerichtet, trotzdem „selbständig“ – schon das wöchentliche Stellen ist Hilfe (S. 84). Tabletten, Augentropfen und Spray sind getrennte Maßnahmen (S. 84).</li>
+      <li>4.5.6: Messen allein reicht nicht – die Person muss die Werte auch deuten können (S. 85). 4.5.7: Kompressionsstrümpfe gehören hierher (S. 76, 85).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 5: Kriterien 4.5.8–4.5.11" data-source="BRi 2026, S. 107">
+  <div class="kicker">Modul 5 · Gewichtung 20 %</div>
+  <h1>Krankheits- und therapiebedingte Anforderungen</h1>
+  <div class="grow" style="margin-top: -40px;">
+  <table class="krit m5">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>entfällt oder<br>selbständig</th><th>pro Tag</th><th>pro Woche</th><th>pro Monat</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.5.8</td><td class="k">Verbandswechsel und Wundversorgung</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.9</td><td class="k">Versorgung mit Stoma</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.10</td><td class="k">Regelmäßige Einmalkatheterisierung und Nutzung von Abführmethoden</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+      <tr><td class="z">4.5.11</td><td class="k">Therapiemaßnahmen in häuslicher Umgebung</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td><td class="p"><span class="cnt">… ×</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Diese vier Kriterien werden zusammengezählt und getrennt von 4.5.1–4.5.7 gewertet – mit anderen Schwellen (S. 107, 109).</li>
+      <li>4.5.11: Eigenübungen aus einer Heilmitteltherapie (z. B. Krankengymnastik, Atem-, Logopädie-Übungen, Bobath, Vojta), aufwendige Sekretelimination, Bauchfelldialyse. Nicht: Therapie durch Therapeuten im Hausbesuch, Prophylaxen, aktivierende Pflege (S. 86).</li>
+      <li>4.5.10: Abführmethoden sind Klistier, Einlauf, digitale Ausräumung. Die bloße Gabe von Abführmitteln gehört zu 4.5.1, der Dauerkatheter zu 4.4.11 (S. 80, 86).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 5: Kriterien 4.5.12–4.5.16" data-source="BRi 2026, S. 107–108">
+  <div class="kicker">Modul 5 · Gewichtung 20 %</div>
+  <h1>Krankheits- und therapiebedingte Anforderungen</h1>
+  <table class="krit m5">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>entfällt oder<br>selbständig</th><th>täglich</th><th>je Woche<br>mal</th><th>je Monat<br>mal</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.5.12</td><td class="k">Zeit- und technikintensive Maßnahmen in häuslicher Umgebung</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="mul">60</span></td><td class="p"><span class="mul">× 8,6</span></td><td class="p"><span class="mul">× 2</span></td></tr>
+      <tr><td class="z">4.5.13</td><td class="k">Arztbesuche</td><td class="p"><span class="pt s0">0</span></td><td class="p">–</td><td class="p"><span class="mul">× 4,3</span></td><td class="p"><span class="mul">× 1</span></td></tr>
+      <tr><td class="z">4.5.14</td><td class="k">Besuche anderer medizinischer oder therapeutischer Einrichtungen (bis zu 3 Stunden)</td><td class="p"><span class="pt s0">0</span></td><td class="p">–</td><td class="p"><span class="mul">× 4,3</span></td><td class="p"><span class="mul">× 1</span></td></tr>
+      <tr><td class="z">4.5.15</td><td class="k">Zeitlich ausgedehnte Besuche anderer medizinischer oder therapeutischer Einrichtungen (länger als 3 Stunden)</td><td class="p"><span class="pt s0">0</span></td><td class="p">–</td><td class="p"><span class="mul">× 8,6</span></td><td class="p"><span class="mul">× 2</span></td></tr>
+    </tbody>
+  </table>
+  <table class="krit" style="margin-top: 30px;">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>selbständig</th><th>überwiegend<br>selbständig</th><th>überwiegend<br>unselbständig</th><th>unselbständig</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.5.16</td><td class="k">Einhalten einer Diät und anderer krankheits- oder therapiebedingter Verhaltensvorschriften</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>4.5.12 bis 4.5.15: Hier wird nicht auf den Tag umgerechnet, sondern jede Maßnahme mit Punkten multipliziert. 4,3 = vier Maßnahmen à 1 Punkt in 28 Tagen, hochgerechnet auf 30 Tage; 8,6 ist das Doppelte (S. 109).</li>
+      <li>Nur 4.5.12 kann regelmäßig täglich vorkommen, z. B. invasive Beatmung → 60 Punkte (S. 110).</li>
+      <li>4.5.13 Arztbesuche: Unterstützung auf dem Weg oder beim Besuch zählt (S. 87). Drei-Stunden-Grenze bei 4.5.14/4.5.15 mit Fahrtzeit (S. 87–88).</li>
+      <li>4.5.16 ist das einzige Kriterium in Modul 5 mit den vier Stufen der Selbständigkeit. Bewertet wird die Einsichtsfähigkeit bei einer ärztlich angeordneten Diät oder Vorschrift zu vitalen Funktionen; die Vorschriften sind einzeln zu benennen. Gesunde Lebensführung und bewusste Ablehnung bei klarem Verstand zählen nicht (S. 88–89, 110).</li>
+      <li>Bei Kindern kommt 4.5.K (Frühförderung, × 4,3 / × 1) dazu – Block 6.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 5: So entstehen die gewichteten Punkte" data-source="BRi 2026, S. 108–110 · Anlage 2 zu § 15 SGB XI">
+  <div class="kicker">Modul 5 · Rechnung</div>
+  <h1>Vier Teile, eine Summe</h1>
+  <div class="grow" style="margin-top: -30px;">
+  <div class="m5calc">
+    <div class="card">
+      <div class="tag dark">4.5.1 – 4.5.7</div>
+      <h3>Summe, Ø pro Tag</h3>
+      <div class="r"><b>0</b>unter 1 × täglich</div>
+      <div class="r"><b>1</b>1 bis 3 × täglich</div>
+      <div class="r"><b>2</b>mehr als 3 bis 8 × täglich</div>
+      <div class="r"><b>3</b>mehr als 8 × täglich</div>
+    </div>
+    <div class="card">
+      <div class="tag dark">4.5.8 – 4.5.11</div>
+      <h3>Summe, Ø pro Tag</h3>
+      <div class="r"><b>0</b>unter 1 × wöchentlich</div>
+      <div class="r"><b>1</b>ein- bis mehrmals wöchentlich</div>
+      <div class="r"><b>2</b>1 bis unter 3 × täglich</div>
+      <div class="r"><b>3</b>mindestens 3 × täglich</div>
+    </div>
+    <div class="card">
+      <div class="tag dark">4.5.12 – 4.5.15</div>
+      <h3>Summe der Punkte</h3>
+      <div class="r"><b>0</b>unter 4,3</div>
+      <div class="r"><b>1</b>4,3 bis unter 8,6</div>
+      <div class="r"><b>2</b>8,6 bis unter 12,9</div>
+      <div class="r"><b>3</b>12,9 bis unter 60</div>
+      <div class="r"><b>6</b>60 und mehr</div>
+    </div>
+    <div class="card">
+      <div class="tag dark">4.5.16</div>
+      <h3>Stufe</h3>
+      <div class="r"><b>0</b>entfällt oder selbständig</div>
+      <div class="r"><b>1</b>überwiegend selbständig</div>
+      <div class="r"><b>2</b>überwiegend unselbständig</div>
+      <div class="r"><b>3</b>unselbständig</div>
+    </div>
+  </div>
+  <div class="wstrip">
+    <div class="h">Summe der<br>Einzelpunkte →<br>gewichtete Punkte</div>
+    <div class="c" style="background: var(--stone);"><small>Summe 0</small><b>0</b></div>
+    <div class="c" style="background: #c79bfa;"><small>Summe 1</small><b>5</b></div>
+    <div class="c" style="background: #b273f8;"><small>Summe 2–3</small><b>10</b></div>
+    <div class="c" style="background: var(--purple);"><small>Summe 4–5</small><b>15</b></div>
+    <div class="c" style="background: #5b1d9e;"><small>Summe 6–15</small><b>20</b></div>
+  </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Schritt 1: 4.5.1–4.5.7 zusammenzählen, in Ø pro Tag umrechnen (Woche : 7, Monat : 30) → 0 bis 3 Einzelpunkte (S. 108).</li>
+      <li>Schritt 2: 4.5.8–4.5.11 genauso, aber mit anderen Schwellen → 0 bis 3 (S. 109).</li>
+      <li>Schritt 3: 4.5.12–4.5.15 je Maßnahme mit 4,3 / 8,6 / 1 / 2 / 60 multiplizieren, addieren → 0, 1, 2, 3 oder 6 (S. 109–110).</li>
+      <li>Schritt 4: 4.5.16 als Stufe 0 bis 3 (S. 110).</li>
+      <li>Summe der vier Teile (höchstens 15) → gewichtete Punkte 0 / 5 / 10 / 15 / 20 (S. 110; Anlage 2).</li>
+      <li>Bei allen Rechenschritten wird auf die 4. Stelle nach dem Komma gerundet (S. 108, Fußnote 13).</li>
+      <li>Originalwortlaut der Schwellen 4.5.1–4.5.7: „keine oder seltener als einmal täglich“, „mindestens ein- bis maximal dreimal täglich“, „mehr als dreimal bis maximal achtmal täglich“, „mehr als achtmal täglich“ (S. 108). 4.5.8–4.5.11: „nie oder seltener als einmal wöchentlich“, „ein- bis mehrmals wöchentlich“, „ein- bis unter dreimal täglich“, „mindestens dreimal täglich“ (S. 109).</li>
+      <li>Beispiele der BRi: 3 × täglich Medikamente + 3 × monatlich Injektion + 2 × wöchentlich Wärme = 3,4 pro Tag → 2 Punkte (S. 109). 1 × monatlich langer Besuch (2) + 1 × wöchentlich Arzt (4,3) = 6,3 → 1 Punkt (S. 110).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 5: 90 oder 91 Maßnahmen im Monat" data-source="Rechenbeispiel nach BRi 2026, S. 108, 110 · Anlage 2 zu § 15 SGB XI">
+  <div class="kicker">Modul 5 · Beispiel</div>
+  <h1>90 oder 91?</h1>
+  <div class="grid-2 ex" style="flex: 1; align-content: center; margin-top: -20px;">
+    <div class="card">
+      <div class="tag dark">3 × täglich Medikamente</div>
+      <p class="line">3 × 30 Tage = <strong>90 × im Monat</strong></p>
+      <p class="line">90 : 30 = <strong>3,0 pro Tag</strong></p>
+      <p class="line">„1 bis 3 × täglich“ → <strong>1 Einzelpunkt</strong></p>
+      <div class="big"><span class="bignum">5</span><span>gewichtete Punkte</span></div>
+    </div>
+    <div class="card-color bg-purple">
+      <div class="tag">… und 1 × im Monat mehr</div>
+      <p class="line"><strong>91 × im Monat</strong></p>
+      <p class="line">91 : 30 = <strong>3,0333 pro Tag</strong></p>
+      <p class="line">„mehr als 3 × täglich“ → <strong>2 Einzelpunkte</strong></p>
+      <div class="big"><span class="bignum">10</span><span>gewichtete Punkte</span></div>
+    </div>
+  </div>
+  <div class="row" style="align-items: center; gap: 40px; margin-top: 32px;">
+    <div class="callout" style="margin-top: 0;">Eine Maßnahme im Monat mehr = 5 gewichtete Punkte mehr</div>
+    <p class="small">Annahme: sonst keine Punkte in Modul 5</p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Annahme: Es gibt in Modul 5 sonst keine Punkte. Dann entscheidet allein der Teil 4.5.1–4.5.7.</li>
+      <li>3,0 pro Tag ist „mindestens ein- bis maximal dreimal täglich“ = 1 Punkt; jeder Wert über 3,0 ist „mehr als dreimal“ = 2 Punkte (S. 108).</li>
+      <li>Summe 1 → 5 gewichtete Punkte, Summe 2 → 10 gewichtete Punkte (S. 110; Anlage 2).</li>
+      <li>Das „1 × im Monat mehr“ kann eine weitere Maßnahme in 4.5.1–4.5.7 sein, z. B. eine monatliche Injektion (4.5.2): 3 + 1 : 30 = 3,0333.</li>
+      <li>Die BRi selbst nennt ein ähnliches Beispiel: meistens dreimal, an manchen Tagen viermal → 2 Punkte (S. 109).</li>
+      <li>Botschaft: Bei Modul 5 lohnt sich genaues Nachzählen – siehe Block 4 Widerspruch.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-gutacht mod" data-block="Module 1–6" data-title="Modul 6: Alltagsleben und soziale Kontakte" data-source="BRi 2026, S. 90, 111">
+  <div class="kicker">Modul 6 · Gewichtung 15 %</div>
+  <h1 style="font-size: 62px;">Gestaltung des Alltagslebens und sozialer Kontakte</h1>
+  <p class="bri">„Zu bewerten ist, ob die Person die jeweilige Aktivität durchführen kann. Es ist unerheblich, ob die Beeinträchtigungen der Selbständigkeit aufgrund von Schädigungen somatischer oder mentaler Funktionen bestehen oder ob Teilaspekte bereits in anderen Modulen berücksichtigt worden sind.“</p>
+  <table class="krit">
+    <thead><tr><th></th><th class="k">Kriterium</th><th>selbständig</th><th>überwiegend<br>selbständig</th><th>überwiegend<br>unselbständig</th><th>unselbständig</th></tr></thead>
+    <tbody>
+      <tr><td class="z">4.6.1</td><td class="k">Gestaltung des Tagesablaufs und Anpassung an Veränderungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.6.2</td><td class="k">Ruhen und Schlafen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.6.3</td><td class="k">Sichbeschäftigen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.6.4</td><td class="k">Vornehmen von in die Zukunft gerichteten Planungen</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.6.5</td><td class="k">Interaktion mit Personen im direkten Kontakt</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+      <tr><td class="z">4.6.6</td><td class="k">Kontaktpflege zu Personen außerhalb des direkten Umfeldes</td><td class="p"><span class="pt s0">0</span></td><td class="p"><span class="pt s1">1</span></td><td class="p"><span class="pt s2">2</span></td><td class="p"><span class="pt s3">3</span></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes">
+    <ul>
+      <li>Gewichtete Punkte: Summe 0 → 0 · 1–3 → 3,75 · 4–6 → 7,5 · 7–11 → 11,25 · 12–18 → 15 (S. 111).</li>
+      <li>Typische Fehler: überall „selbständig“, weil die Person geistig klar ist – auch körperliche Ursachen zählen (S. 90).</li>
+      <li>4.6.2: Nächtliche Hilfen (Toilette, Lagern, Orientierung) zählen hier; ab regelmäßig drei Hilfen pro Nacht „unselbständig“ (S. 91). Hilfe beim Zubettgehen und Aufstehen schon „überwiegend selbständig“ (S. 91).</li>
+      <li>Kürzung, „weil das schon in Modul 1 oder 4 steht“, ist nach der BRi unerheblich (S. 90). Nächtliche Medikamentengabe gehört aber nur in Modul 5 (S. 91).</li>
+      <li>4.6.3: Sitzt sie nur vor dem Fernseher, oder wählt und steuert sie die Beschäftigung selbst? (S. 92)</li>
+      <li>4.6.1/4.6.4: Erinnerungshilfen → „überwiegend selbständig“ (S. 90, 93). 4.6.5/4.6.6: Sprech-, Sprach-, Hörprobleme zählen (S. 94–95).</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 4 · WIDERSPRUCH ============ -->
+
+<section class="slide b-widerspruch" data-block="Widerspruch" data-title="Wie schreibt man einen Widerspruch?" data-source="Fall Frau P. (anonymisiert, nicht öffentlich) · Kursunterlage, S. 246">
+  <div class="grow">
+    <div class="kicker">Block 4 · Widerspruch</div>
+    <h1 class="hero" style="font-size: 104px;">Wie schreibt man einen Widerspruch?</h1>
+    <div class="flow flow-sm" style="margin-top: 56px; gap: 8px; flex-wrap: nowrap;">
+      <span class="step">1 Frist sichern</span><span class="arrow">→</span>
+      <span class="step">2 Gutachten lesen</span><span class="arrow">→</span>
+      <span class="step">3 Fehler finden</span><span class="arrow">→</span>
+      <span class="step">4 Alltagsbeispiele</span><span class="arrow">→</span>
+      <span class="step">5 Hebel rechnen</span><span class="arrow">→</span>
+      <span class="step fill">6 Schreiben</span>
+    </div>
+    <div class="doclinks" style="margin-top: 64px;">
+      <a class="doclink" href="../raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Gutachten Frau P. öffnen</a>
+      <a class="doclink" href="../raw/dummy_gutachten/widerspruch_p_frau_20260626.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Widerspruch Frau P. öffnen</a>
+    </div>
+    <p class="small" style="margin-top: 20px;">Die beiden PDFs öffnen sich nur auf dem Rechner des Dozenten. Sie werden nicht veröffentlicht.</p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Ablauf: Gutachten Frau P. gemeinsam im Adobe Reader durchgehen, am Ende den Widerspruch.</li>
+      <li>1 Frist: in der Regel ein Monat; der Widerspruch muss nicht sofort begründet werden – kurz einlegen, Begründung ankündigen (Kursunterlage, S. 246).</li>
+      <li>2 Gutachten anfordern und lesen. 3 Mit der Checkliste prüfen: Liste der Fehler mit Fundstellen.</li>
+      <li>4 Alltagsbeispiele mit den Angehörigen sammeln: konkrete Häufigkeiten und Hilfehandlungen.</li>
+      <li>5 Hebel rechnen: Welche Punkte ändern den Pflegegrad – und welches Risiko besteht?</li>
+      <li>6 Schreiben aufbauen: je Kriterium Fundstelle im Gutachten, Maßstab der BRi, Alltagsbeispiel, gewünschte Bewertung; Antrag und Hilfsantrag.</li>
+      <li>Frau P.: 12,5 Punkte = Pflegegrad 1. Nicht nur Modul 3: Kognitive Defizite werden im Gutachten erwähnt, im Befund aber nicht wirklich widerlegt. Deshalb ist auch die „selbständige“ Medikamentengabe (Modul 5) nicht nachvollziehbar.</li>
+      <li>Schwachstelle im Widerspruch: „bloße Anwesenheit“ bei Ängsten zählt nicht (BRi 2026, S. 70).</li>
+      <li>Grundlage: Wiki-Seiten widerspruch-schreiben, fall-frau-p-widerspruch, gutachten-pruefen-checkliste.</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 5 · PNOG ============ -->
+
+<section class="slide b-pnog" data-block="PNOG" data-title="Kapitel: PNOG">
+  <div class="grow">
+    <div class="kicker">Block 5</div>
+    <h1 class="hero">Das PNOG</h1>
+    <p class="lead" style="margin-top: 32px;">Pflegeneuordnungsgesetz: Was sich bei der Begutachtung ändern soll</p>
+    <div style="margin-top: 40px;"><span class="entwurf">Entwurf – noch nicht verabschiedet</span></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Stand 07.12.2026: Das PNOG ist nicht beschlossen. Grundlage ist der Referentenentwurf (Stand 30.09.2026). Geplanter Stichtag 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).</li>
+      <li>Das Einigungspapier vom 03.12.2026 erwähnt die Schwellenwerte nicht (PNOG-Einigung, S. 2).</li>
+      <li>Bis zur Verkündung gelten die heutigen Werte 12,5 / 27 / 47,5 / 70 / 90 (§ 15 Abs. 3 SGB XI).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-pnog" data-block="PNOG" data-title="Höhere Schwellenwerte" data-source="§ 15 Abs. 3 SGB XI · PNOG-RefE, Art. 1 Nr. 16, S. 31–32">
+  <div class="kicker">Schraube 1</div>
+  <h1>Die Schwellen steigen</h1>
+  <div class="grow" style="margin-top: -40px;">
+    <div class="pg5">
+      <div></div>
+      <div class="c hd">PG 1</div><div class="c hd">PG 2</div><div class="c hd">PG 3</div><div class="c hd">PG 4</div><div class="c hd">PG 5</div>
+      <div class="h">heute ab</div>
+      <div class="c">12,5</div><div class="c">27</div><div class="c">47,5</div><div class="c">70</div><div class="c">90</div>
+      <div class="h">geplant ab</div>
+      <div class="c new">15<small>+ 2,5</small></div><div class="c new">30<small>+ 3</small></div><div class="c new">50<small>+ 2,5</small></div><div class="c">70<small>gleich</small></div><div class="c">90<small>gleich</small></div>
+    </div>
+    <div class="row" style="align-items: center; gap: 40px; margin-top: 48px;">
+      <div class="callout" style="margin-top: 0;">12,5 bis unter 15 Punkte: künftig kein Pflegegrad</div>
+      <span class="entwurf">Entwurf – noch nicht verabschiedet</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Wirkung: 12,5 bis unter 15 → kein Pflegegrad statt PG 1. 27 bis unter 30 → PG 1 statt PG 2. 47,5 bis unter 50 → PG 2 statt PG 3 (eigene Gegenüberstellung aus § 15 Abs. 3 SGB XI und PNOG-RefE, S. 31–32).</li>
+      <li>Weil alle gewichteten Punkte Vielfache von 1,25 sind, betrifft das je Band nur zwei Werte: 12,5 und 13,75 – 27,5 und 28,75 – 47,5 und 48,75.</li>
+      <li>Kinder bis 18 Monate: gleiche Verschiebung, weiter eine Stufe höher (§ 15 Abs. 7; PNOG-RefE, S. 32) – Block 6.</li>
+      <li>Begründung: Rückkehr zu den Schwellen, die der Expertenbeirat 2013 empfohlen hatte; Bezug auf die IGES-Studie (PNOG-RefE, S. 191, 238).</li>
+      <li>Bestandsschutz: Wer schon einen Pflegegrad hat, verliert ihn nicht allein wegen der Reform. Für neue Anträge zählt das Antragsdatum (§ 142b Abs. 1–2 PNOG-RefE, S. 62).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-pnog" data-block="PNOG" data-title="Neue Anlage 2" data-source="Anlage 2 zu § 15 SGB XI · PNOG-RefE, Art. 1 Nr. 89, S. 63–64">
+  <div class="kicker">Schraube 2</div>
+  <h1>Mehr Einzelpunkte für dieselben Punkte</h1>
+  <div class="grow" style="margin-top: -40px;">
+    <table class="anl">
+      <thead><tr><th class="k">Modul</th><th></th><th>keine</th><th>geringe</th><th>erhebliche</th><th>schwere</th><th>schwerste</th></tr></thead>
+      <tbody>
+        <tr><td class="k" rowspan="2">1 Mobilität</td><td class="f">heute</td><td>0–1</td><td>2–3</td><td>4–5</td><td>6–9</td><td>10–15</td></tr>
+        <tr><td class="f">geplant</td><td>0–1</td><td>2–3</td><td class="chg">4–6</td><td class="chg">7–9</td><td>10–15</td></tr>
+        <tr class="w"><td></td><td class="f">gewichtet</td><td>0</td><td>2,5</td><td>5</td><td>7,5</td><td>10</td></tr>
+        <tr><td class="k" rowspan="2">4 Selbstversorgung</td><td class="f">heute</td><td>0–2</td><td>3–7</td><td>8–18</td><td>19–36</td><td>37–54</td></tr>
+        <tr><td class="f">geplant</td><td class="chg">0–3</td><td class="chg">4–9</td><td class="chg">10–24</td><td class="chg">25–39</td><td class="chg">40–54</td></tr>
+        <tr class="w"><td></td><td class="f">gewichtet</td><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr>
+        <tr><td class="k" rowspan="2">6 Alltagsleben</td><td class="f">heute</td><td>0</td><td>1–3</td><td>4–6</td><td>7–11</td><td>12–18</td></tr>
+        <tr><td class="f">geplant</td><td class="chg">0–1</td><td class="chg">2–3</td><td>4–6</td><td>7–11</td><td>12–18</td></tr>
+        <tr class="w"><td></td><td class="f">gewichtet</td><td>0</td><td>3,75</td><td>7,5</td><td>11,25</td><td>15</td></tr>
+      </tbody>
+    </table>
+    <p class="krit-note">Summe der Einzelpunkte je Modul · Module 2, 3 und 5 und alle gewichteten Punkte bleiben gleich · <span class="entwurf">Entwurf – noch nicht verabschiedet</span></p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Größte Wirkung in Modul 4: Bei 3, bei 8–9, bei 19–24 und bei 37–39 Einzelpunkten gibt es 10 gewichtete Punkte weniger (eigene Rechnung aus Anlage 2 und PNOG-RefE, S. 63–64).</li>
+      <li>Modul 1: 6 Einzelpunkte bringen 5 statt 7,5. Modul 6: 1 Einzelpunkt bringt 0 statt 3,75.</li>
+      <li>Unverändert: Anlage 1 (Einzelpunkte je Kriterium), Gewichtung 10/15/40/20/15 %, Module 2, 3, 5 (im Entwurf keine Änderung gefunden).</li>
+      <li>Laut Begründung „Anknüpfung an die vom Expertenbeirat im Jahr 2013 empfohlenen Werte“ (PNOG-RefE, S. 238).</li>
+      <li>Beide Schrauben zusammen machen es schwerer, einen Pflegegrad zu erreichen – auch oben: 37 Einzelpunkte in Modul 4 kosten 10 Punkte Abstand zu PG 5.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-pnog" data-block="PNOG" data-title="Frau P. nach dem PNOG" data-source="Fall Frau P., F 5 · Anlage 2 SGB XI · PNOG-RefE, S. 31–32, 63–64 · eigene Rechnung">
+  <div class="kicker">Fall Frau P.</div>
+  <h1>Dasselbe Gutachten, neues Recht</h1>
+  <div class="grid-2 ex" style="flex: 1; align-content: center; margin-top: -30px;">
+    <div class="card">
+      <div class="tag dark">heute</div>
+      <p class="line">Modul 1: 2 Einzelpunkte → <strong>2,5</strong></p>
+      <p class="line">Modul 4: 3 Einzelpunkte → <strong>10</strong></p>
+      <p class="line">alle anderen Module → <strong>0</strong></p>
+      <div class="big"><span class="bignum">12,5</span><span>Punkte = Pflegegrad 1</span></div>
+    </div>
+    <div class="card-color bg-magenta">
+      <div class="tag">nach dem Entwurf</div>
+      <p class="line">Modul 1: 2 Einzelpunkte → <strong>2,5</strong></p>
+      <p class="line">Modul 4: 3 Einzelpunkte → <strong>0</strong></p>
+      <p class="line">alle anderen Module → <strong>0</strong></p>
+      <div class="big"><span class="bignum">2,5</span><span>Punkte = kein Pflegegrad</span></div>
+    </div>
+  </div>
+  <div class="row" style="align-items: center; gap: 40px; margin-top: 32px;">
+    <div class="callout" style="margin-top: 0;">Beide Schrauben: Anlage 2 nimmt 10 Punkte, die Schwelle steigt auf 15</div>
+    <span class="entwurf">Entwurf – noch nicht verabschiedet</span>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Modulwerte aus dem Gutachten Frau P., F 5. Modul 4: 3 Einzelpunkte = heute 10 gewichtete Punkte (Bereich 3–7), nach dem Entwurf 0 (Bereich 0–3) (Anlage 2 SGB XI; PNOG-RefE, S. 63–64).</li>
+      <li>Selbst ohne die neue Anlage 2 wären 12,5 Punkte unter der neuen Schwelle von 15 (PNOG-RefE, S. 31–32).</li>
+      <li>Für Frau P. selbst gilt das Recht am Tag ihrer Antragstellung (§ 142b Abs. 1 PNOG-RefE). Die Rechnung zeigt nur die Wirkung für künftige Fälle wie ihren.</li>
+      <li>Botschaft für die Beratung: Antragsdatum sichern; Fälle knapp über der Schwelle genau prüfen.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-pnog" data-block="PNOG" data-title="§ 14: hohe Wahrscheinlichkeit" data-source="§ 14 Abs. 1 SGB XI · PNOG-RefE, Art. 1 Nr. 15, S. 31; Begründung S. 190">
+  <div class="kicker">Dauer-Prognose · § 14 Abs. 1</div>
+  <h1>Sechs Monate „mit hoher Wahrscheinlichkeit“</h1>
+  <div class="grow" style="margin-top: -24px;">
+    <div class="grid-2">
+      <div class="card"><div class="tag">heute</div><h3>„voraussichtlich“</h3><p>mindestens sechs Monate</p></div>
+      <div class="card"><div class="tag dark">geplant</div><h3 style="color: var(--magenta);">„mit hoher Wahrscheinlichkeit“</h3><p>mindestens sechs Monate – Einzelheiten regeln die BRi</p></div>
+    </div>
+    <p style="margin-top: 44px; font-size: 28px; font-weight: 600;">Ausführlicher begründen, zum Beispiel bei:</p>
+    <div class="row" style="flex-wrap: wrap; gap: 14px; margin-top: 18px;">
+      <span class="tag dark" style="margin-bottom: 0;">jungen Menschen</span>
+      <span class="tag dark" style="margin-bottom: 0;">frischer oder behandelbarer Erkrankung</span>
+      <span class="tag dark" style="margin-bottom: 0;">nach Krankenhaus</span>
+      <span class="tag dark" style="margin-bottom: 0;">Therapie noch nicht begonnen</span>
+      <span class="tag dark" style="margin-bottom: 0;">vor allem Angaben von Angehörigen</span>
+    </div>
+    <div style="margin-top: 36px;"><span class="entwurf">Entwurf – noch nicht verabschiedet</span></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Gesetzestext (PNOG-RefE, Art. 1 Nr. 15, S. 31): In § 14 Abs. 1 Satz 3 wird „voraussichtlich“ ersetzt durch „mit hoher Wahrscheinlichkeit“. Neuer Satz: Der MD Bund konkretisiert in den Begutachtungs-Richtlinien, was die Prognose verlangt und was dazu im Gutachten stehen muss.</li>
+      <li>Begründung (S. 190): Der Blick soll stärker auf mögliche Verbesserungen durch Therapie, Reha oder Prävention gehen. Das Gutachten muss begründen, ob eine Besserung innerhalb von sechs Monaten naheliegt oder nicht.</li>
+      <li>Höherer Begründungsaufwand laut Entwurf: besonders junge Menschen; eine erst kurz zurückliegende, überwundene oder grundsätzlich therapierbare Erkrankung; Beeinträchtigungen nach Krankenhausaufenthalt; eine Therapie, die noch gar nicht begonnen hat; Fälle, die sich stark auf fremdanamnestische Angaben stützen (Angehörige, Pflegende).</li>
+      <li>Für die Beratung: Bei Anträgen kurz nach Krankenhaus oder Reha Arztberichte zu Verlauf und Prognose zum Termin bereitlegen. Die geänderten BRi gibt es noch nicht.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-pnog" data-block="PNOG" data-title="So hat das Second Brain die Synopse gebaut" data-source="Wiki: pnog-paragrafen-synopse · log.md, 07.12.2026">
+  <div class="kicker">Blick in die Werkstatt</div>
+  <h1>So entstand die Synopse</h1>
+  <div class="grow" style="margin-top: -40px;">
+    <div class="timeline">
+      <div class="t"><div class="d">1</div><h3>Rohquellen</h3><p>Referentenentwurf, SGB XI je Paragraf, Einigungspapier</p></div>
+      <div class="t"><div class="d">2</div><h3>KI vergleicht</h3><p>Paragraf für Paragraf: heute – geplant – Bedeutung</p></div>
+      <div class="t"><div class="d">3</div><h3>Mit Fundstelle</h3><p>Jede Zeile nennt Artikel und Seite im Entwurf</p></div>
+      <div class="t"><div class="d hollow">4</div><h3>Mensch prüft</h3><p>Fehler gefunden und im Tagebuch korrigiert</p></div>
+    </div>
+    <div class="row" style="align-items: center; gap: 32px; margin-top: 56px;">
+      <a class="doclink" href="../wiki_pflegebegutachtung/recht/pnog-paragrafen-synopse.md" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Synopse im Wiki öffnen</a>
+      <p class="small">Korrektur im Tagebuch: Die Rechnung für Frau P. hatte zuerst die neue Anlage 2 vergessen.</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Die Synopse stellt für jeden begutachtungsrelevanten Paragrafen nebeneinander: geltende Fassung – geplante Fassung – Bedeutung für Pflegeberater – Fundstelle im Entwurf.</li>
+      <li>Steht im Entwurf nichts zu einem Paragrafen, schreibt die KI „im Entwurf keine Änderung gefunden“ – sie erfindet nichts.</li>
+      <li>Die Tabelle der neuen Anlage 2 wurde zusätzlich am Seitenbild der PDF geprüft (Wiki pnog-schwellenwerte).</li>
+      <li>Beispiel für „Prüfen“: Im Tagebuch (log.md, 07.12.2026) steht die Korrektur – die PNOG-Rechnung für Frau P. wurde um die neue Anlage 2 ergänzt (Modul 4: 3 Einzelpunkte → 0); erst damit ergab sich 2,5 statt 12,5 Punkte.</li>
+      <li>Überleitung zu Block 7 (Second Brain): Einpflegen, Fragen, Prüfen.</li>
+      <li>Der Link öffnet die Markdown-Datei; schöner in Obsidian.</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 6 · KINDER ============ -->
+
+<section class="slide b-kinder" data-block="Kinder" data-title="Kapitel: Kinder">
+  <div class="grow">
+    <div class="kicker">Block 6</div>
+    <h1 class="hero">Kinder und Jugendliche</h1>
+    <p class="lead" style="margin-top: 32px;">Gleiches Instrument, anderer Maßstab</p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Kind = bis zum vollendeten 14. Lebensjahr, Jugendliche bis 18. Die BRi sagt zur Vereinfachung „Kinder“ für beide (BRi 2026, S. 145).</li>
+      <li>Eigenes Formulargutachten für Kinder (KF), gleiche Nummern wie beim Erwachsenen (BRi 2026, S. 146, 256–285).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-kinder" data-block="Kinder" data-title="Gezählt wird der Abstand" data-source="§ 15 Abs. 6 SGB XI · BRi 2026, S. 145, 147–149">
+  <h1>Gezählt wird der Abstand zum gesunden Kind</h1>
+  <div class="row" style="flex: 1; align-items: center; gap: 64px; margin-top: -30px;">
+    <div>
+      <table class="mx">
+        <caption>Gesundes Kind gleichen Alters →</caption>
+        <tr><th></th><th>unselb-<br>ständig</th><th>überw.<br>unselbst.</th><th>überw.<br>selbst.</th><th>selb-<br>ständig</th></tr>
+        <tr><th class="rh">unselbständig</th><td class="v0">0</td><td class="v1">1</td><td class="v2">2</td><td class="v3">3</td></tr>
+        <tr><th class="rh">überwiegend unselbständig</th><td class="e"></td><td class="v0">0</td><td class="v1">1</td><td class="v2">2</td></tr>
+        <tr><th class="rh">überwiegend selbständig</th><td class="e"></td><td class="e"></td><td class="v0">0</td><td class="v1">1</td></tr>
+        <tr><th class="rh">selbständig</th><td class="e"></td><td class="e"></td><td class="e"></td><td class="v0">0</td></tr>
+      </table>
+      <p class="krit-note" style="margin-left: 8px;">↑ zu begutachtendes Kind · Module 1, 2, 4 und 6</p>
+    </div>
+    <ul class="clean" style="gap: 32px;">
+      <li><strong>Modul 3 und 5</strong><br><span class="small">ohne Altersvergleich – bei jedem Kind</span></li>
+      <li><strong>Ab 11 Jahren</strong><br><span class="small">Rechnung wie bei Erwachsenen</span></li>
+      <li><strong>Erziehung ist keine Pflege</strong><br><span class="small">Trotzphase und Pubertät zählen nicht</span></li>
+    </ul>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Gesetz: Vergleich mit altersentsprechend entwickelten Kindern (§ 15 Abs. 6 SGB XI). Bewertet wird nur die Abweichung (BRi 2026, S. 145).</li>
+      <li>Die Gutachterin dokumentiert, wie selbständig das Kind tatsächlich ist; den Abgleich mit dem Alter macht die Berechnung über die Alterstabellen (BRi 2026, S. 145, 153).</li>
+      <li>Matrix nach BRi 2026, S. 148. Beispiele S. 149: Kind unselbständig, gleichaltrig überwiegend selbständig = 2 Punkte. Beim Essen dreifach = 6, bei Toilette doppelt.</li>
+      <li>Modul 2 entsprechend mit den Fähigkeitsstufen (vorhanden … nicht vorhanden).</li>
+      <li>Ab vollendetem 11. Lebensjahr kann ein gesundes Kind überall selbständig sein → Erwachsenen-Rechnung, aber weiter Kinderformular bis 18 (BRi 2026, S. 147, 155). Alter am Begutachtungstag zählt.</li>
+      <li>Erziehung: Trotzphase, Pubertät, Erziehungsprobleme zählen nicht (BRi 2026, S. 147, 171).</li>
+      <li>Modul 5 ist bei Kindern oft entscheidend: Arzt-, Therapie-, SPZ-Termine; Zusatzkriterium KF 4.5.K Frühförderung (je Woche × 4,3, je Monat × 1) (BRi 2026, S. 108, 146, 149, 194).</li>
+      <li>Beratung: Pflegetagebuch über den Mehraufwand gegenüber einem gesunden Kind gleichen Alters; gelbes Vorsorgeheft, Berichte von Frühförderung, Kita, Schule bereitlegen (BRi 2026, S. 145, 150, 152).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-kinder" data-block="Kinder" data-title="Bis 18 Monate: Sonderregel" data-source="§ 15 Abs. 7 SGB XI · BRi 2026, S. 146–148, 203, 206">
+  <h1>Bis 18 Monate: eine Sonderregel</h1>
+  <div class="grid-2" style="flex: 1; align-content: center; margin-top: -30px; gap: 48px;">
+    <div class="card">
+      <h3>Es zählen nur</h3>
+      <ul class="clean" style="gap: 18px; margin-top: 12px;">
+        <li>Modul 3 Verhalten</li>
+        <li>Modul 5 Krankheit und Therapie</li>
+        <li>Fütterprobleme (KF 4.4.0): ja = 20 Punkte</li>
+        <li>Gebrauchsunfähigkeit aller Arme und Beine (KF 4.1.B)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Ein Pflegegrad höher</h3>
+      <div class="pgk" style="margin-top: 20px;">
+        <span class="h">Punkte ab</span><span class="h">sonst</span><span class="h">bis 18 Monate</span>
+        <span>12,5</span><span>PG 1</span><span class="up">PG 2</span>
+        <span>27</span><span>PG 2</span><span class="up">PG 3</span>
+        <span>47,5</span><span>PG 3</span><span class="up">PG 4</span>
+        <span>70</span><span>PG 4</span><span class="up">PG 5</span>
+        <span>90</span><span>PG 5</span><span class="up">PG 5</span>
+      </div>
+    </div>
+  </div>
+  <div class="callout">Bis 18 Monate keine neue Begutachtung nötig</div>
+  <aside class="notes">
+    <ul>
+      <li>Grund: Säuglinge sind von Natur aus in allen Bereichen unselbständig; ohne Sonderregel bekämen sie kaum Punkte und müssten ständig neu begutachtet werden (BRi 2026, S. 146).</li>
+      <li>Module 1, 2 und 6 entfallen; Modul 4 wird durch die Frage KF 4.4.0 ersetzt: gravierende Probleme bei der Nahrungsaufnahme mit außergewöhnlich pflegeintensivem Hilfebedarf (BRi 2026, S. 146, 175, 178).</li>
+      <li>KF 4.4.0 „ja“ = pauschal 20 Einzelpunkte in Modul 4 (BRi 2026, S. 148). Nach Anlage 2 sind das 30 gewichtete Punkte (Bereich 19–36; eigene Rechnung) – allein damit schon Pflegegrad 3 bei Kindern bis 18 Monate.</li>
+      <li>Die BRi nennt keine Zahl, ab wann der Aufwand „deutlich“ über dem Altersüblichen liegt. Eltern sollen Dauer und Häufigkeit der Mahlzeiten über einige Tage aufschreiben.</li>
+      <li>Modul 3: z. B. anhaltendes, kaum zu beruhigendes Schreien als krankheitsbedingte Verhaltensauffälligkeit (Wiki kinder-module-besonderheiten, BRi 2026, S. 173).</li>
+      <li>Tabelle: § 15 Abs. 7 SGB XI. Einen Pflegegrad 1 gibt es bis 18 Monate nicht. Bei KF 4.1.B Pflegegrad 5 auch unter 70 Punkten (BRi 2026, S. 206).</li>
+      <li>Keine erneute Begutachtung bis 18 Monate, außer Höherstufungsantrag oder erwartete relevante Änderung (z. B. OP einer Lippen-Kiefer-Gaumenspalte oder eines Herzfehlers). Danach reguläre Einstufung ohne neue Begutachtung (BRi 2026, S. 147, 220).</li>
+      <li>PNOG-Entwurf: Schwellen auch hier 15 / 30 / 50, Pflegegrad 5 ab 70 bleibt (PNOG-RefE, Art. 1 Nr. 16 b, S. 32).</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 7 · SECOND BRAIN ============ -->
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Kapitel: Second Brain">
+  <div class="grow">
+    <div class="kicker">Block 7</div>
+    <h1 class="hero">… und wie baue ich mir ein Second Brain?</h1>
+    <p class="lead" style="margin-top: 32px;">Ein zweites Gedächtnis aus Textdateien – gepflegt von einer KI</p>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Ein Second Brain: Sie sammeln Quellen, eine KI liest sie und schreibt daraus ein Wiki mit kurzen, verlinkten Seiten. Fragen beantwortet die KI zuerst aus dem Wiki, mit Belegen. Das Wiki wächst mit jeder Quelle und jeder Frage (Wiki so-funktioniert-dieses-wiki).</li>
+      <li>Alles, was wir heute gesehen haben – Module, Widerspruch, PNOG, Kinder – kommt aus diesem Wiki.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="RAG oder Wiki?" data-source="Andrej Karpathy: LLM Wiki (GitHub Gist) · Kopie im Repo: llm_wiki_prompt.md">
+  <div class="kicker">Dateien hochladen oder Wiki?</div>
+  <h1 style="margin-bottom: 16px;">Jedes Mal suchen – oder einmal ordnen</h1>
+  <div class="grow" style="margin-top: -10px;">
+    <div class="lane">
+      <div class="nm">Dateien hochladen<small>Fachwort: RAG</small></div>
+      <div class="flow" style="flex-wrap: nowrap; gap: 14px;">
+        <span class="step">Frage</span><span class="arrow">→</span>
+        <span class="step">KI sucht Schnipsel<span class="sub">im ganzen Stapel</span></span><span class="arrow">→</span>
+        <span class="step">Antwort</span><span class="arrow">→</span>
+        <span class="step grey">vergessen<span class="sub">nächste Frage beginnt bei null</span></span>
+      </div>
+    </div>
+    <div class="lane">
+      <div class="nm">Wiki<small>Second Brain</small></div>
+      <div class="flow" style="flex-wrap: nowrap; gap: 14px;">
+        <span class="step">Neue Quelle</span><span class="arrow">→</span>
+        <span class="step fill">KI ordnet ein<span class="sub">einmal: lesen, sortieren, verlinken</span></span><span class="arrow">→</span>
+        <span class="step">Frage<span class="sub">KI schlägt nach</span></span><span class="arrow">→</span>
+        <span class="step fill">Antwort mit Beleg<span class="sub">wird abgelegt</span></span>
+      </div>
+    </div>
+    <div class="row" style="align-items: center; gap: 32px; margin-top: 36px;">
+      <a class="doclink" href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Die Idee: LLM-Wiki von Andrej Karpathy</a>
+      <p class="small">Das Wissen wird einmal aufbereitet und dann aktuell gehalten.</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>RAG (Retrieval Augmented Generation) ist das, was die meisten kennen: Dateien hochladen, die KI sucht bei jeder Frage passende Textstücke und antwortet. Das funktioniert, aber die KI „entdeckt das Wissen bei jeder Frage neu“. Nichts wird aufgebaut (Karpathy, LLM Wiki; llm_wiki_prompt.md, Absatz 2). Beispiele: Datei-Upload im Chat, NotebookLM.</li>
+      <li>Wiki: Kommt eine neue Quelle dazu, liest die KI sie, zieht das Wichtige heraus und baut es in die bestehenden Seiten ein – ergänzt, verlinkt, markiert Widersprüche. Das Wissen wird einmal „kompiliert“ und dann aktuell gehalten (llm_wiki_prompt.md, Absatz 3).</li>
+      <li>Bild: RAG = bei jeder Frage im Aktenschrank wühlen. Wiki = die Kollegin hat den Ordner mit Registern schon angelegt; man schlägt nach.</li>
+      <li>Schwierige Fragen, die fünf Dokumente verbinden, muss RAG jedes Mal neu zusammensuchen. Im Wiki sind die Querverbindungen schon da.</li>
+      <li>Das Inhaltsverzeichnis (index.md) reicht bis zu einigen hundert Seiten gut aus – ohne technische Suchmaschine dahinter (llm_wiki_prompt.md).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Aktenschrank, Ordner, Arbeitsanweisung" data-source="Wiki: so-funktioniert-dieses-wiki · CLAUDE.md">
+  <h1>Aktenschrank – Ordner – Arbeitsanweisung</h1>
+  <div class="grid-3 layer" style="flex: 1; align-content: center; margin-top: -30px;">
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 6h4M10 12h4M10 18h4"/></svg>
+      <h3>Aktenschrank</h3>
+      <p>Die Rohquellen: BRi, SGB XI, Studien, Urteile</p>
+      <p style="margin-top: 16px;"><span class="mono">raw/</span></p>
+      <div class="who">Sie legen hinein · die KI liest nur</div>
+    </div>
+    <div class="card-color bg-ink">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 11h8M8 15h5"/></svg>
+      <h3>Ordner mit Registern</h3>
+      <p>Das Wiki: kurze, verlinkte Seiten mit Belegen</p>
+      <p style="margin-top: 16px;"><span class="mono">wiki_pflegebegutachtung/</span></p>
+      <div class="who">Die KI schreibt</div>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 10h7M9 14h7M9 18h4"/></svg>
+      <h3>Arbeitsanweisung</h3>
+      <p>Das Regelwerk: wie Seiten aussehen, wie die KI arbeitet</p>
+      <p style="margin-top: 16px;"><span class="mono">CLAUDE.md</span></p>
+      <div class="who">Sie und die KI gemeinsam</div>
+    </div>
+  </div>
+  <p class="small" style="margin-top: 28px;">Dazu: <span class="mono">index.md</span> = Inhaltsverzeichnis, die KI liest es zuerst · <span class="mono">log.md</span> = Tagebuch</p>
+  <aside class="notes">
+    <ul>
+      <li>Bild für die Schulung: Rohquellen = Aktenschrank; Wiki = gut sortierter Ordner mit Registerblättern, den eine fleißige Kollegin anlegt; CLAUDE.md = Arbeitsanweisung für diese Kollegin.</li>
+      <li>Regeln aus CLAUDE.md zeigen: keine Aussage ohne Quelle, nichts erfinden, Widersprüche markieren, geltendes Recht und PNOG-Entwurf nie mischen, Fälle nur anonym.</li>
+      <li>Kurz im Dateibrowser oder in Obsidian das Repo zeigen: raw/, wiki_pflegebegutachtung/, CLAUDE.md, index.md, log.md.</li>
+      <li>AGENTS.md: dieselbe Arbeitsanweisung für andere KI-Agenten (z. B. Codex, Cursor, Gemini). Sie verweist nur auf CLAUDE.md – so gelten für jedes Werkzeug dieselben Regeln.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Was in diesem Repo steckt" data-source="Zählung im Repo, Stand 08.12.2026 · Wiki: urteile-uebersicht">
+  <h1>Was in diesem Repo steckt</h1>
+  <div class="grid-3" style="flex: 1; align-content: center; margin-top: -30px;">
+    <div class="stat"><div class="bignum">182</div><p>Wiki-Seiten, alle verlinkt und mit Belegen</p></div>
+    <div class="stat"><div class="bignum">274</div><p>Urteile im Katalog</p></div>
+    <div class="stat"><div class="bignum">73</div><p>Urteile gelesen und als eigene Seite ausgewertet</p></div>
+  </div>
+  <div class="callout">Geschrieben von der KI – geprüft vom Menschen</div>
+  <aside class="notes">
+    <ul>
+      <li>Rohquellen: BRi 2026, SGB XI, PNOG-Referentenentwurf und Einigungspapier, WIdO- und IGES-Studie, MD-Berichte, Qualitätsrichtlinien, SPRINT-Studie, Versichertenbefragung, Überleitungsgutachten, Kursunterlage, sechs Beispielgutachten, Widerspruch Frau P., 274 Urteile (log.md, 07.12.2026).</li>
+      <li>Der Urteils-Katalog entsteht per Skript ohne KI (tools/urteile_katalog.py). Die 73 ausgewerteten Urteile: alle BSG-Entscheidungen und die begutachtungsrelevanten LSG/SG.</li>
+      <li>Die 182 Seiten sind am 08.12.2026 im Ordner wiki_pflegebegutachtung gezählt.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="So vernetzt ist das Wissen" data-source="Wissensnetz dieses Wikis (Bildschirmfoto der Graph-Ansicht)">
+  <h1 style="margin-bottom: 24px;">So vernetzt ist das Wissen</h1>
+  <div class="graph">
+    <img src="assets/img/wiki-graph.png" alt="Wissensnetz des Wikis: jeder Punkt eine Seite, jede Linie ein Link" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">Bildschirmfoto folgt<br><span style="font-size: 24px;">praesentation/assets/img/wiki-graph.png</span></div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Jeder Punkt ist eine Wiki-Seite, jede Linie ein Link. Große Punkte sind Knoten mit vielen Verbindungen, z. B. die BRi-Steckbriefseite oder die Module.</li>
+      <li>Live zeigen: eine Seite anklicken (z. B. Fall Frau P.) und den Links folgen – Modul 3, Urteile, Widerspruch, PNOG.</li>
+      <li>Die Links schreibt die KI beim Einpflegen. Ein Skript prüft, ob es tote Links oder Seiten ohne Verbindung gibt.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Einpflegen, Fragen, Prüfen" data-source="Wiki: so-funktioniert-dieses-wiki · CLAUDE.md, Abschnitt 6">
+  <h1>Drei Arbeitsschritte</h1>
+  <div class="grid-3" style="flex: 1; align-content: center; margin-top: -30px;">
+    <div class="card">
+      <div class="tag dark">1 Einpflegen</div>
+      <div class="say">„Pflege die neue Quelle ein.“</div>
+      <p>Die KI liest, legt einen Steckbrief an, ergänzt die Themenseiten und schreibt ins Tagebuch.</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">2 Fragen</div>
+      <div class="say">„Zählt es bei Ängsten, wenn der Sohn nur dabei ist?“</div>
+      <p>Die KI liest zuerst das Inhaltsverzeichnis, dann die passenden Seiten – und antwortet mit Belegen.</p>
+    </div>
+    <div class="card">
+      <div class="tag dark">3 Prüfen</div>
+      <div class="say">„Prüfe das Wiki.“</div>
+      <p>Ein Skript findet tote Links und fehlende Quellen. Die KI sucht Widersprüche und Veraltetes.</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Einpflegen – Beispiel: Das PNOG-Einigungspapier vom 03.12.2026 kam als letzte Quelle dazu. Die KI hat eine eigene Seite geschrieben und festgehalten, was das Papier nicht ändert (keine Aussage zu Schwellenwerten).</li>
+      <li>Fragen – gute Antworten werden als neue Seite abgelegt. So wächst das Wissen; im normalen Chat beginnt jede Frage bei null.</li>
+      <li>Prüfen – python3 tools/wiki_lint.py. Beispiel aus Block 5: Die PNOG-Rechnung für Frau P. wurde korrigiert (log.md).</li>
+      <li>Die Abläufe stehen in CLAUDE.md, Abschnitt 6 – die KI liest sie zu Beginn jeder Sitzung.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Live-Test: Second Brain gegen normalen Chat" data-source="Wiki: testfragen-urteile">
+  <div class="kicker">Live-Test</div>
+  <h1>Second Brain gegen normalen Chat</h1>
+  <div class="grid-2" style="flex: 1; align-content: center; margin-top: -30px; gap: 56px;">
+    <div class="card">
+      <div class="tag dark">Testfrage</div>
+      <p style="font-size: 30px; color: var(--charcoal); line-height: 1.45;">„Meine Klientin hat Panikattacken mehrmals pro Woche. Ihr Sohn übernachtet deshalb oft bei ihr, seine Anwesenheit beruhigt sie. Im Gutachten stehen bei Ängsten 0 Punkte. Ist die Anwesenheit des Sohnes eine personelle Hilfe?“</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 12px;">Woran wir die Antworten messen</h3>
+      <div class="raster">
+        <div>Stimmt das Ergebnis?</div><div>0–2</div>
+        <div>Aktenzeichen und Datum korrekt?</div><div>0–2</div>
+        <div>Fundstelle nachprüfbar?</div><div>0–2</div>
+        <div class="hl">Erfundene Quellen?</div><div class="hl">0 / 2</div>
+        <div>Stand BRi 2026 und neue Urteile?</div><div>0–2</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Ablauf: Variante A – normaler KI-Chat ohne Dateien und ohne Websuche, Frage wörtlich einfügen. Variante B – KI-Agent im Projektordner (liest index.md, dann die Wiki-Seiten). Antworten nebeneinander, Gruppe bewertet mit dem Raster, dann erwartete Antwort aufdecken.</li>
+      <li>Erwartete Antwort: So allein trägt das Argument nicht. BRi 2026, S. 70: „bloße Anwesenheit einer weiteren Person (ohne deren aktive personelle Unterstützung)“ zählt bei 4.3.10 nicht. LSG Mecklenburg-Vorpommern, 05.09.2024, L 6 P 5/21, Rn. 43 (Übernachten des Sohnes „nicht pflegerelevant“); LSG M-V, 30.07.2026, L 6 P 7/24, Rn. 35–36. Der Widerspruch muss beschreiben, was der Sohn aktiv tut und wie oft.</li>
+      <li>Bezug zu Frau P.: Genau diese Schwachstelle hat ihr Widerspruch (Block 4).</li>
+      <li>Wichtig ist weniger die Summe als die Zeile „Erfundene Quellen“: Eine erfundene Fundstelle macht eine Antwort für einen Widerspruch unbrauchbar.</li>
+      <li>Fairness: Wie ein Chat antwortet, zeigt erst der Live-Test; Antworten ändern sich mit Modell und Datum. Weitere fünf Testfragen auf der Wiki-Seite testfragen-urteile.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="In fünf Schritten selbst anfangen" data-source="Wiki: so-funktioniert-dieses-wiki · Video und Begleitseite: ki-business-agenten.de">
+  <h1>In fünf Schritten selbst anfangen</h1>
+  <div class="grow" style="margin-top: -40px;">
+    <div class="timeline">
+      <div class="t"><div class="d">1</div><h3>Ordner anlegen</h3><p>mit Unterordner <span class="mono">raw/</span></p></div>
+      <div class="t"><div class="d">2</div><h3>Startprompt</h3><p>in den KI-Agenten kopieren</p></div>
+      <div class="t"><div class="d">3</div><h3>Erste Quelle</h3><p>klein anfangen, z. B. ein Modul</p></div>
+      <div class="t"><div class="d">4</div><h3>Fragen und prüfen</h3><p>Stimmen die Seitenangaben?</p></div>
+      <div class="t"><div class="d hollow">5</div><h3>Wachsen lassen</h3><p>Quelle für Quelle</p></div>
+    </div>
+    <div class="doclinks" style="margin-top: 64px;">
+      <a class="doclink" href="https://youtu.be/jkEIP4drcvs" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video: Second Brain mit KI bauen</a>
+      <a class="doclink" href="https://ki-business-agenten.de/second-brain" target="_blank"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Begleitseite mit Startprompt</a>
+      <a class="doclink" href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Die Idee: Andrej Karpathy</a>
+      <a class="doclink" href="../llm_wiki_prompt.md" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Vorlage aus diesem Repo</a>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Video „Second Brain mit KI bauen: Der komplette Workshop (vom Anfänger zum Profi)“ und Begleitseite mit Startprompt (video_anleitung/youtube_quelle.md). Gleiches Muster wie dieses Repo.</li>
+      <li>Schritt 2: Startprompt von der Begleitseite oder llm_wiki_prompt.md aus diesem Repo. Die KI stellt Rückfragen (Wofür? Welche erste Quelle?) und legt die Struktur an.</li>
+      <li>Schritt 4: Regeln, die einem wichtig sind, in CLAUDE.md ergänzen lassen.</li>
+      <li>Werkzeuge: Obsidian zum Lesen (kostenlos für private Nutzung), ein KI-Agent mit Zugriff auf einen Ordner (hier Claude Code, andere möglich).</li>
+      <li>Idee nach dem LLM-Wiki-Muster von Andrej Karpathy: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (Kopie im Repo: llm_wiki_prompt.md).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-brain" data-block="Second Brain" data-title="Datenschutz" data-source="Wiki: so-funktioniert-dieses-wiki · CLAUDE.md, Abschnitt 3">
+  <h1>Was gehört hinein – was nicht?</h1>
+  <div class="grid-2" style="flex: 1; align-content: center; margin-top: -30px; gap: 48px;">
+    <div class="card">
+      <h3>Hinein</h3>
+      <ul class="clean" style="gap: 18px; margin-top: 12px;">
+        <li>Richtlinien und Gesetze</li>
+        <li>Studien und Urteile</li>
+        <li>anonymisierte oder erfundene Fälle</li>
+      </ul>
+    </div>
+    <div class="card-color bg-coral">
+      <h3>Nicht ungeprüft hinein</h3>
+      <ul class="hilfe" style="margin-top: 12px;">
+        <li style="font-size: 34px;">Gesundheitsdaten von Klientinnen und Klienten</li>
+        <li style="font-size: 34px;">Namen, Adressen, Versichertennummern</li>
+      </ul>
+      <p style="margin-top: 24px;">Bei echten Fällen gelten die Regeln Ihres Arbeitgebers und die DSGVO.</p>
+    </div>
+  </div>
+  <div class="callout">Die KI ist eine Kollegin, keine Instanz</div>
+  <aside class="notes">
+    <ul>
+      <li>Gesundheitsdaten gehören nicht ungeprüft in einen KI-Dienst. In ein Second Brain gehören allgemeine Quellen und anonymisierte oder erfundene Fälle (Wiki so-funktioniert-dieses-wiki).</li>
+      <li>Beispiel aus diesem Repo: Die Originalgutachten liegen in raw/dummy_gutachten und werden nicht veröffentlicht; die Fälle heißen nur „Frau P.“, „Herr P.“, „Fall 01–04“ (CLAUDE.md, Abschnitt 3).</li>
+      <li>Auch ein gutes Wiki kann Fehler enthalten. Die Belege sind dazu da, dass man nachprüft. Maßgeblich bleiben die Originaltexte der BRi und des SGB XI.</li>
+    </ul>
+  </aside>
+</section>
+
+<!-- ============ BLOCK 8 · ABSCHLUSS ============ -->
+
+<section class="slide b-start" data-block="Abschluss" data-title="KI-Pflegegradrechner">
+  <div class="kicker">Zum Ausprobieren</div>
+  <h1>KI-Pflegegradrechner</h1>
+  <div class="grow" style="margin-top: -40px;">
+    <p class="lead">Ein Gutachten oder einen Alltag beschreiben – und schauen, was herauskommt.</p>
+    <div class="doclinks" style="margin-top: 56px;">
+      <a class="ph-link" href="#" onclick="return false;"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Link folgt – Rechner 1</a>
+      <a class="ph-link" href="#" onclick="return false;"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Link folgt – Rechner 2</a>
+    </div>
+    <div class="callout" style="margin-top: 56px;">Das Ergebnis ist eine Einschätzung – kein Gutachten</div>
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>PLATZHALTER: Die Links zu den KI-Pflegegradrechnern trägt der Dozent noch ein (in index.html bei „Link folgt“: href="#" durch die Adresse ersetzen, onclick entfernen).</li>
+      <li>Hinweis an die Gruppe: Keine echten Klientendaten eingeben (siehe Folie Datenschutz).</li>
+      <li>Rückbezug: Was rechnet der Rechner bei Frau P.? Vergleich mit 12,5 Punkten im Gutachten.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-start" data-block="Abschluss" data-title="Alles zum Nachlesen">
+  <div class="kicker">Alles zum Nachlesen</div>
+  <h1>Das Repo mit Wiki und Folien</h1>
+  <div class="grow" style="margin-top: -40px; flex-direction: row; align-items: center; justify-content: space-between; gap: 80px;">
+    <div style="display: flex; flex-direction: column;">
+      <a class="bigurl" href="https://github.com/goldikolb/pflegebegutachtung_schulung" target="_blank">github.com/goldikolb/pflegebegutachtung_schulung</a>
+      <ul class="clean" style="margin-top: 56px;">
+        <li>Das Wiki mit allen Seiten und Belegen</li>
+        <li>Diese Folien</li>
+        <li>Die Vorlage, um ein eigenes Second Brain zu bauen</li>
+        <li>Frei nutzen und erweitern (Lizenz CC BY 4.0)</li>
+      </ul>
+    </div>
+    <img src="assets/img/qr-repo.png" alt="QR-Code zum Repo auf GitHub" style="width: 400px; height: 400px; flex: none;">
+  </div>
+  <aside class="notes">
+    <ul>
+      <li>Das Repo ist öffentlich. Nicht enthalten: Kursunterlage, interne Unterlagen und die Original-Beispielgutachten – deren Inhalte stehen zusammengefasst im Wiki.</li>
+      <li>QR-Code mit dem Handy scannen: führt direkt zum Repo. Dort steht in der Anleitung, wie man alles herunterlädt.</li>
+      <li>Lizenz CC BY 4.0: Herunterladen, für die eigene Beratung weiterführen und erweitern ist ausdrücklich erlaubt. Bedingung: Namensnennung.</li>
+      <li>Das Wiki ist Lernmaterial, keine Rechtsberatung. Maßgeblich bleiben BRi und SGB XI im Original.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="slide b-start" data-block="Abschluss" data-title="Fragen">
+  <div class="grow">
+    <h1 class="hero">Fragen?</h1>
+    <p class="lead" style="margin-top: 32px;">Danke fürs Mitmachen.</p>
+  </div>
+</section>
+
+</div>
+
+<div id="progress"></div>
+<div id="overview"></div>
+<div id="notes"></div>
+<div id="help">O Übersicht · N Notizen · F Vollbild</div>
+<script src="assets/deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+aenderung_bei_neuen_schwellen;betroffene_punktwerte;antragsart;faelle;anteil_an_allen_prozent;anteil_innerhalb_pflegegrad_prozent;hinweis;quelle
+kein PG statt PG 1;12,5 und 13,75;Erstbegutachtung;47303;8,8;32,2;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+PG 1 statt PG 2;27,5 und 28,75;Erstbegutachtung;43389;8,0;22,9;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+PG 2 statt PG 3;47,5 und 48,75;Erstbegutachtung;19902;3,7;27,9;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+insgesamt;;Erstbegutachtung;110594;20,5;;Tabellenkopf nennt n = 573.461; die Prozentwerte passen rechnerisch zu n = 539.247 (Kopfzeilen vermutlich vertauscht);WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+kein PG statt PG 1;12,5 und 13,75;Hoeherstufung;7318;1,3;24,8;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+PG 1 statt PG 2;27,5 und 28,75;Hoeherstufung;27510;4,8;18,9;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+PG 2 statt PG 3;47,5 und 48,75;Hoeherstufung;53970;9,4;25,5;;WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)
+insgesamt;;Hoeherstufung;88798;15,5;;Tabellenkopf nennt n = 539.247; die Prozentwerte passen rechnerisch zu n = 573.461 (Kopfzeilen vermutlich vertauscht);WIdO 2026, S. 8, Tab. 3 (MD-Begutachtungsdaten 2024, AOK-Versicherte)

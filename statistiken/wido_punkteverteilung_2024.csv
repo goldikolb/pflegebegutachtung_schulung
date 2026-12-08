@@ -1,0 +1,82 @@
+gewichtete_punkte;anteil_prozent_ca;pflegegrad_geltendes_recht;lage_zur_schwelle;quelle
+0,00;5,88;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+1,25;0,00;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+2,50;0,26;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+3,75;0,62;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+5,00;0,67;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+6,25;0,04;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+7,50;0,59;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+8,75;0,16;kein PG;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+10,00;0,78;kein PG;vorletzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+11,25;0,05;kein PG;letzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+12,50;3,54;PG 1;erster Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+13,75;1,49;PG 1;zweiter Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+15,00;1,92;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+16,25;1,66;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+17,50;1,97;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+18,75;0,72;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+20,00;1,74;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+21,25;0,89;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+22,50;1,33;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+23,75;0,51;PG 1;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+25,00;0,26;PG 1;vorletzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+26,25;0,14;PG 1;letzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+27,50;2,86;PG 2;erster Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+28,75;3,62;PG 2;zweiter Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+30,00;3,59;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+31,25;2,67;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+32,50;1,94;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+33,75;2,43;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+35,00;2,11;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+36,25;2,02;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+37,50;1,37;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+38,75;2,13;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+40,00;1,58;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+41,25;1,15;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+42,50;1,23;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+43,75;1,03;PG 2;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+45,00;0,31;PG 2;vorletzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+46,25;0,17;PG 2;letzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+47,50;3,42;PG 3;erster Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+48,75;3,24;PG 3;zweiter Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+50,00;3,58;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+51,25;2,12;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+52,50;1,74;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+53,75;1,47;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+55,00;1,37;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+56,25;1,34;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+57,50;1,04;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+58,75;1,03;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+60,00;0,87;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+61,25;0,79;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+62,50;0,95;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+63,75;0,62;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+65,00;0,56;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+66,25;0,54;PG 3;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+67,50;0,22;PG 3;vorletzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+68,75;0,16;PG 3;letzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+70,00;3,63;PG 4;erster Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+71,25;1,64;PG 4;zweiter Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+72,50;2,22;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+73,75;1,06;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+75,00;1,05;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+76,25;0,50;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+77,50;0,82;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+78,75;0,41;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+80,00;0,51;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+81,25;0,14;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+82,50;0,48;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+83,75;0,10;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+85,00;0,38;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+86,25;0,16;PG 4;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+87,50;0,14;PG 4;vorletzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+88,75;0,00;PG 4;letzter Wert vor Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+90,00;4,50;PG 5;erster Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+91,25;0,38;PG 5;zweiter Wert ab Schwelle;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+92,50;0,14;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+93,75;0,00;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+95,00;0,54;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+96,25;0,03;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+97,50;0,00;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+98,75;0,10;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte
+100,00;0,00;PG 5;dazwischen;WIdO 2026, S. 9, Abb. 2 (AOK-Versicherte 2024, Erstbegutachtungen + Hoeherstufungen); Werte aus der Abbildung digitalisiert, Genauigkeit ca. +/-0,05 Prozentpunkte

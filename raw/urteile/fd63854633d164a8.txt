@@ -1,0 +1,686 @@
+Landessozialgericht Baden-Württemberg | 2021-04-23 | Urteil | L 4 P 3887/19
+Quellenstatus: Offene Zweitquelle
+Quellen:
+https://de.openlegaldata.io/case/lsgbw-2021-04-23-l-4-p-388719
+
+--- Entscheidungstext ---
+
+Tenor
+Die Berufung der Klägerin gegen das Urteil des Sozialgerichts Reutlingen vom 30. September 2019 wird zurückgewiesen.
+Außergerichtliche Kosten auch des Berufungsverfahrens sind nicht zu erstatten.
+Tatbestand
+1
+Zwischen den Beteiligten ist streitig, ob die Beklagte der Klägerin bei Aufenthalten im häuslichen Bereich der Eltern Pflegegeld zu gewähren hat.
+2
+Die am 1989 geborene Klägerin ist bei der Beklagten sozial pflegeversichert. Sie leidet infolge einer neonatalen hypoxisch-ischämischen Encephalopathie an einer schweren Mehrfachbehinderung mit schwerer spastischer Tetraparese, global komplexer Entwicklungsstörung, symptomatischer Epilepsie, Dystrophie, Minderwuchs, Microcephalie, schwerer thorakolumbaler Skoliose und intermittierender Aerophagie mit Unruhezuständen. Die Klägerin bezog bis 31. Dezember 2016 Leistungen der Pflegeversicherung nach Pflegestufe III. Nach dem Gutachten der Pflegefachkraft R., Medizinischer Dienst der Krankenversicherung (MDK), vom 6. November 2008 betrug der grundpflegerische Hilfebedarf täglich 355 Minuten; eine pflegestufenrelevante Reduzierung des Hilfebedarfs war nicht zu erwarten (vgl. Bl. 13/20 VerwA). Zum 1. Januar 2017 erfolgte eine Überleitung in den Pflegegrad 5.
+3
+Die Klägerin besuchte zunächst im Rahmen einer internatsmäßigen Unterbringung die Heimsonderschule der KBF in M., eine vollstationäre Einrichtung der Behindertenhilfe, deren Kosten vom Beigeladenen zu 2 getragen wurden. Die Beklagte zahlte die Pauschalleistung gemäß § 43a Elftes Buch Sozialgesetzbuch (SGB XI) von seinerzeit monatlich 256,00 EUR (Bescheid vom 13. Juli 2006). Darüber hinaus gewährte sie der Klägerin für die Tage, an denen sie sich im Haushalt ihrer Eltern aufhielt und von der Mutter gepflegt wurde, anteiliges Pflegegeld. Für die Mutter der Klägerin entrichtete die Beklagte im Hinblick auf die festgestellte Rentenversicherungspflicht als Pflegeperson Rentenversicherungsbeiträge.
+4
+Seit 2. September 2013 ist die Klägerin im Unterstützungszentrum O. Straße in B. untergebracht. Hierbei handelt es sich um ein Wohn- und Betreuungsangebot für 24 Menschen mit schweren und mehrfachen Behinderungen (im Folgenden: Einrichtung) in Trägerschaft des Beigeladenen zu 1. Die Einrichtung ist gegliedert in das Wohngebäude, in dem sich Wohneinheiten mit integrierter Küche für jeweils zwei bzw. sechs Personen befinden, sowie die im Nachbarhaus befindlichen separaten Räumlichkeiten, in denen ein tagesstrukturierendes Förder- und Betreuungsangebot erbracht wird. Die Kosten der Unterbringung wurden zunächst vom Beigeladenen zu 2 getragen. Hierzu hatte er mit dem Beigeladenen zu 1 eine Vereinbarung nach § 75 Abs. 3 Zwölftes Buch Sozialgesetzbuch (SGB XII) geschlossen. Die Einrichtung – so die Angaben der Klägerin – war von Anfang an als sog. „binnendifferenzierte“ Einrichtung konzipiert, d.h. als Einrichtung, die mit jeweils selbstständigen Teilen einerseits die Voraussetzung einer stationären Pflegeeinrichtung und andererseits die Voraussetzungen einer vollstationären Einrichtung der Behindertenhilfe erfüllen sollte.
+5
+Die Klägerin und der Beigeladene zu 1 schlossen mit Wirkung ab 24. April 2014 einen „Wohn- und Betreuungsvertrag“ u.a. mit folgendem Inhalt:
+6
+„§ 2
+Leistungen der Einrichtung
+7
+Ziel des Vertrages ist es, dem Bewohner Unterkunft, Pflege, Betreuung und Assistenz zu gewähren, die ihm ein Leben unter Wahrung seiner Menschenwürde und Sicherung seiner Selbstbestimmung ermöglicht. Die Einrichtung erbringt die folgenden Leistungen:
+8
+- Überlassung von Wohnraum (§ 3)
+- Wäschepflege (§ 4)
+- Verpflegung (§ 5)
+- Betreuungs- und Assistenzleistungen (§ 6)
+- Leistungen der Verwaltung (§ 7)
+- Vermittlung ärztlicher und sonstiger Leistungen der Krankenversicherung (§ 8)
+- Barbetragsverwaltung (§ 9)
+- hygienischer Sachaufwand/Hygieneartikel (§ 10)
+- Pflege und Erhaltung von Bekleidung und Schuhen (§ 11)
+- Bekleidung (§ 12).
+...
+9
+§ 6
+Betreuungs-und Assistenzleistungen
+10
+1. Die Einrichtung ist verpflichtet, dem Bewohner gegenüber bedarfsgerechte Betreuungs- und Assistenzleistungen im Rahmen der Vereinbarungen mit dem Sozialhilfeträger nach
+§§ 75 ff. SGB XII, der Landesrahmenverträge nach § 79 SGB XII, der §§ 53 ff. SGB XII
+und der dort festgelegten Maßnahmen zu erbringen. Das nachstehende Leistungsangebot entspricht dem in der für den Bewohner geltenden Leistungsvereinbarung vereinbarten Umfang. Die angebotenen Leistungen entsprechend stets dem vom Sozialhilfeträger refinanzierten Eingliederungshilfeumfang.
+11
+Der individuelle Hilfebedarf des Bewohners wird laut Rahmenvertrag nach
+§ 79 SGB XII
+durch seine Zuordnung zu einem Leistungstyp und einer Hilfebedarfsgruppe konkretisiert.
+12
+Für den Bewohner gelten:
+13
+a) Im Bereich Wohnen der Leistungstyp 2.1
+und die Hilfebedarfsgruppe E 4
+b) Im Bereich Tagesstrukturierende Maßnahmen: 4.5a
+...
+14
+4. Die nach diesen Maßgaben von der Einrichtung angebotenen Leistungen der Eingliederungshilfe beziehen sich auf folgende Bereiche:
+15
+- Individuelle Basisversorgung (Hilfen bei der Ernährung, Körperpflege, Hygiene, Bewegung)
+- Hilfen bei der alltäglichen Lebensführung und persönliche Hilfeleistung in Form von Assistenz und Beratung (z.B. bei der Wohnraumgestaltung und -pflege, Wäschepflege, beim privaten Einkauf, beim Umgang mit Geld, Schriftverkehr, Umgang mit Behörden)
+- Hilfen zur persönlichen und sozialen Lebensgestaltung (z.B. Hilfen zur Gestaltung von Beziehungen zu Mitbewohnern/Nachbarn und Angehörigen, Hilfen beim Aufbau von Freundschaften)
+- Förderung des Sozialverhaltens
+- Hilfe bei der Förderung der Selbstständigkeit (z.B. Entwicklung und Training von Kompetenzen bei der Haushaltsführung und Selbstversorgung, Kommunikationshilfen)
+- Hilfe bei der Sorge um die Gesundheit
+- Hilfen bei der Teilhabe am Leben in der Gemeinschaft (z.B. Besuch kultureller und sportlicher Veranstaltungen, Spaziergänge, Hilfen bei der Teilnahme an Freizeitangeboten und beim Aufbau von Hobbys etc.)
+- Seelsorgerische Angebote
+- Tagesstrukturierung (Werkstatt für behinderte Menschen, Förder- und Betreuungsbereich, Seniorentagesstruktur)
+16
+Die Hilfestellung im Einzelfall reicht von der Motivation und Anleitung über die Assistenz bis zur stellvertretenden Ausführung.
+17
+5. Sofern der Bewohner Anspruch auf Pflegeversicherungsleistungen gemäß
+§ 43a SGB XI
+bzw. gemäß
+§ 43 SGB XI
+(sog. binnendifferenzierter Teil) hat, umfasst der Leistungsanspruch gegen die Einrichtung auch die Grundpflegeleistungen im Sinne des SGB XI.
+...“
+18
+Für den sog. „binnendifferenzierten“, rechtlich selbstständigen Teil der Einrichtung, in dem die Klägerin untergebracht ist (als Pflegeheim bezeichnet), schlossen der Beigeladene zu 1, die Pflegekassen und der Beigeladene zu 2 am 31. Oktober 2015 mit Wirkung zum 1. November 2015 einen „Versorgungsvertrag nach
+§ 72 SGB XI
+(vollstationäre Pflege)“, wonach das Pflegeheim 20 Plätze für vollstationäre Pflege zur Verfügung stellt (vgl. Bl. 25/29 SG-Akte). Am 31. Mai 2017 schlossen der Beigeladene zu 1, die Pflegkassen und der Beigeladene zu 2 für das Pflegeheim mit Wirkung zum 1. Juni 2017 eine „Pflegesatzvereinbarung für die vollstationäre Pflege nach
+§ 85 SGB
+XI“. Als tägliche Pflegevergütung wurde für Pflegebedürftige nach Pflegegrad 5 – wie die Klägerin – ein Betrag von 81,70 EUR täglich vereinbart, zuzüglich des einrichtungseinheitlichen Eigenanteils von 15,79 EUR täglich sowie Entgelte für Unterkunft und Verpflegung von 13,65 EUR bzw. 11,16 EUR täglich.
+19
+Am 30. September 2016 schlossen der Beigeladene zu 1 und der Beigeladene zu 2 für die Einrichtung mit Wirkung zum 1. Oktober 2016 eine „Vereinbarung nach
+§ 75 Abs. 3 SGB
+XII“. Im Rahmen der Leistungsvereinbarung (§ 2) wurden folgende Angebote vereinbart: Stationäre Hilfe (Wohnen ohne tagesstrukturierendes Angebot im Sinne der Ziffer 1.4) für geistig und/oder mehrfachbehinderte Erwachsene (Leistungs-Typ Nr. I.2.1) mit 24 Plätzen, Tagesstrukturierendes Angebot für geistig und körperlich behinderte Menschen, Förder- und Betreuungsgruppe - FuB (Leistungs-Typ Nr. I.4.5a) mit 20 Plätzen, Tagesstrukturierendes Angebot für erwachsene Menschen mit Behinderungen, in der Regel Senioren (Leistungs-Typ Nr. I.4.6) mit 4 Plätzen (vgl. Bl. 21/24 SG Akte).
+20
+Der Abschluss des Versorgungsvertrages und der Vergütungsvereinbarung führten für die Klägerin - so ihre Angaben - zu keinen Änderungen in tatsächlicher Hinsicht. Die seitens der Einrichtung erbrachten Leistungen der Betreuung, Förderung und Pflege wurden weiterhin unverändert erbracht.
+21
+Mit Schreiben vom 14. März 2016 teilte der Beigeladene zu 2 der Beklagten mit, dass die Klägerin in der Einrichtung im binnendifferenzierten Bereich untergebracht sei und bat um Erstattung der erhöhten Sätze ab Anerkennung des binnendifferenzierten Wohnangebots als Pflegeeinrichtung (ab 1. November 2015).
+22
+Mit Bescheid vom 7. April 2016 führte die Beklagte gegenüber der Klägerin aus, für die vollstationäre Pflege in der Anlage des binnendifferenzierten Wohnangebots (ab 01.11.2015) übernehme sie 80 % der tatsächlich entstandenen Kosten für die pflegebedingten Aufwendungen, höchstens jedoch 80 % des für die jeweilige Leistungsart und Pflegestufe maßgebenden Sachleistungshöchstwerts. Dieser betrage bei der Klägerin „maximal in der Pflegestufe III 80 % von 1620,00 EUR = 1289,60 EUR.“ Weiter führte sie aus, die Bewilligung vom 13. Juli 2006 sei somit hinfällig und für die Heimabwesenheit könne kein anteiliges Pflegegeld mehr gezahlt werden. Der Mutter der Klägerin teilte die Beklagte mit weiterem Schreiben vom 7. April 2016 (ohne Rechtsbehelfsbelehrung) mit, dass ihre Rentenversicherungspflicht als Pflegeperson kraft Gesetzes zum 29. Februar 2016 ende, da sie die Pflegetätigkeit wegen der Aufnahme der Klägerin in die Anlage des binnendifferenzierten Wohnbereichs nicht mehr ausübe.
+23
+Im weiteren Verlauf bewilligte die Beklagte für die vollstationäre Pflege der Klägerin mit Bescheid vom 8. März 2018 ab 1. Juni 2017 (Wirksamkeit der Pflegesatzvereinbarung) insgesamt 2.005,00 EUR (vgl. Bl. 93 ff. SG-Akte).
+24
+Gegen den Bescheid vom 7. April 2016 legte die Klägerin durch ihre Mutter Widerspruch ein und machte geltend, sie sei nicht damit einverstanden, dass bei Heimabwesenheit kein anteiliges Pflegegeld mehr gewährt werde. Die Mutter habe zu Hause denselben Pflegeaufwand wie die Arbeiter eines Pflegeheims. Mit Schreiben ihrer Bevollmächtigten vom 9. Februar 2017 wandte sich die Mutter der Klägerin nun auch gegen die Mitteilung über das Ende der Rentenversicherungspflicht als Pflegeperson. Die zugleich auch für die Klägerin handelnde Bevollmächtigte machte geltend, die Beklagte habe nach geltender Gesetzeslage nach wie vor lediglich den monatlichen Pauschbetrag gemäß
+§ 43a SGB XI
+von höchstens 266,00 EUR zu leisten. Für die Auskehrung von Pflegesachleistungen an den Beigeladenen zu 2 nach
+§ 43 Abs. 2 SGB XI
+oder
+§ 36 Abs. 3 SGB XI
+bzw. eine Kostenerstattung für pflegebedingte Aufwendungen nach
+§ 91 Abs. 2 SGB XI
+bestehe keine Rechtsgrundlage. Die Klägerin habe weiterhin Anspruch auf anteiliges Pflegegeld gemäß
+§ 37 SGB XI
+und ihre Mutter auf Entrichtung von Beiträgen zur gesetzlichen Rentenversicherung als Pflegeperson. Das „binnendifferenzierte Abrechnungssystem“ ändere nichts an dem grundsätzlichen Status der Einrichtung als vollstationäre Einrichtung der Behindertenhilfe. Die Einrichtung sei keine Pflegeeinrichtung im Sinne des
+§ 71 Abs. 2 SGB XI
+. Der Abschluss eines Versorgungsvertrages gemäß
+§ 72 SGB XI
+neben einer Vergütungsvereinbarung nach
+§ 75 SGB XII
+sei deshalb unzulässig. Die Beklagte habe daher – wie bisher – zusätzlich zur Leistung nach
+§ 43a SGB XI
+für die Tage, an denen sie in häuslicher Pflege sei, Pflegegeld zu zahlen, d.h. jeweils 1/30 des Leistungsbetrages für Pflegegrad 5 (monatlich 901,00 EUR), mithin pro Tag 30,03 EUR. Da die Beklagte die Pflegegeldzahlungen erst zum 4. Januar 2017 eingestellt habe, seien für den Zeitraum vom 9. Januar 2017 bis 25. April 2017 für die vom Beigeladenen zu 1 bescheinigten häuslichen Aufenthalte 606,66 EUR zu zahlen. Im weiteren Verlauf machte die Klägerin für häusliche Aufenthalte im Zeitraum vom 2. Mai bis 27. Juni 2017 unter Vorlage von Bestätigungen des Beigeladenen zu 1 weitere 540,54 EUR geltend.
+25
+Mit Schreiben vom 14. September 2017 leitete die Beklagte den Vorgang zur abschließenden Entscheidung über die Versicherungspflicht der Mutter der Klägerin an die Beigeladene zu 3 weiter.
+26
+Mit beim Sozialgericht Reutlingen (SG) am 15. September 2017 eingegangenem Schriftsatz vom 14. September 2017 (
+S 9 P 2267/17
+) erhoben die Klägerin und ihre Mutter (in jenem Verfahren Klägerinnen zu 1 und 2) Untätigkeitsklage mit dem Begehren, die Beklagte zu verurteilen, über den Widerspruch der Klägerinnen vom 16. April 2016 gegen die beiden Bescheide der Beklagten vom 7. April 2016 zu entscheiden und sie zu verpflichten, der Klägerin zu 1 für den Zeitraum vom 5. Januar 2017 bis 29. August 2017 rückständiges Pflegegeld in Höhe von insgesamt 1.681,68 EUR, und ab 30. August 2017 fortlaufend anteiliges Pflegegeld zu zahlen sowie zugunsten der Klägerin zu 2 als Pflegeperson rückwirkend ab 1. März 2016 Beiträge zur gesetzlichen Rentenversicherung zu entrichten.
+27
+Mit Widerspruchsbescheid vom 22. November 2017 wies der Widerspruchsausschuss der Beklagten den Widerspruch der Klägerin vom 19. April 2016 mit der Begründung zurück, neben vollstationärer Pflege könne vom Grundsatz her kein Pflegegeld gezahlt werden. Die Leistung könne lediglich dann infrage kommen, wenn bei grundsätzlicher Fortdauer der vollstationären Pflege häusliche Pflege stattfinde und der für den betreffenden Monat an die Pflegeeinrichtung zu zahlende Leistungsbetrag für die vollstationäre Pflege unter dem Höchstwert der dem Pflegebedürftigen entsprechend seines Pflegegeldes zustehenden ambulanten Pflegesachleistung liege. Bei der Ermittlung der Höhe der Geldleistung seien die Regelungen der Kombinationsleistung gemäß
+§ 38 Satz 2 SGB XI
+anzuwenden, weshalb die im Rahmen der vollstationären Pflege in Anspruch genommenen Sachleistungskosten ins Verhältnis zum Sachleistungshöchstbetrag nach
+§ 36 Abs. 3 und 4 SGB XI
+ggf. unter Berücksichtigung der Sachleistungshöchstbeträge nach
+§ 123 Abs. 3 und 4 SGB XI
+zu setzen seien. Die so ermittelte Quote sei für den Anteil der Geldleistung für den gesamten Monat maßgebend. Auf dieser Grundlage sei der Geldleistungsanteil mit der Zahl der zu Hause verbrachten Pflegetage zu multiplizieren und durch 30 zu dividieren. Da die Klägerin im Verhältnis zum Sachleistungshöchstbetrag von 1.612,00 EUR (bis 31. Dezember 2016) bzw. 1.995,00 EUR (ab 1. Januar 2017) vollstationäre Pflegeleistungen in Höhe von 100 % (gewährt als Kostenerstattung in Höhe von 80 % des Höchstbetrags von 1.612,00 EUR = 1.289,60 EUR [bis 31. Dezember 2016] bzw. von 2.005,00 EUR = 1.604,00 EUR [ab 1. Januar 2017]) monatlich in Anspruch genommen habe, stehe für die Geldleistung kein Anteil mehr zur Verfügung.
+28
+Mit Schriftsatz ihrer Bevollmächtigten vom 30. November 2017 erklärten die Klägerinnen in dem Verfahren
+S 9 P 2267/17
+die Untätigkeitsklage für erledigt und erhoben gleichzeitig „Verpflichtungsklage“, mit der sie die Gewährung von Pflegegeld sowie die Entrichtung von Beiträgen zur Rentenversicherung begehrten. Zur Begründung verwiesen sie auf die Ausführungen ihrer Bevollmächtigten im Schriftsatz vom 14. September 2017 in dem Verfahren
+S 9 P 2267/17
+, mit denen diese im Wesentlichen das Vorbringen im Widerspruchsverfahren wiederholt hatte. Mit der zuletzt nur noch von der Klägerin geführten Klage beantragte sie, den Bescheid vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 insoweit aufzuheben, als die Gewährung anteiligem Pflegegeld für Zeiten der Heimabwesenheit abgelehnt wurde und die Beklagte zur Zahlung von Pflegegeld für den Zeitraum vom 5. Januar 2017 bis 27. August 2019 in Höhe von 7.963,61 EUR sowie ab 28. August 2019 von kalendertäglich 30,03 EUR für jeden Tag der Heimabwesenheit zu verurteilen.
+29
+Mit Bescheid vom 29. März 2018 hatte die Beigeladene zu 3 zwischenzeitlich entschieden, dass die Mutter der Klägerin seit 1. November 2015 nicht der Versicherungspflicht als nicht erwerbsmäßig tätige Pflegepersonen unterliege. Nach Einlegung von Widerspruch war das Widerspruchsverfahren ruhend gestellt worden.
+30
+Die Beklagte trat der Klage unter Aufrechterhaltung ihres Standpunktes entgegen.
+31
+Der Beigeladene zu 1 legte u.a. die „Rahmenvereinbarung über die Binnendifferenzierung von Einrichtungen der Behindertenhilfe“ vom 27. November 1997 (Rahmenvereinbarung) zwischen dem Diakonischen Werk Württemberg sowie dem Caritasverband der Diözese Rottenburg-Stuttgart einerseits und dem Landeswohlfahrtsverband Württemberg-Hohenzollern andererseits (vgl. Bl. 101/105 SG-Akte) vor sowie die zwischen den Beigeladenen zu 1 und 2 getroffene „Vereinbarung vom 01.08.2006 über die Binnendifferenzierung von Einrichtungen der Behindertenhilfe“, mit der diese ab 1. Januar 2005 in die Rechte und Pflichten der Rahmenvereinbarung eintraten.
+32
+Der Beigeladene zu 2 machte geltend, eine Leistungsverpflichtung ihrerseits bestehe aufgrund des Nachranggrundsatzes gemäß
+§ 2 SGB XII
+nicht. Für die Gewährung von Pflegeleistungen sei die Beklagte als Pflegekasse vorrangig zuständig.
+33
+Die Beigeladene zu 3 äußerte sich nicht.
+34
+Mit Urteil vom 30. September 2019 wies das SG die Klage unter Hinweis auf die Ausführungen der Beklagten in den angefochtenen Bescheiden ab. Ergänzend führte das SG aus, dass in Fällen zeitweiser häuslicher Pflege bei ansonsten stationärer Unterbringung gemäß
+§ 38 Satz 5 SGB XI
+lediglich dann ein Anspruch auf anteiliges und ungekürztes Pflegegeld bestehe, wenn es sich bei der Einrichtung um eine vollstationäre Einrichtung der Hilfe für behinderte Menschen (
+§ 43a SGB XI
+) handele, in der die Teilhabe am Arbeitsleben, an Bildung oder die soziale Teilhabe, die schulische Ausbildung oder die Erziehung von Menschen mit Behinderungen im Vordergrund des Einrichtungszwecks stehe. In derartigen Einrichtungen würden typischerweise und vorrangig Leistungen zur Eingliederung von Behinderten in Gesellschaft und Beruf erbracht. Nur wenn eine Eingliederung mit den speziellen Mitteln einer Behinderteneinrichtung überhaupt erreichbar sei und dieser Aspekt gegenüber der pflegerischen Hilfe im Vordergrund stehe, komme die Gewährung von Eingliederungshilfe in Betracht. Demgegenüber stünden bei der Klägerin aufgrund ihrer schweren Mehrfachbehinderung mit einem ausweislich des Pflegegutachtens vom 6. November 2008 dokumentierten Pflegeaufwand von 355 Minuten, dessen Reduzierung nicht zu erwarten gewesen sei, erkennbar pflegerische Zwecke im Vordergrund. Entsprechend befinde sich die Klägerin seit 1. November 2015 im vollstationären Pflegebereich der binnendifferenzierten Einrichtung der Beigeladenen zu 1, für den ein Versorgungsvertrag nach
+§ 72 SGB XI
+und eine Pflegesatzvereinbarung nach
+§ 85 SGB XI
+geschlossen worden sei. Entsprechend erbringe die Beklagte für die vollstationär und rund um die Uhr betreute Klägerin Leistungen wegen vollstationärer Pflege. Für die vollstationäre Pflege in einer Pflegeeinrichtung sei - auch anteiliges - Pflegegeld schon begrifflich ausgeschlossen, weil diese Pflegeform erst zulässig sei, wenn häusliche oder teilstationäre Pflege nicht möglich sei oder wegen der Besonderheit des einzelnen Falles nicht in Betracht komme. Für die Dauer des stationären Aufenthalts in einer Pflegeeinrichtung würden die erforderlichen pflegerischen Leistungen durch den zuständigen Träger rund um die Uhr vorgehalten und Leistungen der häuslichen Pflege insoweit nicht benötigt. Die durch die Pflegeeinrichtung zu erbringenden Pflegeleistungen würden mit dem von der Pflegekasse für den stationären Aufenthalt zu zahlenden Pflegesatz abgegolten. Die zusätzliche Zahlung eines Pflegegeldes durch die Pflegekasse führe zu einer doppelten Leistungsinanspruchnahme, die dem in
+§ 29 SGB XI
+normierten Wirtschaftlichkeitsgebot widerspreche. Bei dem in
+§ 38 Satz 5 SGB XI
+vorgesehenen Anspruch auf Pflegegeld handele es sich um eine abschließende, auf vollstationäre Einrichtungen der Hilfe für behinderte Menschen (
+§ 43a SGB XI
+) begrenzte Regelung. Bezogen auf stationäre Pflegeeinrichtungen liege eine planwidrige Regelungslücke, die im Wege der Analogie zu schließen wäre, nicht vor. Ohne rechtliche Relevanz sei der Umstand, dass die Beklagte bis 1. Juni 2017 in entsprechender Anwendung des
+§ 91 Abs. 2 SGB XI
+die pflegebedingten Aufwendungen lediglich im Umfang von 80 % des Höchstbetrages nach
+§ 43 Abs. 2 Satz 2 Nr. 4 SGB XI
+übernommen habe. Insoweit habe es sich lediglich um eine im Innenverhältnis zweier Sozialleistungsträger getroffene Vereinbarung zur Kostentragung gehandelt. Entscheidend sei, dass der Klägerin auch in diesem Zeitraum vollstationäre Pflegeleistungen in Höhe von 100 % zuteil geworden seien. Das zum 1. Januar 2017 eingeführte Zustimmungserfordernis des Leistungsberechtigten in
+§ 13 Abs. 4 Satz 1 SGB XI
+rechtfertige keine abweichende Beurteilung. Die Regelung betreffe die Koordinierung beim Zusammentreffen von Leistungen der Pflegeversicherung und der Eingliederungshilfe. Die Leistungsgewährung erfolge weiterhin nach den für den zuständigen Leistungsträger geltenden Rechtsvorschriften (
+§ 13 Abs. 4 Satz 3 SGB XI
+). Materiell-rechtliche Ansprüche auf gesetzlich nicht vorgesehene Leistungen würden hierdurch nicht begründet.
+35
+Gegen das ihrer Bevollmächtigten am 18. Oktober 2019 zugestellte Urteil hat die Klägerin am 15. November 2019 beim Landessozialgericht (LSG) Baden-Württemberg Berufung eingelegt und das rückständige Pflegegeld zunächst für den Zeitraum vom 5. Januar 2017 bis 29. Oktober 2019 mit 7.897,89 EUR beziffert. Sie hat geltend gemacht, das SG verkenne die besondere Situation der binnendifferenzierten Einrichtung des Beigeladenen zu 1. Bei dieser Einrichtung handelte es sich um eine vollstationäre Einrichtung der Eingliederungshilfe, in der Menschen mit körperlicher und geistiger Behinderung und zusätzlichem Pflegebedarf betreut und versorgt würden. Der Beigeladene zu 1 habe für diese Einrichtung auf der Grundlage der Rahmenvereinbarung vom 27. November 1997 neben der zunächst allein mit dem Träger der Sozialhilfe bestehenden Leistungs- und Vergütungsvereinbarungen gemäß
+§§ 75 ff. SGB XII
+einen zusätzlichen Versorgungsvertrag gemäß
+§ 72 SGB XI
+mit den Verbänden der Pflegekassen abgeschlossen. Die Rahmenvereinbarung beinhalte u.a. die Garantien, dass sich der von dem Träger der Eingliederungshilfe finanzierte Teil des Budgets einer Einrichtung der Behindertenhilfe nicht ändere, es auch bei pflegebedürftigen Menschen mit Behinderung zu keiner Veränderung der bisherigen Leistungen der Eingliederungshilfe komme und Einigkeit bestehe, dass Menschen mit Behinderungen im binnendifferenzierten Einrichtungsteil wie Menschen mit Behinderungen in Einrichtungsteilen ohne Versorgungsvertrag zu behandeln seien. Durch den nachträglichen Abschluss des Versorgungsvertrages sei es in Bezug auf Inhalt und Umfang der Eingliederungshilfeleistungen zu keinerlei Änderungen gekommen. Ebenso sei kein neuer Wohn- und Betreuungsvertrag abgeschlossen worden. Grund für die Rahmenvereinbarung sei das stetige Bemühen der Sozialhilfeträger seit Einführung der Pflegeversicherung gewesen, pflegebedürftige Menschen, die in vollstationären Einrichtungen der Eingliederungshilfe lebten, auf jedweden möglichen Weg in die Pflegeleistungen nach
+§ 43 SGB XI
+einzubeziehen. Konsequenz der Rahmenvereinbarung sei, dass die Einrichtungen der Eingliederungshilfe, in denen Menschen mit Behinderung und pflegerischen Bedarfen versorgt werden, ihren Status als SGB XII-Einrichtung behalten sollten. Ausschließlich zur Gegenfinanzierung für den Sozialhilfeträger seien die Einrichtungen verpflichtet worden, zusätzlich mit den Pflegekassen SGB XI-Versorgungsverträge anzustreben, um über den pauschalierten Kostenersatzanspruch gemäß
+§ 43a SGB XI
+hinaus die Türen hin zu den nach Pflegegraden abgestuften Pflegeleistungen in vollstationären Pflegeeinrichtungen zu öffnen. Auf Basis der Rahmenvereinbarung rechneten die Sozialhilfeträger stets ab dem Zeitpunkt des Abschlusses eines Versorgungsvertrages direkt entsprechend des jeweiligen Pflegegrads vollstationäre Pflegeleistungen gegenüber den Pflegekassen ab. Der einzelne Bewohner der Einrichtung der Eingliederungshilfe sei in dieses allein die Sozialhilfekassen bevorteilende System an keiner Stelle eingebunden. Die Bewohner eines solchen binnendifferenzierten Einrichtungsteils erhielten von dem Sozialhilfeträger weiterhin nur die in der Leistungs- und Vergütungsvereinbarung nach den
+§§ 75 ff. SGB XII
+erfassten Eingliederungshilfeleistungen für das vollstationäre Wohn- und Betreuungsangebot in einer Einrichtung der Behindertenhilfe. Dementsprechend habe sie vom Beigeladenen zu 1 bis zum Abschluss des Versorgungsvertrages Leistungen im Wohnbereich nach Leistungs-Typ Nr. I.2.1 in der Hilfsbedarfsgruppe 4 erhalten. Diese Leistungen seien in der Zeit, in der sie sich im Wohnbereich der Einrichtung befunden habe, erbracht worden, in der Regel ca. 16 Stunden wochentags und 24 Stunden am Wochenende. Die tagesstrukturierenden Maßnahmen nach Leistungstyp Nr. I.4.5a im Förder- und Betreuungsbereich seien im benachbarten Gebäude erbracht worden, den sie wochentags besucht habe. Es handele sich um Leistungen für erwachsene Menschen mit wesentlichen geistigen und körperlichen Behinderungen im Sinne von
+§ 53 SGB XII
+und der Eingliederungshilfeverordnung, die wegen Art und/oder Schwere der Behinderung nicht in einer Werkstatt für behinderte Menschen beschäftigt werden können. Sie habe dort Förderung und Beschäftigung, Anregung und Begleitung, hauswirtschaftliche Versorgung und Pflege mit dem Ziel, die Eingliederung in die Gesellschaft sowie die Teilhabe am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern erhalten. Diese Leistungen seien werktäglich in Orientierung an den Öffnungszeiten der Werkstatt für behinderte Menschen, mithin an Wochentagen in der Regel für ca. acht Stunden erbracht worden. Nach Abschluss des Versorgungsvertrages habe sich an Art und Umfang der vom Beigeladenen zu 1 erbrachten Leistungen nichts geändert. Nur für 20 der 24 Bewohnerplätze, für die ein Versorgungsvertrag geschlossen worden sei, d.h. den binnendifferenzierten Einrichtungsteil, seien die Leistungen der Pflegekassen von Leistungen gemäß
+§ 43a SGB XI
+von 266,00 EUR auf Leistungen der vollstationären Pflege gemäß
+§ 43 SGB XI
+umgestellt worden, wobei die Beklagte die Leistung direkt an den Beigeladenen zu 2 auszahle. Während ihres Aufenthalts bei ihrer Familie erhalte sie nun kein anteiliges Pflegegeld mehr und ihre Mutter als Pflegeperson keine Beiträge zur Rentenversicherung. Das SG stufe die Einrichtung, in der sie seit 2013 lebe, zu Unrecht als stationäre Einrichtung ein, in der die Pflegeleistungen im Vordergrund stünden und bei den Bewohnern Ansatzpunkte für Maßnahmen der Rehabilitation und Teilhabe nur eingeschränkt vorhanden seien. Insoweit ziehe das SG einzig das Gutachten des MDK zur Pflegebedürftigkeit vom 6. November 2008 heran, das ihren Pflegeaufwand mit ca. sechs Stunden täglich festgelegt habe. Dieser mache jedoch nur einen Teilbereich ihres Hilfebedarfs aus. Ihr Teilhabe- und Rehabilitationsbedarf sei durch den MDK nicht erhoben worden. Hierfür sei der medizinisch-pädagogische Dienst der Eingliederungshilfe zuständig und dieser habe festgestellt, dass nach wie vor ein Bedarf an Eingliederungshilfeleistungen bestehe. Andernfalls hätte der Beigeladene zu 2 mit Bescheid vom 23. September 2019 keine Leistungen der Eingliederungshilfe im Rahmen der vollstationären Unterbringung mit Tagesstruktur bewilligt. Aufgabe der Eingliederungshilfen sei es, eine Behinderung und deren Folgen zu beseitigen oder zu mildern und die Menschen mit Behinderung in die Gesellschaft einzugliedern. Hierzu gehöre insbesondere, den Menschen mit Behinderung die Teilnahme am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern. Die Eingliederungshilfe diene mithin zur Vermeidung der Pflege. Diese Aufgaben würden in der Einrichtung erbracht. Aus deren Konzeption, die sie vorgelegt habe, gehe hervor, dass Leistungen der pädagogischen, sozialpädagogischen und psychosozialen Betreuung, der heilpädagogischen Förderung, der teilhabeorientierten Planung nach Art und Schwere der Behinderung der Bewohner durch Fachkräfte (Sozialpädagogen, Pflegefachkräfte, Heilerziehungspfleger, Krankenpfleger, Ergotherapeuten, Heilpädagogen) bzw. unter angemessener Beteiligung von Fachkräften erbracht werde. Bestandteil des Wohnangebots sei die pädagogische Begleitung und Förderung aufgrund der geistigen Behinderung der Bewohner und eine intensive und umfassende pflegerische Begleitung aufgrund ihrer Körper- und Mehrfachbehinderung. Ziel sei, die Balance zwischen Pädagogik und Pflege mit Blick auf Art und Umfang der Behinderung angemessen zu gestalten. Dazu würden die Bewohner von einem interdisziplinären Fachkräfteteam unterstützt und begleitet. Weitere Förderung und Betreuung erhielten sie wochentags in der räumlich separaten Tagesstruktur, dem zweiten Lebensbereich der Bewohner. Hierdurch erhielten die Bewohner die Möglichkeit, die Wochentage, das Wochenende und die Beschäftigung von Urlaub zu unterscheiden. Dieser Wechsel zwischen den Lebenswelten entspreche der gesellschaftlichen Normalität. Sowohl im Bereich Wohnen als auch der Tagesstruktur werde das Ziel des Erhalts und die Weiterentwicklung von Kompetenzen sowie der Förderung der Selbstständigkeit und Selbstentfaltung zur Steigerung des Selbstwertgefühls verfolgt, um dadurch die individuelle Weiterentwicklung der Persönlichkeit zu fördern. In der Einrichtung des Beigeladenen zu 1 stünden die Pflegeleistungen daher keinesfalls im Vordergrund. Trotz des bei ihr ermittelten grundpflegerischen Bedarfs von ca. sechs Stunden täglich hätten weder die Beklagte noch der Beigeladene zu 2 einen Wechsel in eine vollstationäre Einrichtung, bei der die Pflegeleistung im Vordergrund stehe, für notwendig erachtet. Vielmehr habe Einigkeit bestanden, dass ihre Bedarfe einschließlich des Grundpflegebedarfs in einer vollstationären Einrichtung der Eingliederungshilfe in dem für sie erforderlichen Umfang gedeckt werden könnten. Andernfalls wäre sie nach Beendigung ihres Aufenthalts in der Heimsonderschule nicht in die Einrichtung des Beigeladenen zu 1 umgezogen, sondern in eine Pflegeeinrichtung. Das SG übersehe, dass die Einrichtung durch den mit Abschluss eines Versorgungsvertrages entstandenen Doppelstatus ihren ordnungs- und leistungsrechtlichen Status als „originäre“ Einrichtung der Eingliederungshilfe nicht verloren habe. Faktisch habe sich an der Einstufung der Einrichtung nichts geändert. Ihre Einstufung als stationäre Pflegeeinrichtung gehe an der Realität vorbei und widerspreche der geltenden Rechtslage. So regele
+§ 71 Abs. 4 SGB XI
+, dass bestimme Einrichtungen keine stationären Pflegeeinrichtungen im Sinne des
+§ 71 Abs. 2 SGB XI
+sein könnten, wozu auch Einrichtungen wie die des Beigeladenen zu 1 gehörten, deren Grundausrichtung einem anderen Zweck als dem der Pflege diene. Da in dieser die Aufgaben der Eingliederungshilfe im Vordergrund stünden, könne die Einrichtung nicht zugleich Pflegeeinrichtung sein. Auch wenn in der Einrichtung gleichzeitig umfassende und erhebliche Pflegeleistungen erbracht würden, verbiete sich der Abschluss eines Versorgungsvertrages. Ein solcher verstoße gegen das gesetzliche Verbot des
+§ 71 Abs. 4 SGB XI
+, weshalb der am 31. Oktober 2015 geschlossene Versorgungsvertrag gemäß
+§ 134 Bürgerliches Gesetzbuch
+(BGB) nichtig sei. Die von der Beklagten erbrachten Pflegeleistungen gemäß
+§ 43 SGB XI
+seien daher ohne rechtlichen Grund erbracht, weil weiterhin lediglich ein Anspruch gemäß
+§ 43a SGB XI
+in Höhe von 266,00 EUR bestehe. Sie habe daher weiterhin Anspruch auf anteiliges Pflegegeld für die häusliche Pflege. Den rückständigen Betrag für den Zeitraum vom 5. Januar 2017 bis 31. Dezember 2019 hat die Klägerin zuletzt mit 8.528,52 EUR beziffert. Im Hinblick auf die Ausführungen des Beigeladenen zu 2, der auf das Urteil des Verwaltungsgerichts (VG) Düsseldorf vom 9. August 2019 (
+26 K 5686/15
+- juris) Bezug genommen hat, hat die Klägerin ausgeführt, dass die „Hilfskonstruktion“, wonach ein Doppelstatus dadurch möglich sei, dass die Zwecke der Eingliederung und der Pflege parallel verfolgt würden, dem Wortlaut sowie Sinn und Zweck des
+§ 71 Abs. 4 SGB XI
+entgegenstehe und dem gesetzgeberischen Willen widerspreche. Bereits seit dem 1. SGB XI-Änderungsgesetz im Jahr 1996 sei dem Gesetzgeber bekannt gewesen, dass in einzelnen Bundesländern Umwidmungen von Einrichtungen der Eingliederungshilfe durch zusätzlichen Abschluss eines Versorgungsvertrages als Pflegeeinrichtungen vollzogen worden seien. Da diese Entwicklung dem gesetzgeberischen Willen entgegengestanden habe, seien die
+§§ 43a, 71 Abs. 4 SGB XI
+mit dem Ziel eingeführt worden, Einrichtungen der Eingliederungshilfe aus dem Kreis der Leistungserbringer der Pflegeversicherung auszuschließen, eine klare Trennung von Pflegeeinrichtungen und Einrichtungen der Eingliederungshilfe herbeizuführen und die Umwidmungen sowie die damit verbundenen Umstrukturierungen von Einrichtungen der Eingliederungshilfe zu verhindern, damit der in diesen Einrichtungen praktizierte und bewährte ganzheitliche Betreuungsansatz erhalten bleibe. Hierdurch habe eine weitere Umwidmung von Einrichtungen der Eingliederungshilfe nicht verhindert werden können, weshalb die Bundesregierung im Jahr 2000 geplant habe, auf (noch) klarere gesetzliche Regelungen im Bereich der Eingliederungshilfe hinzuwirken, damit die Sinn und Zweck der
+§§ 43a, 71 Abs. 4 SGB XI
+widersprechende Vorgehensweise nicht weiter möglich sei. Mit Einführung des Bundesteilhabegesetzes (BTHG) sei auf Landesebene unter Federführung des Ministeriums für Soziales und Integration durch Vereinbarung nunmehr die Abschaffung des streitgegenständlichen württembergischen Modells der Binnendifferenzierung bis 2021 beschlossen worden. Insoweit legte sie die zwischen den Trägern der Eingliederungshilfe, den Vereinigungen der Leistungserbringer und der Pflegekassen geschlossene „Vereinbarung zur übergangsweisen Fortführung bestehender Unterstützungsstrukturen für Menschen mit Behinderungen und Pflegebedarfen in Baden-Württemberg und zugleich über die Entwicklung künftiger Angebotsstrukturen innerhalb der Rahmenbedingungen des Bundesteilhabegesetzes und des SGB XI“ vom 31. Oktober 2019 (Vereinbarung vom 31. Oktober 2019; vgl. Bl. 61/73 Senatsakte) vor.
+36
+Die Klägerin beantragt (sachdienlich gefasst),
+37
+das Urteil des Sozialgerichts Reutlingen vom 30. September 2019 aufzuheben und die Beklagte unter Abänderung des Bescheids vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 zu verurteilen, ihr vom 5. Januar 2017 bis 31. Dezember 2019 Pflegegeld in Höhe von 8.528,52 EUR sowie ab 1. Januar 2020 pro Kalendertag der häuslichen Pflege 30,03 EUR zu zahlen.
+38
+Die Beklagte beantragt,
+39
+die Berufung zurückzuweisen.
+40
+Sie hält die angefochtene Entscheidung für richtig und hat auf ihr Vorbringen im Klageverfahren verwiesen.
+41
+Der Beigeladene zu 1 hat sich nicht geäußert und keinen Antrag gestellt.
+42
+Der Beigeladene zu 2 hat keinen Antrag gestellt und ausgeführt, die Klägerin habe bis 31. Dezember 2019 laufende Leistungen für eine stationäre Unterbringung bezogen und beziehe seit 1. Januar 2020 laufend Leistungen im Rahmen der sozialen Teilhabe im Förderungs- und Betreuungsbereich. Leistungserbringer sei jeweils die Beigeladene zu 1, wobei die Kosten für 24 Stunden an sieben Tagen pro Woche getragen würden. Die Klägerin sei somit vollumfänglich versorgt; eine Pflege im Haushalt der Eltern, wo sie sich allein zu Besuch aufhalte, sei somit nicht notwendig, da der Bedarf der Klägerin in vollem Umfang gedeckt sei. In diesem Rahmen würden Pflegeleistungen der vollstationären Pflege sowie Leistungen der sozialen Teilhabe erbracht. Diese schlössen sich im Rahmen der Binnendifferenzierung nicht gegenseitig aus. Dem Modell der Binnendifferenzierung liege der Gedanke zugrunde, Leistungen der Eingliederungshilfe und Leistungen der Pflegeversicherung zusammenzuführen. Dabei würden innerhalb von vollstationären Einrichtungen der Behindertenhilfe eigenständige Einrichtungsteile eingerichtet, die in vollem Umfang alle Erfordernisse einer Pflegeeinrichtung im Sinne des SGB XI (Versorgungsvertrag, selbstständig wirtschaftende Einrichtungen, ständige Verantwortung einer ausgebildeten Pflegekraft, Pflegebedürftigkeit der Bewohner) erfüllten. Unabhängig davon würden allen Bewohnern Eingliederungshilfeleistungen auf der Grundlage von Leistungs- und Vergütungsvereinbarungen nach
+§§ 75 ff. SGB XII
+im notwendigen Umfang angeboten. Trotz einheitlichen Auftretens nach außen seien die entsprechenden binnendifferenzierten Einrichtungen im sozialrechtlichen Sinne nicht als nur eine einheitliche Einrichtung anzusehen, sondern bildeten zwei Einrichtungen, zum einen eine – originäre – Einrichtung der Behindertenhilfe, welche gemäß
+§ 71 Abs. 4 SGB XI
+keine Pflegeeinrichtung im Sinne des
+§ 71 Abs. 2 SGB V
+sei, und zum anderen - binnendifferenziert von dieser - eine stationäre Pflegeeinrichtungen im Sinne von
+§ 71 Abs. 2 SGB XI
+. Dies lasse sich daran festmachen, dass die Einrichtungsträger sowohl Pflegesatzvereinbarungen für die vollstationäre Pflege und Kurzzeitpflege nach
+§ 85 SGB XI
+mit den nach dem SGB XI zuständigen Leistungsträgern als auch Vergütungsvereinbarungen über Vergütungen für Leistungstypen der Eingliederungshilfen nach
+§ 75 Abs. 3 SGB XII
+mit den örtlich zuständigen Träger der Sozialhilfe geschlossen hätten. Da
+§ 71 Abs. 4 SGB XI
+ausschließe, dass eine einzelne Einrichtung im rechtlichen Sinne sowohl als Pflegeeinrichtung als auch als Einrichtung, in der die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben oder am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung kranker oder behinderter Menschen im Vordergrund des Zwecks der Einrichtung stehen, einzustufen ist, müssten Einrichtungsträger eine Entscheidung treffen, ob im Vordergrund ihres Leistungsangebots die Pflege oder die Förderung behinderter Menschen stehe. Soweit sie zwei Einrichtungszwecke parallel verfolgen möchten, könnten sie dem Modell der Binnendifferenzierung folgend im rechtlichen Sinne zwei unterschiedliche Einrichtungen schaffen, für die jeweils rechtlich eigenständig die entsprechenden Vereinbarungen mit den unterschiedlichen Leistungsträgern geschlossen werden. Letztere Voraussetzungen habe der Beigeladene zu 1 mit den in der Einrichtung eingerichteten Anlagen erfüllt. Er hat insoweit auf das Urteil des VG Düsseldorf (a.a.O.) verwiesen.
+43
+Die Beigeladene zu 3 hält die angefochtene Entscheidung für zutreffend. Sie hat keinen Antrag gestellt.
+44
+Die Beteiligten haben sich übereinstimmend mit einer Entscheidung des Senats durch Urteil ohne mündliche Verhandlung einverstanden erklärt.
+45
+Zur weiteren Darstellung des Sachverhalts sowie des Vorbringens der Beteiligten wird Bezug genommen auf die Verfahrensakten des SG und des Senats sowie die Verwaltungsakte der Beklagten.
+Entscheidungsgründe
+46
+1. Die nach
+§ 151 Abs. 1 Sozialgerichtsgesetz
+(SGG) form- und fristgerecht eingelegte Berufung der Klägerin, über die der Senat mit Einverständnis der Beteiligten nach § 153 Abs. 1 i.V.m.
+§ 124 Abs. 2 SGG
+ohne mündliche Verhandlung entscheidet, ist zulässig, insbesondere statthaft gemäß
+§ 143 SGG
+. Sie bedarf nicht der Zulassung gemäß
+§ 144 Abs. 1 Satz 1 SGG
+, denn die Klägerin begehrt Leistungen für einen Zeitraum von mehr als ein Jahr (
+§ 144 Abs. 1 Satz 2 SGG
+).
+47
+2. Gegenstand des Verfahrens ist der Bescheid der Beklagten vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 (
+§ 95 SGG
+), mit dem die Beklagte der Klägerin Leistungen der vollstationären Pflege bewilligte und gleichzeitig entschied, dass für die Zeiten der Heimabwesenheit ein anteiliges Pflegegeld nicht mehr gewährt wird.
+48
+Nicht Gegenstand des Verfahrens ist der weitere, gegenüber der Mutter der Klägerin ergangene Bescheid vom 7. April 2016, mit dem die Beklagte über das Ende von deren Rentenversicherungspflicht als Pflegeperson zum 29. Februar 2016 entschied. Bei Klageerhebung mit Schriftsatz vom 30. November 2017 wandte sich die Bevollmächtigte der Klägerin zugleich handelnd für deren Mutter zwar auch gegen diesen Bescheid, indem sie die Verpflichtung der Beklagten begehrte, ab 1. März 2016 Beiträge zur gesetzlichen Rentenversicherung zu entrichten. Allerdings hat die Mutter der Klägerin ihr diesbezügliches Begehren im Klageverfahren zuletzt nicht mehr weiterverfolgt. Denn in der mündlichen Verhandlung beschränkte die gemeinsame Bevollmächtigte der Klägerin und ihrer Mutter das Klagebegehren auf das von der Klägerin beanspruchte Pflegegeld, indem sie ausschließlich noch die Aufhebung des Bescheids vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 insoweit begehrte, als die Beklagte damit die Gewährung anteiligen Pflegegeldes für Zeiten ihrer Heimabwesenheit abgelehnt hatte, sowie die Verurteilung der Beklagten, Pflegegeld für häusliche Aufenthalte im Zeitraum vom 5. Januar 2017 bis 27. August 2019 in Höhe von 7.963,41 EUR sowie ab 28. August 2019 von kalendertäglich 30,03 EUR zu zahlen.
+49
+Es bedarf daher keiner weiteren Darlegungen dazu, dass über das Ende der Versicherungspflicht der Mutter der Klägerin nicht nur die Beklagte mit Bescheid vom 7. April 2016 entschied, sondern mit Bescheid vom 29. März 2018 auch die Beigeladene zu 3, und zwar abweichend von der Beklagten dahingehend, dass sie bereits seit 1. November 2015 nicht mehr der Versicherungspflicht als nicht erwerbsmäßig tätige Pflegepersonen unterlag.
+50
+3. Die Berufung der Klägerin ist nicht begründet. Das SG hat die als kombinierte Anfechtungs- und Leistungsklage zulässige Klage zu Recht abgewiesen. Der Bescheid der Beklagten vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 ist rechtmäßig und verletzt die Klägerin nicht in ihren Rechten. Die Klägerin hat jedenfalls seit 5. Januar 2017 keinen Anspruch mehr auf anteiliges Pflegegeld. Die Klägerin ist vollstationär in einer zugelassenen Pflegeeinrichtung untergebracht (hierzu a). Dies schließt einen gleichzeitigen Anspruch auf Pflegegeld für häusliche Aufenthalte aus (hierzu b).
+51
+a. Nach
+§ 43 SGB XI
+in der seit 1. Januar 2017 geltenden Fassung des Art. 2 Nr. 24 Zweites Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften (Zweites Pflegestärkungsgesetz - PSG II) vom 21. Dezember 2015 (BGBl. I, S. 2424) sowie des Art. 1 Nr. 10a und 10b Drittes Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften (Drittes Pflegestärkungsgesetz - PSG III) vom 23. Dezember 2016 (BGBl. I, S. 3191) haben Pflegebedürftige der Pflegegrade 2 bis 5 Anspruch auf Pflege in vollstationären Einrichtungen (Abs. 1). Für Pflegebedürftige in vollstationären Einrichtungen übernimmt die Pflegekasse im Rahmen der pauschalen Leistungsbeträge nach Satz 2 die pflegebedingten Aufwendungen einschließlich der Aufwendungen für Betreuung und die Aufwendungen für Leistungen der medizinischen Behandlungspflege (Abs. 2 Satz 1). Der Anspruch beträgt für Pflegebedürftige des Pflegegrades 5 - wie die Klägerin - je Kalendermonat 2.005,00 EUR (Abs. 2 Satz 2 Nr. 4). Gemäß
+§ 72 Abs. 1 SGB XI
+dürfen die Pflegekassen stationäre Pflege nur durch Pflegeeinrichtungen gewähren, mit denen ein Versorgungsvertrag besteht (zugelassene Pflegeeinrichtungen).
+52
+Diese Leistungen erhielt die Klägerin im streitigen Zeitraum seit 5. Januar 2017 und die Beklagte gewährt diese Leistungen auch weiterhin. Denn die Klägerin ist seither vollstationär in einer zugelassenen Pflegeeinrichtung untergebracht.
+53
+aa. Die Klägerin ist seit ihrem Einzug in die Einrichtung am 2. September 2013 im Wohnheim der Einrichtung untergebracht. Hierbei handelt es sich seit 1. November 2015 um einen in der Einrichtung des Beigeladenen zu 1 - binnendifferenzierten - eigenständigen Einrichtungsteil, der sämtliche Voraussetzungen für eine Pflegeeinrichtung gemäß
+§ 71 Abs. 2 SGB XI
+erfüllt. Es handelt sich insoweit um eine zugelassene Pflegeeinrichtung. Denn der Beigeladene zu 1 verfügt für diesen Teil der Einrichtung über einen Versorgungsvertrag für vollstationäre Pflege nach
+§ 72 Abs. 2 SGB XI
+. Dem steht nicht entgegen, dass der Beigeladene zu 1 in der Einrichtung daneben auch Leistungen der Eingliederungshilfe erbringt und dementsprechend mit dem Beigeladenen zu 2 eine Vereinbarung über die Erbringung und Vergütung der entsprechenden Leistungen geschlossen hat (vgl. zu dem Modell der Binnendifferenzierung VG Sigmaringen, Urteil vom 8. Dezember 2020 –
+3 K 6354/19
+– juris; VG Düsseldorf, a.a.O.).
+54
+(1) Gemäß
+§ 71 Abs. 2 SGB XI
+sind stationäre Pflegeeinrichtungen (Pflegeheime) im Sinne des SGB XI selbstständig wirtschaftende Einrichtungen, in denen Pflegebedürftige (1.) unter ständiger Verantwortung einer ausgebildeten Pflegefachkraft gepflegt werden, (2.) ganztägig (vollstationär) oder tagsüber oder nachts (teilstationär) untergebracht und verpflegt werden können.
+55
+Diese Voraussetzungen sind hinsichtlich des genannten Einrichtungsteils (Wohnbereich) erfüllt. In einer Wohneinheit dieses Bereichs befindet sich das Zimmer der Klägerin, das ihr der Beigeladene zu 1 gemäß § 3 des Wohn- und Betreuungsvertrages überlassen hat. Dort ist die Klägerin untergebracht und wird gepflegt und versorgt.
+56
+In diesem Einrichtungsteil stellt der Beigeladene zu 1 Strukturen zu Verfügung, durch die Pflegebedürftige im Sinne der
+§§ 14, 15 SGB XI
+– wie die Klägerin – unter ständiger Verantwortung einer ausgebildeten Pflegefachkraft gepflegt und ganztägig, d.h. vollstationär untergebracht und verpflegt werden. Für diesen Teil der Einrichtung schloss der Beigeladene zu 1 mit den Pflegekassen und dem Beigeladenen zu 2 einen Versorgungsvertrag. Entsprechend ist in § 1 Abs. 1 des Versorgungsvertrags ausgeführt, dass dieser Vertrag die Versorgung von versicherten Pflegebedürftigen durch das Alten- und Pflegeheim [Beigeladene zu 1] O. Str. , B. (im folgenden Pflegeheim genannt) regelt. Gemäß § 4 des Versorgungsvertrags verpflichtete sich der Beigeladene zu 1, ganzjährig insgesamt 20 Plätze für vollstationäre Pflege zur Verfügung zu stellen (Abs. 3) und alle für die Versorgung Pflegebedürftiger erforderlichen Leistungen im Sinne des Rahmenvertrages nach
+§ 75 SGB XI
+in der jeweils gültigen Fassung zu erbringen (Abs. 1). Ausweislich der nachfolgend abgeschlossenen Pflegesatzvereinbarung vom 31. Mai 2017 liegt der Vergütungsvereinbarung eine Bewohnerstruktur mit neun Bewohnern in Pflegegrad 5, sieben Bewohnern in Pflegegrad 4, zwei Bewohnern in Pflegegrad 3 sowie jeweils einem Bewohner in Pflegegrad 1 und 2 zu Grunde. Im Sinne des
+§ 71 Abs. 2 SGB XI
+handelt es sich bei dem in Rede stehenden Einrichtungsteil um eine selbstständig wirtschaftende Einrichtung. Hiervon gingen bei Abschluss des Versorgungsvertrags die Vertragsparteien übereinstimmend aus. Auch die Klägerin hat Gegenteiliges nicht behauptet. In § 2 des Versorgungsvertrages verpflichtete sich das Pflegeheim, seine wirtschaftliche Selbstständigkeit auf Dauer sicherzustellen (Abs. 1). Ergänzend hierzu enthält Abs. 2 die Bestimmung, dass das Pflegeheim als wirtschaftlich selbstständig gilt, soweit und solange es ausschließlich Leistungen nach dem SGB XI erbringt. Soweit der Einrichtungsträger ein darüberhinausgehendes Leistungsangebot erbringt, hat er zur Erfüllung dieser Voraussetzung die Rechnungslegung des Pflegeheims klar und eindeutig von den übrigen Betriebsbereichen abzugrenzen, wobei eine Kosten- und Leistungsrechnung nach
+§ 7 der Pflegebuchführungsverordnung
+ausreichend ist.
+57
+(2) Soweit
+§ 71 Abs. 4 SGB XI
+negativ bestimmt, welche stationären Einrichtungen keine Pflegeeinrichtungen im Sinne des
+§ 71 Abs. 2 SGB XI
+sind, liegen die entsprechenden Voraussetzungen im Hinblick auf den in Rede stehenden Einrichtungsteil nicht vor.
+58
+In der bis 31. Dezember 2019 gültig gewesenen Fassung des
+§ 71 Abs. 4 SGB XI
+sind stationäre Einrichtungen, in denen die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben oder am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung kranker Menschen im Vordergrund des Zwecks der Einrichtung stehen, sowie Krankenhäuser keine Pflegeeinrichtungen im Sinne des Absatzes 2.
+59
+Keine der genannten Leistungen steht bei dem vorliegend zu beurteilenden Einrichtungsteil im Vordergrund des Einrichtungszwecks. Insbesondere steht der insoweit in Betracht kommende Einrichtungszweck der Teilhabe am Leben in der Gemeinschaft nicht im Vordergrund. Anhaltspunkte hierfür lassen sich den Vereinbarungen im Versorgungsvertrag nicht entnehmen. Nach § 1 (Allgemeine Grundsätze) regelt der Vertrag die Versorgung von versicherten Pflegebedürftigen (Abs. 1) und § 4 (Versorgungsauftrag) bestimmt, dass das Pflegeheim verpflichtet ist, alle für die Versorgung Pflegebedürftiger erforderlichen Leistungen im Sinne des Rahmenvertrages nach
+§ 75 SGB XI
+in der jeweils gültigen Fassung zu erbringen (Abs. 1). Nach § 6 (Qualitätsmaßstäbe) sind die zu erbringenden Pflegeleistungen auf der Grundlage der gemeinsamen Maßstäbe und Grundsätze zur Sicherung und Weiterentwicklung der Pflegequalität nach
+§ 113 SGB XI
+i.V.m.
+§ 112 SGB XI
+zu erbringen und gemäß § 8 (Vergütung) hat das Pflegeheim Anspruch auf leistungsgerechte Pflegesätze nach
+§ 84 Abs. 2 SGB XI
+und angemessene Entgelte für Unterkunft und Verpflegung nach
+§ 87 SGB XI
+sowie den Abschluss einer entsprechenden Vereinbarung nach
+§ 85 SGB XI
+, soweit es nicht auf einen Vergütungsvertrag bei Abschluss dieses Vertrages verzichtet (Abs. 1). Auch die weiteren Regelungen des Versorgungsvertrags nehmen - mit Ausnahme von § 10 (Datenschutz) - ausschließlich Bezug auf Vorschriften des SGB XI, das die soziale Pflegeversicherung regelt. Entsprechendes gilt für die nachfolgend zwischen den Leistungsträgern und dem Beigeladenen zu 1 abgeschlossene Pflegesatzvereinbarung. Im Vordergrund des Zwecks der Einrichtung stehen damit Leistungen der Pflegeversicherung, nicht aber Leistungen der Behindertenhilfe zur Teilhabe am Leben in der Gemeinschaft. Dem steht nicht entgegen, dass der Beigeladene zu 1 in der Einrichtung neben den Pflegeleistungen im sog. Pflegeheim im Förder- und Betreuungsbereich (auch) Leistungen der Eingliederungshilfe erbringt, ebenso wenig, dass auch im Wohnbereich neben den Pflegleistungen in gewissem Umfang Betreuungs- und Förderleistungen gewährt werden, da diese nicht im Vordergrund des Zwecks dieser Einrichtung stehen.
+60
+Durch die Neufassung des
+§ 71 Abs. 4 SGB XI
+aufgrund Art. 12 Nr. 2 des Gesetzes zur Stärkung des Pflegepersonals (Pflegepersonal-Stärkungsgesetz - PpSG) vom 11. Dezember 2018 (BGBl. I, S. 2394), das zum 1. Januar 2020 in Kraft getreten ist, trat insoweit (zunächst) keine Änderung ein. Die schon bisher negativ von den Pflegeeinrichtungen abgegrenzten stationären Einrichtungen werden nun in einer Aufzählung dargestellt (Satz 1 Nr. 1 und 2) und die Ergänzung um die unter Nr. 3 aufgeführten „Räumlichkeiten“ erfolgte im Hinblick auf die Novellierung der Eingliederungshilfe durch das Bundesteilhabegesetz (BTHG) vom 23. Dezember 2016 (BGBl. I, S. 3234). Mit dem BTHG wurde zum 1. Januar 2020 ein neuer Teil 2 des Neunten Buches Sozialgesetzbuch (SGB IX) eingefügt, der das Recht der Eingliederungshilfe enthält (
+§§ 90 ff. SGB IX
+), in dem es keine Unterscheidung mehr zwischen ambulanten, teilstationären und stationären Leistungen gibt (Knittel, in: Krauskopf, Soziale Krankenversicherung, Pflegeversicherung, Stand Januar 2021, § 71 Rn. 26 ff.).
+61
+bb. Die Beklagte gewährte die pauschalen Leistungsbeträge für stationäre Pflege - entgegen der Ansicht der Klägerin - nicht ohne Rechtsgrund. Gründe für die Annahme, dass der Versorgungsvertrag vom 31. Oktober 2015 wegen Nichtigkeit unwirksam ist und die Pflege der Klägerin deshalb nicht in einer zugelassenen Pflegeeinrichtung (
+§ 72 Abs. 1 Satz 1 SGB XI
+) erfolgte, sieht der Senat nicht. Der Versorgungsvertrag verstößt insbesondere nicht gegen
+§ 71 Abs. 4 SGB XI
+. Es kann daher dahingestellt bleiben, ob die Klägerin, die selbst nicht Vertragspartnerin dieses Vertrages ist, rechtlich überhaupt befugt ist, die Unwirksamkeit des Versorgungsvertrages vom 31. Oktober 2015 geltend zu machen.
+62
+Die Klägerin hat zutreffend darauf hingewiesen, dass der Gesetzgeber mit Einfügung von Abs. 4 in
+§ 71 SGB XI
+durch Art. 1 Nr. 25 Erstes Gesetz zur Änderung des Elften Buches Sozialgesetzbuch und anderer Gesetze (Erstes SGB XI-Änderungsgesetz - 1. SGB XI-ÄndG) vom 14. Juni 1996 (BGB. I, S. 830) eine Abgrenzung von stationären Pflegeeinrichtungen zu anderen Einrichtungen (Krankenhäusern, Vorsorge- und Rehabilitationseinrichtungen und insbesondere auch stationären Einrichtungen der Behindertenhilfe) vorgenommen hat, die von ihrer Grundausrichtung her vorrangig einem anderen Zweck als der Pflege dienen. Damit wurde klargestellt, dass stationäre Einrichtungen, in denen schwerpunktmäßig Leistungen der Eingliederungshilfe für behinderte Menschen erbracht werden, keine Einrichtungen im Sinne des
+§ 71 Abs. 2 SGB XI
+sind und der Aufenthalt in solchen Einrichtungen grundsätzlich keine Leistungsverpflichtung der Träger der sozialen Pflegeversicherung nach dem SGB XI auslösen soll.
+§ 71 Abs. 4 SGB XI
+hat damit zugleich den Kreis der zulassungsfähigen Einrichtungen bestimmt.
+63
+Zulassungsfähig sind danach nur solche stationären Einrichtungen, bei denen die pflegerischen Zwecke im Vordergrund stehen. Dies ist in dem Einrichtungsteil, in dem die Klägerin untergebracht ist, der Fall. Nur für diesen selbstständig wirtschaftenden Einrichtungsteil schloss der Beigeladene zu 1 mit den Pflegekassen und dem Beigeladenen zu 2 einen Versorgungsvertrag. Dass der Beigeladene zu 2 in der (Gesamt)Einrichtung darüberhinausgehend auch Leistungen der Eingliederungshilfe erbringt, schließt nicht aus, über einen Einrichtungsteil einen Versorgungsvertrag zu schließen, wenn dieser die Voraussetzungen einer stationären Pflegeeinrichtung im Sinne des
+§ 71 Abs. 2 SGB XI
+erfüllt. Ein derartiges Verbot enthält
+§ 71 Abs. 4 SGB XI
+nicht. Zwar versprach sich der Gesetzgeber von dieser Regelung eine klare Trennung von Pflegeeinrichtungen und Einrichtungen, in denen im Einzelfall auch Hilfen bei den Verrichtungen des täglichen Lebens zur Verfügung gestellt werden, die aber von ihrer Grundausrichtung einem anderen Zweck als der Pflege dienen. Für bereits bestehende Einrichtungen hat er mit dieser Vorschrift jedoch keine bestimmte Ausrichtungsform festgeschrieben und den Einrichtungsträgern auch nicht vorgegeben, wie sie ihre Einrichtung zu strukturieren haben.
+64
+Dem Gesetzgeber waren dennoch die Bestrebungen bekannt, Einrichtungen der Behindertenhilfe angesichts der auch in diesen Einrichtungen untergebrachten Pflegebedürftigen umzustrukturieren, um diesen die Leistungen der Pflegeversicherung zu eröffnen. Dies war wesentlicher Grund, die Vorschrift des
+§ 43a SGB XI
+in das Gesetz aufzunehmen. Sie war im Regierungsentwurf des 1. SGB XI-ÄndG nicht vorgesehen und ist erst auf Bestreben des Bundesrates (BT-Drs. 13/4521, S. 2) im Vermittlungsverfahren in das Gesetz eingefügt worden. Dieser vertrat die Auffassung, dass das von den Koalitionsfraktionen verfolgte Ziel einer umfassenden Begrenzung der Ausgaben im Bereich der Pflegeversicherung über die Ausgrenzung von Einrichtungen, in denen Maßnahmen der Eingliederungshilfe durchgeführt werden, in der Praxis nicht erreichbar sei. Da in sehr vielen Einrichtungen sowohl Hilfe zur Pflege als auch Leistungen der Eingliederungshilfe für Behinderte erbracht werden, würden mit den finanziellen Aufwendungen für diejenigen Behinderten, die keine Leistungen der Pflegeversicherung erhalten, die Sozialhilfeträger belastet. Da Leistungen nach dem SGB XI nur in „reinen“ Pflegeeinrichtungen abgerechnet werden könnten, wäre eine solche Regelung für pflegebedürftige Behinderte mit einem Einrichtungswechsel verbunden. Auch durch die Einstellung von Fachkräften der Alten- und Krankenpflege sei eine Umwidmung vieler dieser Einrichtungen nach den Vorschriften der
+§§ 71 ff. SGB XI
+möglich. Die damit verbundenen Umstrukturierungen ignorierten die bewährte Form der ganzheitlichen Versorgung pflegebedürftiger Behinderter durch Heilerzieher und Heilerziehungspfleger. Gleichzeitig werde der in den vergangenen Jahren erreichte qualitative Standard der Versorgung und Betreuung behinderter Menschen gefährdet. Die Verweigerung der Finanzierung von Pflegeleistungen in Einrichtungen, in denen gleichzeitig Maßnahmen der Eingliederungshilfe durchgeführt werden, verletze zudem den Grundsatz des Nachrangs der Sozialhilfe gegenüber den vorrangig zuständigen Kostenträgern der Pflegeversicherung. Notwendig sei eine wenig verwaltungsaufwendige Regelung zur Finanzierung der berechtigten Leistungsansprüche pflegebedürftiger Behinderter, die in Einrichtungen der Behindertenhilfe versorgt werden. Für vollstationäre Einrichtungen der Eingliederungshilfe wurde deshalb eine pauschale Abgeltung der Pflegekosten in Höhe von mindestens 20 % der Kosten für die Gesamtleistung abzüglich der Kosten für Unterkunft und Verpflegung mit den Investitionskosten vorgeschlagen. Die pauschale Abgeltung der Pflegekosten trage auch dem Nachranggrundsatz Rechnung. Mit Inkrafttreten des
+§ 43a SGB XI
+wurde die Pauschalabgeltung schließlich auf 10 % des vereinbarten Heimentgelts, höchstens jedoch auf 500 DM begrenzt.
+65
+Im Hinblick auf das Ziel, mit der Regelung des
+§ 43a SGB XI
+der vermehrten Umstrukturierung von Behinderteneinrichtungen zwecks Erhaltung des ganzheitlichen Betreuungsansatzes entgegenzuwirken, ist im Ersten Bericht über die Entwicklung der Pflegeversicherung vom 17. Dezember 1997 (Unterrichtung durch die Bundesregierung; BT-Drs. 13/9528, S. 34 ff.) ausgeführt, dass die Leistungen für pflegebedürftige Behinderte in vollstationären Einrichtungen der Behindertenhilfe gemäß
+§ 43a SGB XI
+die Umwidmung von Eingliederungshilfeplätzen in Pflegeplätze nicht in vollem Umfang verhindert habe. Dies sei auch nicht zu erwarten gewesen, da das geltende Pflegeversicherungsrecht es nach wie vor zulasse, dass die „Pflegeabteilung“ einer Behinderteneinrichtung unter den Voraussetzungen des
+§ 71 SGB XI
+(Pflege steht im Vordergrund, Leitung der „Pflegeabteilung“ unter der ständigen Verantwortung einer Pflegefachkraft, „Pflegeabteilung“ bildet eine selbstständig wirtschaftende Einheit) als Pflegeeinrichtung im Sinne des SGB XI zugelassen werden könne. Da eine zu dieser Problematik seitens des BMA im September 1997 erfolgte Umfrage ergeben hatte, dass in der Vergangenheit Plätze in Einrichtungen der Behindertenhilfe für Behinderte, bei denen ausschließlich oder doch weit überwiegend pflegerischer Bedarf besteht, umgewidmet wurden und weitere Umwidmungen beabsichtigt waren, wurde seitens des Bundesministeriums für Gesundheit (BMG) ein Positionspapier erarbeitet, dass für diesen Teil der Plätze einen pragmatischen Weg aufzeigen sollte, den berechtigten Interesse der Behinderten und den Einrichtungen Rechnung zu tragen. Dieses Positionspapier ging u.a. von folgenden Grundsätzen aus:
+66
+- Auch Behinderte, bei denen der Pflegebedarf gegenüber dem Bedarf an Eingliederungshilfe für Behinderte weit im Vordergrund steht, haben Anspruch darauf, dass ihr individueller Bedarf an Eingliederungshilfe gedeckt wird, und zwar unabhängig davon, ob sie sich in einer Behinderteneinrichtung oder in einer Pflegeeinrichtungen befinden.
+67
+- Die ganzheitliche Betreuung vieler dieser Behinderten ist am besten gewährleistet, wenn in einer Einrichtung sowohl das für Eingliederungshilfe für Behinderte als auch das für Pflege notwendige Fachpersonal vorhanden ist. Wird in einer Einrichtung der Behindertenhilfe eine Pflegeabteilung gebildet, die die Voraussetzungen nach
+§ 71 Abs. 2 SGB XI
+erfüllt, kann dort die ganzheitliche Hilfe einschließlich des Eingliederungshilfebedarfs erbracht werden.
+68
+- Pflege und Eingliederungshilfe für Behinderte sollen weiterhin aus einer Hand ganzheitlich erbracht werden. Dies kann in Einrichtungsteilen geschehen, die wirtschaftlich selbstständig sind und deshalb nicht kleiner als 15 Plätze sein sollten. Diesen Einrichtungsteilen, die vorrangig der Pflege dienen, stehen die personellen und fachlichen Ressourcen des Eingliederungsteils zur Verfügung, so dass der Behinderte seinem Bedarf entsprechend versorgt werden kann. Der verbleibende Bedarf an Eingliederungshilfe für Behinderte muss weiterhin vom Sozialhilfeträger befriedigt werden, auch dann, wenn der Behinderte dem Teil einer Einrichtung zugeordnet ist, in dem die Pflege im Vordergrund steht.
+69
+- Bei einer beabsichtigten - und nach dem geltenden Pflegeversicherungsrecht grundsätzlich möglichen - Umstrukturierung muss sichergestellt sein, dass in die „Pflegeabteilung“ einer Behinderteneinrichtung nur pflegebedürftige Behinderte aufgenommen werden, bei denen die Pflege die Eingliederungshilfeleistungen weit überwiegt. Hierfür kommen nur pflegebedürftige der Pflegestufe III in Betracht; z.B. dürfen werkstattfähige Behinderte nicht zu reinen Pflegefällen erklärt werden.
+70
+- Darüber hinaus müssen die Voraussetzungen des
+§ 71 SGB XI
+für die Zulassung als Pflegeeinrichtung eingehalten werden. Dies bedeutet insbesondere, dass die „Pflegeabteilung“ unter der ständigen Verantwortung einer ausgebildeten Pflegekraft stehen und eine selbstständig wirtschaftende Einheit bilden muss.
+71
+- Für die wirtschaftliche Selbstständigkeit ist eine gewisse, wenn auch nicht durchgehende organisatorische und funktionelle Trennung des Betriebsbereiches Pflege erforderlich, denn in diesem Betriebsbereich steht die Pflege im Vordergrund des Zwecks dieses Bereiches, während in dem der Eingliederung dienenden Betriebsbereich die wesentlich weiter gefasste und pädagogisch wie ganzheitlich ausgerichtete Eingliederung des Behinderten in die Gesellschaft im Vordergrund des Zwecks dieses Betriebsbereich steht. Es muss erkennbar sein, dass es sich um zwei Einrichtungsteile einer gemischten Einrichtung handelt, die unter einem Dach unterschiedlichen Zwecken dienen.
+72
+Ausweislich des Zweiten Berichts über die Entwicklung der Pflegeversicherung (Unterrichtung durch die Bundesregierung; BT-Drs. 14/5590, S. 48 ff) vom 14. März 2001 hatte auch der Deutsche Bundestag in einer fraktionsübergreifenden Entschließung (BT-Drs. 13/10312) am 20. April 1998 zu der Umwidmungsproblematik Stellung genommen und u.a. bekräftigt, dass die Ganzheitlichkeit des Betreuungsansatzes in Einrichtungen der Behindertenhilfe nicht gefährdet werden und es allein aus finanziellen Interessen der Sozialhilfeträger nicht zu einer Umwidmung in Pflegeplätze kommen dürfe, die Anhebung der Leistungen der Pflegeversicherung für pflegebedürftige Behinderte in vollstationären Einrichtungen der Behindertenhilfe aber kein geeigneter Weg zur Lösung der Problematik sei. Der Deutsche Bundestag forderte die Sozialhilfeträger deshalb auf, den
+§ 43a SGB XI
+zum Ausdruck gebrachten Willen des Gesetzgebers zu respektieren und sicherzustellen, dass kein pflegebedürftiger behinderter Mensch gegen seinen Willen allein aus finanziellen Gründen gezwungen wird, in eine Pflegeeinrichtung zu gehen oder zu wechseln. Wiederholte Beschwerden im Hinblick auf die Umwidmungsproblematik führten Anfang 2000 schließlich zu einer Beschlussempfehlung des Deutschen Bundestags (BT-Drs. 14/2913), mit der die Bundesregierung mit Blick auf das Erfordernis einer zukunftsweisenden Behindertenpolitik, die alle durch Alter, Geschlecht oder Lebenssituation unterschiedlichen Gruppen von Menschen mit Behinderungen berücksichtigt, aufgefordert wurde, möglichst umgehend den Willen des Gesetzgebers nochmals klarzustellen, dass es nicht allein aus finanziellen Gründen zu einer Umwandlung von Einrichtungen der Eingliederungshilfe in Pflegeheime und zur Verlegung von Personen von Eingliederungsplätzen in Pflegeheime kommen dürfe. Die Beschlussempfehlung wurde vom Bundestag am 19. Mai 2000 angenommen. Im Rahmen einer Großen Anfrage zur „Reform des Behindertenrechts“ (BT-Drs. 14/3681) machte die Regierung schließlich ihre Absicht deutlich, auf klare gesetzliche Regelungen im Bereich der Sozialhilfe hinzuwirken, damit eine dem Sinn und Zweck des
+§ 43a SGB XI
+widersprechende Vorgehensweise nicht weiter möglich ist, und kündigte an, eine Lösung der Problematik im Rahmen der Schaffung eines SGB IX anzustreben. Diese Zusage wurde mit Einfügung von
+§ 40a in das Bundessozialhilfegesetz
+(BSHG) eingelöst. Damit wurde klargestellt, dass die Eingliederungshilfe für behinderte Menschen in einer vollstationären Einrichtung der Behindertenhilfe die notwendige Pflege mitumfasst, und sichergestellt, dass dem Wunsch behinderter Menschen, in der Einrichtung zu verbleiben, grundsätzlich Rechnung zu tragen ist. Eine Verlegung pflegebedürftiger behinderter Menschen war danach nur im Einzelfall und nur dann möglich, wenn ihre Pflege in der Einrichtung der Behindertenhilfe nicht sichergestellt werden konnte (vgl. Dritter Bericht über die Entwicklung der Pflegeversicherung vom 3. November 2004, Unterrichtung durch die Bundesregierung; BT-Drs. 15/4125 S. 53).
+73
+Die obigen Darlegungen machen deutlich, dass seitens des Gesetzgebers die Umwidmung von Einrichtungen der Behindertenhilfe zwar nicht für wünschenswert erachtet wurde, er jedoch ebenso wie nachfolgend die Bundesregierung die Auffassung vertrat, dass geltendes Pflegeversicherungsrecht der Bildung von „Pflegeabteilungen“ in einer Einrichtung der Behindertenhilfe nicht entgegensteht und Einrichtungsteile bei Erfüllung der Voraussetzungen des
+§ 71 Abs. 2 SGB XI
+als Pflegeeinrichtungen gemäß
+§ 72 Abs. 1 SGB XI
+zugelassen werden können. Über den
+§ 43a SGB XI
+hinausgehende gesetzliche Regelungen, um gerade solchen Umstrukturierungen entgegenzuwirken, schuf der Gesetzgeber nicht. Stattdessen wurde von Regierungsseite in anderer Weise versucht, zu einer sachgerechten Lösung zu gelangen, damit der in den Einrichtungen der Eingliederungshilfe praktizierte und bewährte ganzheitliche Betreuungsansatz erhalten werden kann und gleichzeitig auch den berechtigten Interessen der Einrichtungen Rechnung getragen wird.
+74
+Im vorliegenden Fall geht der Senat nach dem eigenen Vorbringen der Klägerin davon aus, dass es sich bei der - binnendifferenzierten - Einrichtung des Beigeladenen zu 1 um eine Einrichtung handelt, deren Strukturierung trotz Abschluss eines Versorgungsvertrages für den Einrichtungsteil, in dem die Klägerin untergebracht ist, den oben näher dargestellten Grundgedanken des Positionspapiers des BMG Rechnung trägt. Denn nach ihren eigenen Darlegungen war der Abschluss des Versorgungsvertrages für die Klägerin in tatsächlicher Hinsicht mit keinen Änderungen verbunden. Zwischen ihr und dem Beigeladenen zu 1 wurde kein neuer Wohn- und Betreuungsvertrag geschlossen und der Beigeladene zu 1 gewährte in der Einrichtung unverändert auch weiterhin die zuvor schon erbrachten, in § 6 Nr. 4 des Wohn- und Betreuungsvertrags aufgeführten Leistungen. Diese Leistungen nahm die Klägerin auch weiterhin in Anspruch.
+75
+Soweit die Klägerin auf die Vereinbarung vom 31. Oktober 2019 hingewiesen hat, wurde diese im Hinblick auf die Anfügung von Abs. 5 an § 71 durch
+Art. 11 Nr. 14a PpSG
+zum 1. Januar 2019 geschlossen.
+§ 71 Abs. 5 Satz 1 SGB XI
+bestimmt folgendes: Mit dem Ziel, eine einheitliche Rechtsanwendung zu fördern, erlässt der Spitzenverband Bund der Pflegekassen spätestens bis zum 1. Juli 2019 Richtlinien zur näheren Abgrenzung, wann die in Abs. 4 Nr. 3c in der ab dem 1. Januar 2020 geltenden Fassung genannten Merkmale vorliegen und welche Kriterien bei der Prüfung dieser Merkmale mindestens heranzuziehen sind.
+76
+Da angesichts der bereits erwähnten Systemveränderungen durch das BTHG zum 1. Januar 2020 eine Anpassung der Angebote und Modelle der Versorgung der Menschen mit Behinderung und gleichzeitigen Pflegebedarfen erforderlich wurde, die unmittelbare Anpassung und organisatorische Umsetzung der binnendifferenzierten Angebote und die Schaffung einheitlicher Rahmenbedingungen gemäß
+§ 71 Abs. 5 SGB XI
+zum Stichtag 1. Januar 2020 jedoch nicht möglich war, haben die Vertragsparteien mit der Vereinbarung vom 31. Oktober 2019 den Zweck verfolgt (vgl. § 1), den Leistungsträgern der Eingliederungshilfe, den Pflegekassen und den Leistungserbringern die vorübergehende Fortführung der bisherigen „binnendifferenzierten“ Angebote und der damit verbundenen Leistungs- und Finanzierungsabwicklungen zu ermöglichen. Dabei wurde die Phase für die Schaffung der auf Landesebene notwendigen und einheitlichen Rahmenbedingungen sowie für die praktische Umstellung der bestehenden Einrichtungsangebote auf zwei Jahre bis zum 31. Dezember 2021 festgelegt. Die weitere Entwicklung und das Ergebnis der Umstellung bleibt daher abzuwarten.
+77
+b. Über die Leistungen der vollstationären Pflege in der Einrichtung des Beigeladenen zu 1 hinaus hat die Klägerin keinen Anspruch auf Pflegegeld.
+78
+Das SGB XI unterscheidet grundsätzlich zwischen den unterschiedlichen Leistungssystemen der ambulanten Versorgung als häusliche Pflege (Viertes Kapitel Dritter Abschnitt Erster Titel) und der diese ergänzende teilstationäre Pflege (Viertes Kapitel Dritter Abschnitt Zweiter Titel) einerseits und vollstationären Versorgung (Viertes Kapitel Dritter Abschnitt Dritter Titel) in Pflegeeinrichtungen andererseits. Dies schließt Pflegegeld für selbst beschaffte Pflegehilfen gemäß
+§ 37 SGB XI
+als Leistung der häuslichen Pflege aus, wenn Pflegebedürftige in einer stationären Pflegeeinrichtung gemäß
+§ 71 Abs. 2 SGB XI
+untergebracht sind und gepflegt werden (Urteil des Bundessozialgerichts [BSG] vom 20. April 2016 -
+B 3 P 1/15 R
+– juris, Rn. 22). Bei stationärer Pflege kommt (anteiliges) Pflegegeld nach der Regelung des
+§ 38 Satz 4 SGB XI
+zeitlich begrenzt nur während einer Kurzzeitpflege nach
+§ 42 SGB XI
+und einer Verhinderungspflege nach
+§ 39 SGB XI
+in Betracht.
+79
+c. Die Klägerin kann den geltend gemachten Anspruch auf Pflegegeld auch nicht auf
+§ 43a SGB XI
+stützen.
+80
+Nach
+§ 43a SGB XI
+in ab 1. Januar 2017 geltenden Fassung des
+Art. 2 Nr. 25 PSG II
+übernimmt die Pflegekasse für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären Einrichtung der Hilfe für behinderte Menschen, in der die Teilhabe am Arbeitsleben und am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung behinderter Menschen im Vordergrund des Einrichtungszwecks stehen (
+§ 71 Abs. 4 SGB XI
+), zur Abgeltung der in
+§ 43 Abs. 2 SGB XI
+genannten Aufwendungen zehn vom Hundert des nach
+§ 75 Abs. 3 SGB XII
+vereinbarten Heimentgelts (Satz 1). Die Aufwendungen der Pflegekasse dürfen im Einzelfall je Kalendermonat 266,00 EUR nicht überschreiten (Satz 2).
+81
+Da die Klägerin – wie zuvor ausgeführt – in einer vollstationären Pflegeeinrichtung untergebracht ist, handelt es sich hierbei nicht um eine Einrichtung nach
+§ 43a SGB XI
+. Denn dies schließt sich aus.
+§ 71 Abs. 4 SGB XI
+, auf den
+§ 43a SGB XI
+Bezug nimmt, bestimmt seit seiner mit Wirkung zum 1. Juli 2001 erfolgten Neufassung durch Art. 10 Nr. 18 Neuntes Buch Sozialgesetzbuch (SGB IX) vom 19. Juni 2001 (BGBl. I, S. 1046), dass stationäre Einrichtungen, in denen die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben oder am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung kranker oder behinderter Menschen im Vordergrund des Zweckes der Einrichtung stehen, sowie Krankenhäuser keine Pflegeeinrichtungen im Sinne des Absatzes 2 sind.
+82
+Durch die zum 1. Januar 2020 in Kraft getretene Neufassung des
+§ 43a SGB XI
+durch
+Art. 1 Nr. 12 PSG III
+ist insoweit keine Änderung eingetreten. Die Vorschrift wurde an die zu diesem Zeitpunkt in Kraft tretende Neufassung des
+§ 71 Abs. 4 SGB XI
+angepasst und sieht die Pauschalleistung für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären Einrichtung im Sinne des § 71 Abs. 4 Nr. 1 vor, in der die Teilhabe am Arbeitsleben, an Bildung oder die soziale Teilhabe, die schulische Ausbildung oder die Erziehung von Menschen mit Behinderungen im Vordergrund des Einrichtungszwecks stehen. In einer solchen Einrichtung ist die Klägerin nicht untergebracht, sondern in einer Pflegeeinrichtung.
+83
+4. Die Kostenentscheidung beruht auf
+§ 193 Abs. 1 und 4 SGG
+.
+84
+5. Gründe, die Revision zuzulassen (
+§ 160 Abs. 2 Nr. 1 und 2 SGG
+), liegen nicht vor.
+Gründe
+46
+1. Die nach
+§ 151 Abs. 1 Sozialgerichtsgesetz
+(SGG) form- und fristgerecht eingelegte Berufung der Klägerin, über die der Senat mit Einverständnis der Beteiligten nach § 153 Abs. 1 i.V.m.
+§ 124 Abs. 2 SGG
+ohne mündliche Verhandlung entscheidet, ist zulässig, insbesondere statthaft gemäß
+§ 143 SGG
+. Sie bedarf nicht der Zulassung gemäß
+§ 144 Abs. 1 Satz 1 SGG
+, denn die Klägerin begehrt Leistungen für einen Zeitraum von mehr als ein Jahr (
+§ 144 Abs. 1 Satz 2 SGG
+).
+47
+2. Gegenstand des Verfahrens ist der Bescheid der Beklagten vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 (
+§ 95 SGG
+), mit dem die Beklagte der Klägerin Leistungen der vollstationären Pflege bewilligte und gleichzeitig entschied, dass für die Zeiten der Heimabwesenheit ein anteiliges Pflegegeld nicht mehr gewährt wird.
+48
+Nicht Gegenstand des Verfahrens ist der weitere, gegenüber der Mutter der Klägerin ergangene Bescheid vom 7. April 2016, mit dem die Beklagte über das Ende von deren Rentenversicherungspflicht als Pflegeperson zum 29. Februar 2016 entschied. Bei Klageerhebung mit Schriftsatz vom 30. November 2017 wandte sich die Bevollmächtigte der Klägerin zugleich handelnd für deren Mutter zwar auch gegen diesen Bescheid, indem sie die Verpflichtung der Beklagten begehrte, ab 1. März 2016 Beiträge zur gesetzlichen Rentenversicherung zu entrichten. Allerdings hat die Mutter der Klägerin ihr diesbezügliches Begehren im Klageverfahren zuletzt nicht mehr weiterverfolgt. Denn in der mündlichen Verhandlung beschränkte die gemeinsame Bevollmächtigte der Klägerin und ihrer Mutter das Klagebegehren auf das von der Klägerin beanspruchte Pflegegeld, indem sie ausschließlich noch die Aufhebung des Bescheids vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 insoweit begehrte, als die Beklagte damit die Gewährung anteiligen Pflegegeldes für Zeiten ihrer Heimabwesenheit abgelehnt hatte, sowie die Verurteilung der Beklagten, Pflegegeld für häusliche Aufenthalte im Zeitraum vom 5. Januar 2017 bis 27. August 2019 in Höhe von 7.963,41 EUR sowie ab 28. August 2019 von kalendertäglich 30,03 EUR zu zahlen.
+49
+Es bedarf daher keiner weiteren Darlegungen dazu, dass über das Ende der Versicherungspflicht der Mutter der Klägerin nicht nur die Beklagte mit Bescheid vom 7. April 2016 entschied, sondern mit Bescheid vom 29. März 2018 auch die Beigeladene zu 3, und zwar abweichend von der Beklagten dahingehend, dass sie bereits seit 1. November 2015 nicht mehr der Versicherungspflicht als nicht erwerbsmäßig tätige Pflegepersonen unterlag.
+50
+3. Die Berufung der Klägerin ist nicht begründet. Das SG hat die als kombinierte Anfechtungs- und Leistungsklage zulässige Klage zu Recht abgewiesen. Der Bescheid der Beklagten vom 7. April 2016 in der Gestalt des Widerspruchsbescheids vom 22. November 2017 ist rechtmäßig und verletzt die Klägerin nicht in ihren Rechten. Die Klägerin hat jedenfalls seit 5. Januar 2017 keinen Anspruch mehr auf anteiliges Pflegegeld. Die Klägerin ist vollstationär in einer zugelassenen Pflegeeinrichtung untergebracht (hierzu a). Dies schließt einen gleichzeitigen Anspruch auf Pflegegeld für häusliche Aufenthalte aus (hierzu b).
+51
+a. Nach
+§ 43 SGB XI
+in der seit 1. Januar 2017 geltenden Fassung des Art. 2 Nr. 24 Zweites Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften (Zweites Pflegestärkungsgesetz - PSG II) vom 21. Dezember 2015 (BGBl. I, S. 2424) sowie des Art. 1 Nr. 10a und 10b Drittes Gesetz zur Stärkung der pflegerischen Versorgung und zur Änderung weiterer Vorschriften (Drittes Pflegestärkungsgesetz - PSG III) vom 23. Dezember 2016 (BGBl. I, S. 3191) haben Pflegebedürftige der Pflegegrade 2 bis 5 Anspruch auf Pflege in vollstationären Einrichtungen (Abs. 1). Für Pflegebedürftige in vollstationären Einrichtungen übernimmt die Pflegekasse im Rahmen der pauschalen Leistungsbeträge nach Satz 2 die pflegebedingten Aufwendungen einschließlich der Aufwendungen für Betreuung und die Aufwendungen für Leistungen der medizinischen Behandlungspflege (Abs. 2 Satz 1). Der Anspruch beträgt für Pflegebedürftige des Pflegegrades 5 - wie die Klägerin - je Kalendermonat 2.005,00 EUR (Abs. 2 Satz 2 Nr. 4). Gemäß
+§ 72 Abs. 1 SGB XI
+dürfen die Pflegekassen stationäre Pflege nur durch Pflegeeinrichtungen gewähren, mit denen ein Versorgungsvertrag besteht (zugelassene Pflegeeinrichtungen).
+52
+Diese Leistungen erhielt die Klägerin im streitigen Zeitraum seit 5. Januar 2017 und die Beklagte gewährt diese Leistungen auch weiterhin. Denn die Klägerin ist seither vollstationär in einer zugelassenen Pflegeeinrichtung untergebracht.
+53
+aa. Die Klägerin ist seit ihrem Einzug in die Einrichtung am 2. September 2013 im Wohnheim der Einrichtung untergebracht. Hierbei handelt es sich seit 1. November 2015 um einen in der Einrichtung des Beigeladenen zu 1 - binnendifferenzierten - eigenständigen Einrichtungsteil, der sämtliche Voraussetzungen für eine Pflegeeinrichtung gemäß
+§ 71 Abs. 2 SGB XI
+erfüllt. Es handelt sich insoweit um eine zugelassene Pflegeeinrichtung. Denn der Beigeladene zu 1 verfügt für diesen Teil der Einrichtung über einen Versorgungsvertrag für vollstationäre Pflege nach
+§ 72 Abs. 2 SGB XI
+. Dem steht nicht entgegen, dass der Beigeladene zu 1 in der Einrichtung daneben auch Leistungen der Eingliederungshilfe erbringt und dementsprechend mit dem Beigeladenen zu 2 eine Vereinbarung über die Erbringung und Vergütung der entsprechenden Leistungen geschlossen hat (vgl. zu dem Modell der Binnendifferenzierung VG Sigmaringen, Urteil vom 8. Dezember 2020 –
+3 K 6354/19
+– juris; VG Düsseldorf, a.a.O.).
+54
+(1) Gemäß
+§ 71 Abs. 2 SGB XI
+sind stationäre Pflegeeinrichtungen (Pflegeheime) im Sinne des SGB XI selbstständig wirtschaftende Einrichtungen, in denen Pflegebedürftige (1.) unter ständiger Verantwortung einer ausgebildeten Pflegefachkraft gepflegt werden, (2.) ganztägig (vollstationär) oder tagsüber oder nachts (teilstationär) untergebracht und verpflegt werden können.
+55
+Diese Voraussetzungen sind hinsichtlich des genannten Einrichtungsteils (Wohnbereich) erfüllt. In einer Wohneinheit dieses Bereichs befindet sich das Zimmer der Klägerin, das ihr der Beigeladene zu 1 gemäß § 3 des Wohn- und Betreuungsvertrages überlassen hat. Dort ist die Klägerin untergebracht und wird gepflegt und versorgt.
+56
+In diesem Einrichtungsteil stellt der Beigeladene zu 1 Strukturen zu Verfügung, durch die Pflegebedürftige im Sinne der
+§§ 14, 15 SGB XI
+– wie die Klägerin – unter ständiger Verantwortung einer ausgebildeten Pflegefachkraft gepflegt und ganztägig, d.h. vollstationär untergebracht und verpflegt werden. Für diesen Teil der Einrichtung schloss der Beigeladene zu 1 mit den Pflegekassen und dem Beigeladenen zu 2 einen Versorgungsvertrag. Entsprechend ist in § 1 Abs. 1 des Versorgungsvertrags ausgeführt, dass dieser Vertrag die Versorgung von versicherten Pflegebedürftigen durch das Alten- und Pflegeheim [Beigeladene zu 1] O. Str. , B. (im folgenden Pflegeheim genannt) regelt. Gemäß § 4 des Versorgungsvertrags verpflichtete sich der Beigeladene zu 1, ganzjährig insgesamt 20 Plätze für vollstationäre Pflege zur Verfügung zu stellen (Abs. 3) und alle für die Versorgung Pflegebedürftiger erforderlichen Leistungen im Sinne des Rahmenvertrages nach
+§ 75 SGB XI
+in der jeweils gültigen Fassung zu erbringen (Abs. 1). Ausweislich der nachfolgend abgeschlossenen Pflegesatzvereinbarung vom 31. Mai 2017 liegt der Vergütungsvereinbarung eine Bewohnerstruktur mit neun Bewohnern in Pflegegrad 5, sieben Bewohnern in Pflegegrad 4, zwei Bewohnern in Pflegegrad 3 sowie jeweils einem Bewohner in Pflegegrad 1 und 2 zu Grunde. Im Sinne des
+§ 71 Abs. 2 SGB XI
+handelt es sich bei dem in Rede stehenden Einrichtungsteil um eine selbstständig wirtschaftende Einrichtung. Hiervon gingen bei Abschluss des Versorgungsvertrags die Vertragsparteien übereinstimmend aus. Auch die Klägerin hat Gegenteiliges nicht behauptet. In § 2 des Versorgungsvertrages verpflichtete sich das Pflegeheim, seine wirtschaftliche Selbstständigkeit auf Dauer sicherzustellen (Abs. 1). Ergänzend hierzu enthält Abs. 2 die Bestimmung, dass das Pflegeheim als wirtschaftlich selbstständig gilt, soweit und solange es ausschließlich Leistungen nach dem SGB XI erbringt. Soweit der Einrichtungsträger ein darüberhinausgehendes Leistungsangebot erbringt, hat er zur Erfüllung dieser Voraussetzung die Rechnungslegung des Pflegeheims klar und eindeutig von den übrigen Betriebsbereichen abzugrenzen, wobei eine Kosten- und Leistungsrechnung nach
+§ 7 der Pflegebuchführungsverordnung
+ausreichend ist.
+57
+(2) Soweit
+§ 71 Abs. 4 SGB XI
+negativ bestimmt, welche stationären Einrichtungen keine Pflegeeinrichtungen im Sinne des
+§ 71 Abs. 2 SGB XI
+sind, liegen die entsprechenden Voraussetzungen im Hinblick auf den in Rede stehenden Einrichtungsteil nicht vor.
+58
+In der bis 31. Dezember 2019 gültig gewesenen Fassung des
+§ 71 Abs. 4 SGB XI
+sind stationäre Einrichtungen, in denen die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben oder am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung kranker Menschen im Vordergrund des Zwecks der Einrichtung stehen, sowie Krankenhäuser keine Pflegeeinrichtungen im Sinne des Absatzes 2.
+59
+Keine der genannten Leistungen steht bei dem vorliegend zu beurteilenden Einrichtungsteil im Vordergrund des Einrichtungszwecks. Insbesondere steht der insoweit in Betracht kommende Einrichtungszweck der Teilhabe am Leben in der Gemeinschaft nicht im Vordergrund. Anhaltspunkte hierfür lassen sich den Vereinbarungen im Versorgungsvertrag nicht entnehmen. Nach § 1 (Allgemeine Grundsätze) regelt der Vertrag die Versorgung von versicherten Pflegebedürftigen (Abs. 1) und § 4 (Versorgungsauftrag) bestimmt, dass das Pflegeheim verpflichtet ist, alle für die Versorgung Pflegebedürftiger erforderlichen Leistungen im Sinne des Rahmenvertrages nach
+§ 75 SGB XI
+in der jeweils gültigen Fassung zu erbringen (Abs. 1). Nach § 6 (Qualitätsmaßstäbe) sind die zu erbringenden Pflegeleistungen auf der Grundlage der gemeinsamen Maßstäbe und Grundsätze zur Sicherung und Weiterentwicklung der Pflegequalität nach
+§ 113 SGB XI
+i.V.m.
+§ 112 SGB XI
+zu erbringen und gemäß § 8 (Vergütung) hat das Pflegeheim Anspruch auf leistungsgerechte Pflegesätze nach
+§ 84 Abs. 2 SGB XI
+und angemessene Entgelte für Unterkunft und Verpflegung nach
+§ 87 SGB XI
+sowie den Abschluss einer entsprechenden Vereinbarung nach
+§ 85 SGB XI
+, soweit es nicht auf einen Vergütungsvertrag bei Abschluss dieses Vertrages verzichtet (Abs. 1). Auch die weiteren Regelungen des Versorgungsvertrags nehmen - mit Ausnahme von § 10 (Datenschutz) - ausschließlich Bezug auf Vorschriften des SGB XI, das die soziale Pflegeversicherung regelt. Entsprechendes gilt für die nachfolgend zwischen den Leistungsträgern und dem Beigeladenen zu 1 abgeschlossene Pflegesatzvereinbarung. Im Vordergrund des Zwecks der Einrichtung stehen damit Leistungen der Pflegeversicherung, nicht aber Leistungen der Behindertenhilfe zur Teilhabe am Leben in der Gemeinschaft. Dem steht nicht entgegen, dass der Beigeladene zu 1 in der Einrichtung neben den Pflegeleistungen im sog. Pflegeheim im Förder- und Betreuungsbereich (auch) Leistungen der Eingliederungshilfe erbringt, ebenso wenig, dass auch im Wohnbereich neben den Pflegleistungen in gewissem Umfang Betreuungs- und Förderleistungen gewährt werden, da diese nicht im Vordergrund des Zwecks dieser Einrichtung stehen.
+60
+Durch die Neufassung des
+§ 71 Abs. 4 SGB XI
+aufgrund Art. 12 Nr. 2 des Gesetzes zur Stärkung des Pflegepersonals (Pflegepersonal-Stärkungsgesetz - PpSG) vom 11. Dezember 2018 (BGBl. I, S. 2394), das zum 1. Januar 2020 in Kraft getreten ist, trat insoweit (zunächst) keine Änderung ein. Die schon bisher negativ von den Pflegeeinrichtungen abgegrenzten stationären Einrichtungen werden nun in einer Aufzählung dargestellt (Satz 1 Nr. 1 und 2) und die Ergänzung um die unter Nr. 3 aufgeführten „Räumlichkeiten“ erfolgte im Hinblick auf die Novellierung der Eingliederungshilfe durch das Bundesteilhabegesetz (BTHG) vom 23. Dezember 2016 (BGBl. I, S. 3234). Mit dem BTHG wurde zum 1. Januar 2020 ein neuer Teil 2 des Neunten Buches Sozialgesetzbuch (SGB IX) eingefügt, der das Recht der Eingliederungshilfe enthält (
+§§ 90 ff. SGB IX
+), in dem es keine Unterscheidung mehr zwischen ambulanten, teilstationären und stationären Leistungen gibt (Knittel, in: Krauskopf, Soziale Krankenversicherung, Pflegeversicherung, Stand Januar 2021, § 71 Rn. 26 ff.).
+61
+bb. Die Beklagte gewährte die pauschalen Leistungsbeträge für stationäre Pflege - entgegen der Ansicht der Klägerin - nicht ohne Rechtsgrund. Gründe für die Annahme, dass der Versorgungsvertrag vom 31. Oktober 2015 wegen Nichtigkeit unwirksam ist und die Pflege der Klägerin deshalb nicht in einer zugelassenen Pflegeeinrichtung (
+§ 72 Abs. 1 Satz 1 SGB XI
+) erfolgte, sieht der Senat nicht. Der Versorgungsvertrag verstößt insbesondere nicht gegen
+§ 71 Abs. 4 SGB XI
+. Es kann daher dahingestellt bleiben, ob die Klägerin, die selbst nicht Vertragspartnerin dieses Vertrages ist, rechtlich überhaupt befugt ist, die Unwirksamkeit des Versorgungsvertrages vom 31. Oktober 2015 geltend zu machen.
+62
+Die Klägerin hat zutreffend darauf hingewiesen, dass der Gesetzgeber mit Einfügung von Abs. 4 in
+§ 71 SGB XI
+durch Art. 1 Nr. 25 Erstes Gesetz zur Änderung des Elften Buches Sozialgesetzbuch und anderer Gesetze (Erstes SGB XI-Änderungsgesetz - 1. SGB XI-ÄndG) vom 14. Juni 1996 (BGB. I, S. 830) eine Abgrenzung von stationären Pflegeeinrichtungen zu anderen Einrichtungen (Krankenhäusern, Vorsorge- und Rehabilitationseinrichtungen und insbesondere auch stationären Einrichtungen der Behindertenhilfe) vorgenommen hat, die von ihrer Grundausrichtung her vorrangig einem anderen Zweck als der Pflege dienen. Damit wurde klargestellt, dass stationäre Einrichtungen, in denen schwerpunktmäßig Leistungen der Eingliederungshilfe für behinderte Menschen erbracht werden, keine Einrichtungen im Sinne des
+§ 71 Abs. 2 SGB XI
+sind und der Aufenthalt in solchen Einrichtungen grundsätzlich keine Leistungsverpflichtung der Träger der sozialen Pflegeversicherung nach dem SGB XI auslösen soll.
+§ 71 Abs. 4 SGB XI
+hat damit zugleich den Kreis der zulassungsfähigen Einrichtungen bestimmt.
+63
+Zulassungsfähig sind danach nur solche stationären Einrichtungen, bei denen die pflegerischen Zwecke im Vordergrund stehen. Dies ist in dem Einrichtungsteil, in dem die Klägerin untergebracht ist, der Fall. Nur für diesen selbstständig wirtschaftenden Einrichtungsteil schloss der Beigeladene zu 1 mit den Pflegekassen und dem Beigeladenen zu 2 einen Versorgungsvertrag. Dass der Beigeladene zu 2 in der (Gesamt)Einrichtung darüberhinausgehend auch Leistungen der Eingliederungshilfe erbringt, schließt nicht aus, über einen Einrichtungsteil einen Versorgungsvertrag zu schließen, wenn dieser die Voraussetzungen einer stationären Pflegeeinrichtung im Sinne des
+§ 71 Abs. 2 SGB XI
+erfüllt. Ein derartiges Verbot enthält
+§ 71 Abs. 4 SGB XI
+nicht. Zwar versprach sich der Gesetzgeber von dieser Regelung eine klare Trennung von Pflegeeinrichtungen und Einrichtungen, in denen im Einzelfall auch Hilfen bei den Verrichtungen des täglichen Lebens zur Verfügung gestellt werden, die aber von ihrer Grundausrichtung einem anderen Zweck als der Pflege dienen. Für bereits bestehende Einrichtungen hat er mit dieser Vorschrift jedoch keine bestimmte Ausrichtungsform festgeschrieben und den Einrichtungsträgern auch nicht vorgegeben, wie sie ihre Einrichtung zu strukturieren haben.
+64
+Dem Gesetzgeber waren dennoch die Bestrebungen bekannt, Einrichtungen der Behindertenhilfe angesichts der auch in diesen Einrichtungen untergebrachten Pflegebedürftigen umzustrukturieren, um diesen die Leistungen der Pflegeversicherung zu eröffnen. Dies war wesentlicher Grund, die Vorschrift des
+§ 43a SGB XI
+in das Gesetz aufzunehmen. Sie war im Regierungsentwurf des 1. SGB XI-ÄndG nicht vorgesehen und ist erst auf Bestreben des Bundesrates (BT-Drs. 13/4521, S. 2) im Vermittlungsverfahren in das Gesetz eingefügt worden. Dieser vertrat die Auffassung, dass das von den Koalitionsfraktionen verfolgte Ziel einer umfassenden Begrenzung der Ausgaben im Bereich der Pflegeversicherung über die Ausgrenzung von Einrichtungen, in denen Maßnahmen der Eingliederungshilfe durchgeführt werden, in der Praxis nicht erreichbar sei. Da in sehr vielen Einrichtungen sowohl Hilfe zur Pflege als auch Leistungen der Eingliederungshilfe für Behinderte erbracht werden, würden mit den finanziellen Aufwendungen für diejenigen Behinderten, die keine Leistungen der Pflegeversicherung erhalten, die Sozialhilfeträger belastet. Da Leistungen nach dem SGB XI nur in „reinen“ Pflegeeinrichtungen abgerechnet werden könnten, wäre eine solche Regelung für pflegebedürftige Behinderte mit einem Einrichtungswechsel verbunden. Auch durch die Einstellung von Fachkräften der Alten- und Krankenpflege sei eine Umwidmung vieler dieser Einrichtungen nach den Vorschriften der
+§§ 71 ff. SGB XI
+möglich. Die damit verbundenen Umstrukturierungen ignorierten die bewährte Form der ganzheitlichen Versorgung pflegebedürftiger Behinderter durch Heilerzieher und Heilerziehungspfleger. Gleichzeitig werde der in den vergangenen Jahren erreichte qualitative Standard der Versorgung und Betreuung behinderter Menschen gefährdet. Die Verweigerung der Finanzierung von Pflegeleistungen in Einrichtungen, in denen gleichzeitig Maßnahmen der Eingliederungshilfe durchgeführt werden, verletze zudem den Grundsatz des Nachrangs der Sozialhilfe gegenüber den vorrangig zuständigen Kostenträgern der Pflegeversicherung. Notwendig sei eine wenig verwaltungsaufwendige Regelung zur Finanzierung der berechtigten Leistungsansprüche pflegebedürftiger Behinderter, die in Einrichtungen der Behindertenhilfe versorgt werden. Für vollstationäre Einrichtungen der Eingliederungshilfe wurde deshalb eine pauschale Abgeltung der Pflegekosten in Höhe von mindestens 20 % der Kosten für die Gesamtleistung abzüglich der Kosten für Unterkunft und Verpflegung mit den Investitionskosten vorgeschlagen. Die pauschale Abgeltung der Pflegekosten trage auch dem Nachranggrundsatz Rechnung. Mit Inkrafttreten des
+§ 43a SGB XI
+wurde die Pauschalabgeltung schließlich auf 10 % des vereinbarten Heimentgelts, höchstens jedoch auf 500 DM begrenzt.
+65
+Im Hinblick auf das Ziel, mit der Regelung des
+§ 43a SGB XI
+der vermehrten Umstrukturierung von Behinderteneinrichtungen zwecks Erhaltung des ganzheitlichen Betreuungsansatzes entgegenzuwirken, ist im Ersten Bericht über die Entwicklung der Pflegeversicherung vom 17. Dezember 1997 (Unterrichtung durch die Bundesregierung; BT-Drs. 13/9528, S. 34 ff.) ausgeführt, dass die Leistungen für pflegebedürftige Behinderte in vollstationären Einrichtungen der Behindertenhilfe gemäß
+§ 43a SGB XI
+die Umwidmung von Eingliederungshilfeplätzen in Pflegeplätze nicht in vollem Umfang verhindert habe. Dies sei auch nicht zu erwarten gewesen, da das geltende Pflegeversicherungsrecht es nach wie vor zulasse, dass die „Pflegeabteilung“ einer Behinderteneinrichtung unter den Voraussetzungen des
+§ 71 SGB XI
+(Pflege steht im Vordergrund, Leitung der „Pflegeabteilung“ unter der ständigen Verantwortung einer Pflegefachkraft, „Pflegeabteilung“ bildet eine selbstständig wirtschaftende Einheit) als Pflegeeinrichtung im Sinne des SGB XI zugelassen werden könne. Da eine zu dieser Problematik seitens des BMA im September 1997 erfolgte Umfrage ergeben hatte, dass in der Vergangenheit Plätze in Einrichtungen der Behindertenhilfe für Behinderte, bei denen ausschließlich oder doch weit überwiegend pflegerischer Bedarf besteht, umgewidmet wurden und weitere Umwidmungen beabsichtigt waren, wurde seitens des Bundesministeriums für Gesundheit (BMG) ein Positionspapier erarbeitet, dass für diesen Teil der Plätze einen pragmatischen Weg aufzeigen sollte, den berechtigten Interesse der Behinderten und den Einrichtungen Rechnung zu tragen. Dieses Positionspapier ging u.a. von folgenden Grundsätzen aus:
+66
+- Auch Behinderte, bei denen der Pflegebedarf gegenüber dem Bedarf an Eingliederungshilfe für Behinderte weit im Vordergrund steht, haben Anspruch darauf, dass ihr individueller Bedarf an Eingliederungshilfe gedeckt wird, und zwar unabhängig davon, ob sie sich in einer Behinderteneinrichtung oder in einer Pflegeeinrichtungen befinden.
+67
+- Die ganzheitliche Betreuung vieler dieser Behinderten ist am besten gewährleistet, wenn in einer Einrichtung sowohl das für Eingliederungshilfe für Behinderte als auch das für Pflege notwendige Fachpersonal vorhanden ist. Wird in einer Einrichtung der Behindertenhilfe eine Pflegeabteilung gebildet, die die Voraussetzungen nach
+§ 71 Abs. 2 SGB XI
+erfüllt, kann dort die ganzheitliche Hilfe einschließlich des Eingliederungshilfebedarfs erbracht werden.
+68
+- Pflege und Eingliederungshilfe für Behinderte sollen weiterhin aus einer Hand ganzheitlich erbracht werden. Dies kann in Einrichtungsteilen geschehen, die wirtschaftlich selbstständig sind und deshalb nicht kleiner als 15 Plätze sein sollten. Diesen Einrichtungsteilen, die vorrangig der Pflege dienen, stehen die personellen und fachlichen Ressourcen des Eingliederungsteils zur Verfügung, so dass der Behinderte seinem Bedarf entsprechend versorgt werden kann. Der verbleibende Bedarf an Eingliederungshilfe für Behinderte muss weiterhin vom Sozialhilfeträger befriedigt werden, auch dann, wenn der Behinderte dem Teil einer Einrichtung zugeordnet ist, in dem die Pflege im Vordergrund steht.
+69
+- Bei einer beabsichtigten - und nach dem geltenden Pflegeversicherungsrecht grundsätzlich möglichen - Umstrukturierung muss sichergestellt sein, dass in die „Pflegeabteilung“ einer Behinderteneinrichtung nur pflegebedürftige Behinderte aufgenommen werden, bei denen die Pflege die Eingliederungshilfeleistungen weit überwiegt. Hierfür kommen nur pflegebedürftige der Pflegestufe III in Betracht; z.B. dürfen werkstattfähige Behinderte nicht zu reinen Pflegefällen erklärt werden.
+70
+- Darüber hinaus müssen die Voraussetzungen des
+§ 71 SGB XI
+für die Zulassung als Pflegeeinrichtung eingehalten werden. Dies bedeutet insbesondere, dass die „Pflegeabteilung“ unter der ständigen Verantwortung einer ausgebildeten Pflegekraft stehen und eine selbstständig wirtschaftende Einheit bilden muss.
+71
+- Für die wirtschaftliche Selbstständigkeit ist eine gewisse, wenn auch nicht durchgehende organisatorische und funktionelle Trennung des Betriebsbereiches Pflege erforderlich, denn in diesem Betriebsbereich steht die Pflege im Vordergrund des Zwecks dieses Bereiches, während in dem der Eingliederung dienenden Betriebsbereich die wesentlich weiter gefasste und pädagogisch wie ganzheitlich ausgerichtete Eingliederung des Behinderten in die Gesellschaft im Vordergrund des Zwecks dieses Betriebsbereich steht. Es muss erkennbar sein, dass es sich um zwei Einrichtungsteile einer gemischten Einrichtung handelt, die unter einem Dach unterschiedlichen Zwecken dienen.
+72
+Ausweislich des Zweiten Berichts über die Entwicklung der Pflegeversicherung (Unterrichtung durch die Bundesregierung; BT-Drs. 14/5590, S. 48 ff) vom 14. März 2001 hatte auch der Deutsche Bundestag in einer fraktionsübergreifenden Entschließung (BT-Drs. 13/10312) am 20. April 1998 zu der Umwidmungsproblematik Stellung genommen und u.a. bekräftigt, dass die Ganzheitlichkeit des Betreuungsansatzes in Einrichtungen der Behindertenhilfe nicht gefährdet werden und es allein aus finanziellen Interessen der Sozialhilfeträger nicht zu einer Umwidmung in Pflegeplätze kommen dürfe, die Anhebung der Leistungen der Pflegeversicherung für pflegebedürftige Behinderte in vollstationären Einrichtungen der Behindertenhilfe aber kein geeigneter Weg zur Lösung der Problematik sei. Der Deutsche Bundestag forderte die Sozialhilfeträger deshalb auf, den
+§ 43a SGB XI
+zum Ausdruck gebrachten Willen des Gesetzgebers zu respektieren und sicherzustellen, dass kein pflegebedürftiger behinderter Mensch gegen seinen Willen allein aus finanziellen Gründen gezwungen wird, in eine Pflegeeinrichtung zu gehen oder zu wechseln. Wiederholte Beschwerden im Hinblick auf die Umwidmungsproblematik führten Anfang 2000 schließlich zu einer Beschlussempfehlung des Deutschen Bundestags (BT-Drs. 14/2913), mit der die Bundesregierung mit Blick auf das Erfordernis einer zukunftsweisenden Behindertenpolitik, die alle durch Alter, Geschlecht oder Lebenssituation unterschiedlichen Gruppen von Menschen mit Behinderungen berücksichtigt, aufgefordert wurde, möglichst umgehend den Willen des Gesetzgebers nochmals klarzustellen, dass es nicht allein aus finanziellen Gründen zu einer Umwandlung von Einrichtungen der Eingliederungshilfe in Pflegeheime und zur Verlegung von Personen von Eingliederungsplätzen in Pflegeheime kommen dürfe. Die Beschlussempfehlung wurde vom Bundestag am 19. Mai 2000 angenommen. Im Rahmen einer Großen Anfrage zur „Reform des Behindertenrechts“ (BT-Drs. 14/3681) machte die Regierung schließlich ihre Absicht deutlich, auf klare gesetzliche Regelungen im Bereich der Sozialhilfe hinzuwirken, damit eine dem Sinn und Zweck des
+§ 43a SGB XI
+widersprechende Vorgehensweise nicht weiter möglich ist, und kündigte an, eine Lösung der Problematik im Rahmen der Schaffung eines SGB IX anzustreben. Diese Zusage wurde mit Einfügung von
+§ 40a in das Bundessozialhilfegesetz
+(BSHG) eingelöst. Damit wurde klargestellt, dass die Eingliederungshilfe für behinderte Menschen in einer vollstationären Einrichtung der Behindertenhilfe die notwendige Pflege mitumfasst, und sichergestellt, dass dem Wunsch behinderter Menschen, in der Einrichtung zu verbleiben, grundsätzlich Rechnung zu tragen ist. Eine Verlegung pflegebedürftiger behinderter Menschen war danach nur im Einzelfall und nur dann möglich, wenn ihre Pflege in der Einrichtung der Behindertenhilfe nicht sichergestellt werden konnte (vgl. Dritter Bericht über die Entwicklung der Pflegeversicherung vom 3. November 2004, Unterrichtung durch die Bundesregierung; BT-Drs. 15/4125 S. 53).
+73
+Die obigen Darlegungen machen deutlich, dass seitens des Gesetzgebers die Umwidmung von Einrichtungen der Behindertenhilfe zwar nicht für wünschenswert erachtet wurde, er jedoch ebenso wie nachfolgend die Bundesregierung die Auffassung vertrat, dass geltendes Pflegeversicherungsrecht der Bildung von „Pflegeabteilungen“ in einer Einrichtung der Behindertenhilfe nicht entgegensteht und Einrichtungsteile bei Erfüllung der Voraussetzungen des
+§ 71 Abs. 2 SGB XI
+als Pflegeeinrichtungen gemäß
+§ 72 Abs. 1 SGB XI
+zugelassen werden können. Über den
+§ 43a SGB XI
+hinausgehende gesetzliche Regelungen, um gerade solchen Umstrukturierungen entgegenzuwirken, schuf der Gesetzgeber nicht. Stattdessen wurde von Regierungsseite in anderer Weise versucht, zu einer sachgerechten Lösung zu gelangen, damit der in den Einrichtungen der Eingliederungshilfe praktizierte und bewährte ganzheitliche Betreuungsansatz erhalten werden kann und gleichzeitig auch den berechtigten Interessen der Einrichtungen Rechnung getragen wird.
+74
+Im vorliegenden Fall geht der Senat nach dem eigenen Vorbringen der Klägerin davon aus, dass es sich bei der - binnendifferenzierten - Einrichtung des Beigeladenen zu 1 um eine Einrichtung handelt, deren Strukturierung trotz Abschluss eines Versorgungsvertrages für den Einrichtungsteil, in dem die Klägerin untergebracht ist, den oben näher dargestellten Grundgedanken des Positionspapiers des BMG Rechnung trägt. Denn nach ihren eigenen Darlegungen war der Abschluss des Versorgungsvertrages für die Klägerin in tatsächlicher Hinsicht mit keinen Änderungen verbunden. Zwischen ihr und dem Beigeladenen zu 1 wurde kein neuer Wohn- und Betreuungsvertrag geschlossen und der Beigeladene zu 1 gewährte in der Einrichtung unverändert auch weiterhin die zuvor schon erbrachten, in § 6 Nr. 4 des Wohn- und Betreuungsvertrags aufgeführten Leistungen. Diese Leistungen nahm die Klägerin auch weiterhin in Anspruch.
+75
+Soweit die Klägerin auf die Vereinbarung vom 31. Oktober 2019 hingewiesen hat, wurde diese im Hinblick auf die Anfügung von Abs. 5 an § 71 durch
+Art. 11 Nr. 14a PpSG
+zum 1. Januar 2019 geschlossen.
+§ 71 Abs. 5 Satz 1 SGB XI
+bestimmt folgendes: Mit dem Ziel, eine einheitliche Rechtsanwendung zu fördern, erlässt der Spitzenverband Bund der Pflegekassen spätestens bis zum 1. Juli 2019 Richtlinien zur näheren Abgrenzung, wann die in Abs. 4 Nr. 3c in der ab dem 1. Januar 2020 geltenden Fassung genannten Merkmale vorliegen und welche Kriterien bei der Prüfung dieser Merkmale mindestens heranzuziehen sind.
+76
+Da angesichts der bereits erwähnten Systemveränderungen durch das BTHG zum 1. Januar 2020 eine Anpassung der Angebote und Modelle der Versorgung der Menschen mit Behinderung und gleichzeitigen Pflegebedarfen erforderlich wurde, die unmittelbare Anpassung und organisatorische Umsetzung der binnendifferenzierten Angebote und die Schaffung einheitlicher Rahmenbedingungen gemäß
+§ 71 Abs. 5 SGB XI
+zum Stichtag 1. Januar 2020 jedoch nicht möglich war, haben die Vertragsparteien mit der Vereinbarung vom 31. Oktober 2019 den Zweck verfolgt (vgl. § 1), den Leistungsträgern der Eingliederungshilfe, den Pflegekassen und den Leistungserbringern die vorübergehende Fortführung der bisherigen „binnendifferenzierten“ Angebote und der damit verbundenen Leistungs- und Finanzierungsabwicklungen zu ermöglichen. Dabei wurde die Phase für die Schaffung der auf Landesebene notwendigen und einheitlichen Rahmenbedingungen sowie für die praktische Umstellung der bestehenden Einrichtungsangebote auf zwei Jahre bis zum 31. Dezember 2021 festgelegt. Die weitere Entwicklung und das Ergebnis der Umstellung bleibt daher abzuwarten.
+77
+b. Über die Leistungen der vollstationären Pflege in der Einrichtung des Beigeladenen zu 1 hinaus hat die Klägerin keinen Anspruch auf Pflegegeld.
+78
+Das SGB XI unterscheidet grundsätzlich zwischen den unterschiedlichen Leistungssystemen der ambulanten Versorgung als häusliche Pflege (Viertes Kapitel Dritter Abschnitt Erster Titel) und der diese ergänzende teilstationäre Pflege (Viertes Kapitel Dritter Abschnitt Zweiter Titel) einerseits und vollstationären Versorgung (Viertes Kapitel Dritter Abschnitt Dritter Titel) in Pflegeeinrichtungen andererseits. Dies schließt Pflegegeld für selbst beschaffte Pflegehilfen gemäß
+§ 37 SGB XI
+als Leistung der häuslichen Pflege aus, wenn Pflegebedürftige in einer stationären Pflegeeinrichtung gemäß
+§ 71 Abs. 2 SGB XI
+untergebracht sind und gepflegt werden (Urteil des Bundessozialgerichts [BSG] vom 20. April 2016 -
+B 3 P 1/15 R
+– juris, Rn. 22). Bei stationärer Pflege kommt (anteiliges) Pflegegeld nach der Regelung des
+§ 38 Satz 4 SGB XI
+zeitlich begrenzt nur während einer Kurzzeitpflege nach
+§ 42 SGB XI
+und einer Verhinderungspflege nach
+§ 39 SGB XI
+in Betracht.
+79
+c. Die Klägerin kann den geltend gemachten Anspruch auf Pflegegeld auch nicht auf
+§ 43a SGB XI
+stützen.
+80
+Nach
+§ 43a SGB XI
+in ab 1. Januar 2017 geltenden Fassung des
+Art. 2 Nr. 25 PSG II
+übernimmt die Pflegekasse für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären Einrichtung der Hilfe für behinderte Menschen, in der die Teilhabe am Arbeitsleben und am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung behinderter Menschen im Vordergrund des Einrichtungszwecks stehen (
+§ 71 Abs. 4 SGB XI
+), zur Abgeltung der in
+§ 43 Abs. 2 SGB XI
+genannten Aufwendungen zehn vom Hundert des nach
+§ 75 Abs. 3 SGB XII
+vereinbarten Heimentgelts (Satz 1). Die Aufwendungen der Pflegekasse dürfen im Einzelfall je Kalendermonat 266,00 EUR nicht überschreiten (Satz 2).
+81
+Da die Klägerin – wie zuvor ausgeführt – in einer vollstationären Pflegeeinrichtung untergebracht ist, handelt es sich hierbei nicht um eine Einrichtung nach
+§ 43a SGB XI
+. Denn dies schließt sich aus.
+§ 71 Abs. 4 SGB XI
+, auf den
+§ 43a SGB XI
+Bezug nimmt, bestimmt seit seiner mit Wirkung zum 1. Juli 2001 erfolgten Neufassung durch Art. 10 Nr. 18 Neuntes Buch Sozialgesetzbuch (SGB IX) vom 19. Juni 2001 (BGBl. I, S. 1046), dass stationäre Einrichtungen, in denen die Leistungen zur medizinischen Vorsorge, zur medizinischen Rehabilitation, zur Teilhabe am Arbeitsleben oder am Leben in der Gemeinschaft, die schulische Ausbildung oder die Erziehung kranker oder behinderter Menschen im Vordergrund des Zweckes der Einrichtung stehen, sowie Krankenhäuser keine Pflegeeinrichtungen im Sinne des Absatzes 2 sind.
+82
+Durch die zum 1. Januar 2020 in Kraft getretene Neufassung des
+§ 43a SGB XI
+durch
+Art. 1 Nr. 12 PSG III
+ist insoweit keine Änderung eingetreten. Die Vorschrift wurde an die zu diesem Zeitpunkt in Kraft tretende Neufassung des
+§ 71 Abs. 4 SGB XI
+angepasst und sieht die Pauschalleistung für Pflegebedürftige der Pflegegrade 2 bis 5 in einer vollstationären Einrichtung im Sinne des § 71 Abs. 4 Nr. 1 vor, in der die Teilhabe am Arbeitsleben, an Bildung oder die soziale Teilhabe, die schulische Ausbildung oder die Erziehung von Menschen mit Behinderungen im Vordergrund des Einrichtungszwecks stehen. In einer solchen Einrichtung ist die Klägerin nicht untergebracht, sondern in einer Pflegeeinrichtung.
+83
+4. Die Kostenentscheidung beruht auf
+§ 193 Abs. 1 und 4 SGG
+.
+84
+5. Gründe, die Revision zuzulassen (
+§ 160 Abs. 2 Nr. 1 und 2 SGG
+), liegen nicht vor.
+Volltext anzeigen
