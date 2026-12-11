@@ -2,8 +2,8 @@
 typ: recht
 titel: § 17 SGB XI – Richtlinien des Medizinischen Dienstes Bund und der Pflegekassen
 kurz: § 17 ist die Rechtsgrundlage der Begutachtungs-Richtlinien (BRi). Das PNOG ergänzt Prüfpflichten und ersetzt die Pflegeberatungs-Richtlinien.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_17.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_17.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, richtlinien, bri, md-bund, pnog]
 pnog: ja
 ---
@@ -51,10 +51,10 @@ Das Gesetz regelt die Begutachtung nur im Grundsatz. Die Einzelheiten stehen in 
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Fundstelle: Artikel 1 Nummer 17 (PNOG-RefE, S. 32–33). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstelle: Artikel 1 Nummer 17 (PNOG-RefE, S. 32–33). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
@@ -62,16 +62,18 @@ Fundstelle: Artikel 1 Nummer 17 (PNOG-RefE, S. 32–33). Geplantes Inkrafttreten
 | Abs. 1a | **Pflegeberatungs-Richtlinien** zur Pflegeberatung nach § 7a | **Pflegebegleitungs-Richtlinien** zur Pflegebegleitung nach § 7c. Erlass bis **30. September 2027**. Inhalt: Ausgestaltung, Verfahren, Durchführung, Fallmanagement (Voraussetzungen für besonderen Unterstützungsbedarf, strukturierte Methode, angemessener Zeitrahmen). Für alle Pflegebegleitpersonen unmittelbar verbindlich. (Art. 1 Nr. 17 Buchst. b) |
 | Abs. 1b, 1c, 2 | – | im Entwurf keine Änderung gefunden |
 
-**Übergang für die Pflegeberatung:** Die §§ 7a und 7b in der Fassung vom 31. Dezember 2026 gelten bis einschließlich 31. Dezember 2028 weiter. Für die Pflegeberatung nach § 7a gelten bis dahin auch § 17 Abs. 1a alter Fassung und die bisherigen Pflegeberatungs-Richtlinien weiter (PNOG-RefE, Art. 1 Nr. 87 Buchst. a – § 144 Abs. 4, S. 62; Begründung S. 237).
+**Ausschussfassung:** Abs. 1 unverändert. In Abs. 1a werden die maßgeblichen Organisationen der **Pflegeberufe** auf Bundesebene am Erlass der Pflegebegleitungs-Richtlinien **beteiligt**; nach dem Entwurf durften sie nur Stellung nehmen (PNOG-BE, Art. 1 Nr. 17, S. 55; Begründung S. 163).
+
+**Übergang für die Pflegeberatung:** Die §§ 7a und 7b in der Fassung vom 31. Dezember 2026 gelten bis einschließlich 31. Dezember 2028 weiter (Ausschussfassung: bis **30. Juni 2028**, PNOG-BE, S. 109–110). Für die Pflegeberatung nach § 7a gelten bis dahin auch § 17 Abs. 1a alter Fassung und die bisherigen Pflegeberatungs-Richtlinien weiter (PNOG-RefE, Art. 1 Nr. 87 Buchst. a – § 144 Abs. 4, S. 62; Begründung S. 237).
 
 **Begründung** (PNOG-RefE, S. 192–193):
 
 - Das Verfahren soll gestrafft und entbürokratisiert werden. Erkenntnisse aus dem Modellprojekt nach § 18e („MEET“-Projekt) sollen einfließen.
-- Die Pflegebegleitung greift die bisherige Pflegeberatung „in modifizierter Form“ auf. Laut Begründung soll sie zum 1. Januar 2029 eingeführt werden.
+- Die Pflegebegleitung greift die bisherige Pflegeberatung „in modifizierter Form“ auf. Laut Begründung soll sie zum 1. Januar 2029 eingeführt werden (Ausschussfassung: 1. Juli 2028).
 - Vorgaben der bisherigen Pflegeberatungs-Richtlinien, die weiter gültig sind, sollen in die neuen Richtlinien übernommen werden.
 
-> [!warning] Offen
-> Das Einigungspapier vom 03.12.2026 nennt für die Pflegebegleitung den 1. Juli 2028 (PNOG-Einigung, Nr. 6). Ob sich dadurch die Übergangsfrist für die Pflegeberatungs-Richtlinien verschiebt, sagt das Papier nicht. Siehe [[pnog-einigung-2026-12-03]].
+> [!tip] Geklärt durch die Beschlussempfehlung
+> Weil die Pflegebegleitung am 1. Juli 2028 startet (PNOG-Einigung, Nr. 6), gelten die alten Pflegeberatungs-Richtlinien in der Ausschussfassung nur noch bis 30. Juni 2028 (§ 144 Abs. 4; PNOG-BE, S. 109–110). Siehe [[pnog-beschlussempfehlung-2026-12-09]].
 
 Zusätzlich sollen neue Aufträge an die Begutachtungs-Richtlinien entstehen: Wahrscheinlichkeitsprognose ([[sgb-xi-14]]), Plausibilitätskontrolle vor der Begutachtung ([[sgb-xi-18]]), neuer Gutachtenabschnitt ([[sgb-xi-18b]]), Voraussetzungen der Befristung ([[sgb-xi-33]]).
 
@@ -86,6 +88,7 @@ Zusätzlich sollen neue Aufträge an die Begutachtungs-Richtlinien entstehen: Wa
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Art. 1 Nr. 17 (S. 55), Nr. 86 – § 144 Abs. 4 (S. 109–110); Begründung S. 163
 - [§ 17 SGB XI](../../raw/sgb_xi/sgb_xi_par_17.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 17 (S. 32–33), Art. 1 Nr. 87 (S. 62), Begründung (S. 192–193, 237)
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), Nr. 6 (S. 2)

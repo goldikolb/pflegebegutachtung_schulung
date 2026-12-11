@@ -2,8 +2,8 @@
 typ: quelle
 titel: Quelle – SGB XI (begutachtungsrelevante Paragrafen und Anlagen)
 kurz: Steckbrief der 16 Gesetzestext-Dateien zum SGB XI in raw/sgb_xi: Inhalt, Herkunft, Verlässlichkeit und Verwendung im Wiki.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_14.md, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_17.md, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_18e.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_53d.md, raw/sgb_xi/sgb_xi_par_140.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_14.md, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_17.md, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_18e.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_53d.md, raw/sgb_xi/sgb_xi_par_140.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md]
 tags: [quelle, sgb-xi, gesetz, recht]
 pnog: ja
 ---
@@ -85,10 +85,10 @@ Im Ordner liegt außerdem die leere Datei `link_gesetzbuch.md`.
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus.
 
-Tritt das PNOG wie im Entwurf geplant am 1. Januar 2027 in Kraft (PNOG-RefE, Art. 11 Abs. 1, S. 72), sind die Dateien zu §§ 14, 15, 17, 18, 18a, 18b, 18c, 33 und zu Anlage 2 veraltet. Sie müssen dann neu abgerufen werden. Neu hinzu kämen §§ 18f, 53e, 142b und 142c. Übersicht: [[pnog-paragrafen-synopse]].
+Tritt das PNOG wie im Entwurf geplant am 1. Januar 2027 in Kraft (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143), sind die Dateien zu §§ 14, 15, 17, 18, 18a, 18b, 18c, 33 und zu Anlage 2 veraltet. Sie müssen dann neu abgerufen werden. Neu hinzu kämen §§ 18f, 53e, 142b und 142c. Übersicht: [[pnog-paragrafen-synopse]].
 
 ## Verwandte Seiten
 
@@ -99,5 +99,6 @@ Tritt das PNOG wie im Entwurf geplant am 1. Januar 2027 in Kraft (PNOG-RefE, Art
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - `raw/sgb_xi/*.md`, Abruf 07.12.2026 von gesetze-im-internet.de
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 11 (S. 72)

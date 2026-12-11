@@ -2,8 +2,8 @@
 typ: recht
 titel: § 18c SGB XI – Entscheidung über den Antrag, Fristen
 kurz: Die Pflegekasse muss in 25 Arbeitstagen entscheiden, sonst zahlt sie 70 Euro je Woche. Das PNOG will die Frist Januar bis April 2027 aussetzen.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_18c.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_18c.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, fristen, bescheid, zusatzzahlung, pnog]
 pnog: ja
 ---
@@ -49,10 +49,10 @@ Alle Fristen des Verfahrens im Zusammenhang: [[fristen]].
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern. Bis dahin gilt die 25-Arbeitstage-Frist ohne Einschränkung.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht. Bis dahin gilt die 25-Arbeitstage-Frist ohne Einschränkung.
 
-Fundstellen: Artikel 1 Nummer 21 (PNOG-RefE, S. 35) und Artikel 1 Nummer 86 – neuer § 142b Abs. 3 (PNOG-RefE, S. 62). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstellen: Artikel 1 Nummer 21 (PNOG-RefE, S. 35) und Artikel 1 Nummer 86 – neuer § 142b Abs. 3 (PNOG-RefE, S. 62). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
@@ -69,8 +69,10 @@ Fundstellen: Artikel 1 Nummer 21 (PNOG-RefE, S. 35) und Artikel 1 Nummer 86 – 
 - Mögliche Kriterien laut Begründung: Erstanträge mit Antrag auf ambulante Sachleistungen, schnell verschlechternder Krankheitsverlauf, nicht sichergestellte Pflege, Begutachtungen von Kindern.
 - **Antragssituationen mit verkürzter Frist bleiben unberührt** (also die Eilfälle des § 18a Abs. 5 und 6).
 
+**Ausschussfassung:** Abs. 5 Satz 2 („und solange“) und die Aussetzung der Frist bleiben. Neu ist ein Satz in § 142b Abs. 3: War die 25-Tage-Frist **schon vor dem 1. Januar 2027 überschritten**, gilt § 18c Abs. 5 weiter – die Zusatzzahlung läuft also auch in den vier Monaten weiter (PNOG-BE, Art. 1 Nr. 21, S. 59; Nr. 85, S. 109; Begründung S. 171).
+
 > [!warning] Offen
-> Der Entwurf sagt nicht ausdrücklich, ob in den vier Monaten auch die Zusatzzahlung von 70 Euro entfällt. Die Zahlung knüpft an die 25-Tage-Frist an (§ 18c Abs. 5 Satz 1). Ist die Frist „unbeachtlich“, liegt nahe, dass auch keine Zahlung fällig wird. Das ist eine Schlussfolgerung, kein Wortlaut des Entwurfs.
+> Für Anträge, deren Frist erst in den vier Monaten abläuft, sagt auch die Ausschussfassung nicht ausdrücklich, ob die Zusatzzahlung entfällt. Ist die Frist „unbeachtlich“, liegt nahe, dass keine Zahlung fällig wird. Das ist eine Schlussfolgerung, kein Wortlaut.
 
 Mehr zum Übergang: [[pnog-uebergang-und-bestandsschutz]].
 
@@ -86,5 +88,6 @@ Mehr zum Übergang: [[pnog-uebergang-und-bestandsschutz]].
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Art. 1 Nr. 21 (S. 59), Nr. 85 – § 142b Abs. 3 (S. 109); Begründung S. 171
 - [§ 18c SGB XI](../../raw/sgb_xi/sgb_xi_par_18c.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 21 (S. 35), Art. 1 Nr. 86 (S. 62), Begründung (S. 197, 236–237)

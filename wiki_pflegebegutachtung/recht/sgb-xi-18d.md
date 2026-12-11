@@ -2,7 +2,7 @@
 typ: recht
 titel: § 18d SGB XI – Berichtspflichten und Statistik zum Begutachtungsverfahren
 kurz: § 18d verpflichtet Pflegekassen und GKV-Spitzenverband zu Berichten über Reha-Empfehlungen, Fristen, Widersprüche. Das PNOG erweitert die Statistik.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/sgb_xi/sgb_xi_par_18d.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, statistik, berichtspflicht, rehabilitation, fristen, widerspruch, pnog]
 pnog: ja
@@ -55,8 +55,8 @@ Für den Bericht über das Geschäftsjahr 2025 ist eine unabhängige Evaluation 
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
 **Zu § 18d selbst: im Entwurf keine Änderung gefunden.** In Artikel 1 gibt es keinen Änderungsbefehl zu § 18d (PNOG-RefE, S. 31–36: auf Nummer 21 zu § 18c folgt Nummer 22 zu § 18f).
 

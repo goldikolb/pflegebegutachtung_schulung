@@ -2,7 +2,7 @@
 typ: konzept
 titel: Checkliste – das Pflegegutachten vor dem Widerspruch prüfen
 kurz: Abhakbare Prüfliste in der Reihenfolge des Gutachtens – Formales, F 1 bis F 3, alle Module, F 5 nachrechnen, F 7/F 8 – plus Schwellenwert-Check und Gegenprobe.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/md_bund/kqp/KQP_Verfahrenshandbuch_2026.pdf, raw/secret/Kursunterlage Pflegeversicherung Pflegebegutachtung, raw/secret/Korrelationen.pdf, raw/sgb_xi/sgb_xi_anlage_2.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/urteile, raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf]
 tags: [widerspruch, checkliste, gutachten, plausibilitaet, module, schwellenwert, kqp, korrelationen]
 pnog: ja
@@ -240,8 +240,8 @@ Im Widerspruchsverfahren wird das **ganze** Gutachten neu bewertet. Punkte könn
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Der PNOG-Entwurf plant neue Schwellenwerte 15 / 30 / 50 / 70 / 90 und neue Punktbereiche für die Module 1, 4 und 6 in Anlage 2 (PNOG-RefE, Art. 1 Nr. 16 und Nr. 89, S. 31–32 und 63–64). Der Schwellenwert-Check oben gilt für **geltendes Recht**. Für Bescheide nach neuem Recht müsste die Tabelle angepasst werden. Details: [[pnog-schwellenwerte]] und [[pnog-uebergang-und-bestandsschutz]].
+> [!warning] PNOG: noch nicht in Kraft
+> Der PNOG-Entwurf plant neue Schwellenwerte 15 / 30 / 50 / 70 / 90 und neue Punktbereiche für die Module 1, 4 und 6 in Anlage 2 (PNOG-RefE, Art. 1 Nr. 16 und Nr. 89, S. 31–32 und 63–64). Der Gesundheitsausschuss hat Schwellen und Anlage 2 am 09.12.2026 unverändert übernommen ([[pnog-beschlussempfehlung-2026-12-09]]). Der Schwellenwert-Check oben gilt für **geltendes Recht**. Für Bescheide nach neuem Recht müsste die Tabelle angepasst werden. Details: [[pnog-schwellenwerte]] und [[pnog-uebergang-und-bestandsschutz]].
 > Beispiel: Mit demselben Gutachten hätte Frau P. nach dem Entwurf nur 2,5 Punkte, weil 3 Einzelpunkte in Modul 4 nach der neuen Anlage 2 null gewichtete Punkte ergeben (PNOG-RefE, S. 63–64; [[fall-frau-p-widerspruch]]).
 
 ## Verwandte Seiten

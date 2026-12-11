@@ -2,8 +2,8 @@
 typ: recht
 titel: § 15 SGB XI – Ermittlung des Pflegegrads, Begutachtungsinstrument
 kurz: § 15 regelt Module, Gewichtung und die Punktgrenzen der fünf Pflegegrade. Das PNOG will die Grenzen auf 15/30/50/70/90 anheben.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, pflegegrad, schwellenwerte, gewichtung, pnog]
 pnog: ja
 ---
@@ -88,10 +88,10 @@ Mehr dazu: [[kinderbegutachtung]], [[kinder-altersentsprechende-selbstaendigkeit
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern. Bis dahin gelten die Schwellenwerte 12,5 / 27 / 47,5 / 70 / 90.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht. Bis dahin gelten die Schwellenwerte 12,5 / 27 / 47,5 / 70 / 90.
 
-Fundstelle: Artikel 1 Nummer 16 (PNOG-RefE, S. 31–32). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstelle: Artikel 1 Nummer 16 (PNOG-RefE, S. 31–32). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 ### Absatz 3 Satz 4 – Schwellenwerte (Art. 1 Nr. 16 Buchst. a)
 
@@ -137,6 +137,7 @@ Zusätzlich soll **Anlage 2** neu gefasst werden. Dort ändern sich die Punktber
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - [§ 15 SGB XI](../../raw/sgb_xi/sgb_xi_par_15.md), Abruf 07.12.2026
 - [Anlage 2 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_2.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 16 (S. 31–32), Art. 1 Nr. 89 (S. 63–64), Begründung zu Nr. 16 (S. 191), Art. 11 (S. 72)

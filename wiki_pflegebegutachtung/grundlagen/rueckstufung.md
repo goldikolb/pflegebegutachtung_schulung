@@ -2,8 +2,8 @@
 typ: konzept
 titel: Rückstufung (niedrigerer Pflegegrad)
 kurz: Was BRi und SGB XI zur Herabstufung sagen – Begründungspflicht im Gutachten, Anhörung durch die Pflegekasse – und was die Quellen offen lassen.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
 tags: [antragsarten, rueckstufung, herabstufung, anhoerung, aufhebung]
 pnog: ja
 ---
@@ -126,11 +126,11 @@ Siehe [[wiederholungsbegutachtung]], [[rehabilitationsempfehlung]], [[f9-prognos
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - **Bestandsschutz bei neuen Schwellenwerten.** Der Pflegegrad nach dem bis 31. Dezember 2026 geltenden Recht soll bis zu einer Neubegutachtung bestehen bleiben. Die neue Einstufung soll nicht „allein aufgrund“ der angepassten Schwellenwerte und der neuen Bewertungssystematik zum Verlust des Pflegegrads führen (PNOG-RefE, S. 62, § 142b Abs. 2).
-- **Parallelrechnung.** Laut Begründung ist eine Herabstufung ausgeschlossen, wenn die Einstufung nach altem Recht noch fortbestehen würde. Ein Verlust des Pflegegrads wegen wiedererlangter Selbständigkeit, zu dem es auch nach altem Recht gekommen wäre, bleibt möglich (PNOG-RefE, S. 236).
+- **Parallelrechnung.** Laut Begründung ist eine Herabstufung ausgeschlossen, wenn die Einstufung nach altem Recht noch fortbestehen würde. Ein Verlust des Pflegegrads wegen wiedererlangter Selbständigkeit, zu dem es auch nach altem Recht gekommen wäre, bleibt möglich (PNOG-RefE, S. 236). **Ausschussfassung:** Der Schutz gilt auch für „künftige weitere Einstufungen“, ist zeitlich nicht begrenzt und bleibt auch nach einer Höherstufung und beim Kassenwechsel bestehen (PNOG-BE, S. 108–109; Begründung S. 170–171). Nach einer Höherstufung ist nur der **alte** Pflegegrad geschützt, nicht der neu erreichte höhere (PNOG-BE, Begründung S. 170). Geschützt ist auch vor einer Herabstufung um mehrere Pflegegrade (PNOG-BE, Begründung S. 170).
 - **Rückstufung nach erfolgreicher Aktivierung.** Pflegeeinrichtungen sollen eine Wiederholungsbegutachtung veranlassen können. Später soll geregelt werden, ob Pflegefachpersonen aus der Versorgung „zu dem Zweck einer Rückstufung in einen niedrigeren Pflegegrad“ beauftragt werden können (PNOG-RefE, S. 33, § 18 Abs. 1a neu; Begründung S. 194).
 
 Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-schwellenwerte]], [[pnog-uebersicht]].
@@ -148,3 +148,4 @@ Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-schwellenwerte]], [[pnog-ueb
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 22 (Kapitel 3.1), S. 30–31 (Kapitel 3.2.6 bis 3.2.8), S. 37, S. 44, S. 46, S. 98, S. 123, S. 143, S. 222–224, S. 226.
 - SGB XI: [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md) Abs. 2, [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md) Abs. 1.
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 33, 62, 194, 236.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

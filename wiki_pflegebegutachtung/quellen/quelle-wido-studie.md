@@ -2,7 +2,7 @@
 typ: quelle
 titel: Quelle – WIdO-Studie „Punktlandung Pflegegrad?“ (2026)
 kurz: Steckbrief der WIdO-Studie zu Häufungen an den Pflegegrad-Schwellen – Herausgeber, Daten, Methode, Kernaussagen und Grenzen.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/studien/wido_pflegebegutachtung.pdf]
 tags: [quelle, wido, studie, schwellenwert, bunching, pnog]
 pnog: ja
@@ -139,8 +139,8 @@ Zahlenreihen als CSV im Ordner `statistiken/`: `wido_schwellenwerte.csv`, `wido_
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die Studie beschreibt die geplanten Schwellen nach dem Referentenentwurf vom 5. Juni 2026: kein Pflegegrad unter 15 Punkten, Pflegegrad 2 ab 30, Pflegegrad 3 ab 50 Punkten; dazu höhere Schwellen in den Modulen 1, 4 und 6 (WIdO 2026, S. 7–8). Der aktuelle Stand steht auf [[pnog-schwellenwerte]].
+> [!warning] PNOG: noch nicht in Kraft
+> Die Studie beschreibt die geplanten Schwellen nach dem Referentenentwurf vom 5. Juni 2026: kein Pflegegrad unter 15 Punkten, Pflegegrad 2 ab 30, Pflegegrad 3 ab 50 Punkten; dazu höhere Schwellen in den Modulen 1, 4 und 6 (WIdO 2026, S. 7–8). Der aktuelle Stand steht auf [[pnog-schwellenwerte]]. Der Gesundheitsausschuss hat Schwellen und Anlage 2 am 09.12.2026 unverändert übernommen ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 ## Verwandte Seiten
 

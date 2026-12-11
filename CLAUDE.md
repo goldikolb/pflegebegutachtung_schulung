@@ -71,7 +71,7 @@ Danach folgt dieser Aufbau (Abschnitte ohne Inhalt weglassen):
 2. `## Kurz gesagt` – 2 bis 4 Sätze für Einsteiger.
 3. Der Hauptteil mit sprechenden Überschriften, Tabellen und Listen.
 4. `## Für die Beratung` – was Pflegeberater daraus praktisch machen.
-5. `## Änderung durch das PNOG` – nur wenn `pnog: ja`. Immer mit dem Hinweis „Entwurf, noch nicht verabschiedet“.
+5. `## Änderung durch das PNOG` – nur wenn `pnog: ja`. Immer mit dem Hinweis „PNOG: noch nicht in Kraft“ und dem Stand (Datum). Gilt bis zur Verkündung im Bundesgesetzblatt.
 6. `## Verwandte Seiten` – Links.
 7. `## Quellen` – Quelle mit Seitenzahl oder Paragraf.
 
@@ -99,6 +99,7 @@ Danach folgt dieser Aufbau (Abschnitte ohne Inhalt weglassen):
 | SGB XI | `raw/sgb_xi/*.md` (Abruf 07.12.2026) |
 | PNOG-RefE | `raw/pnog/referententwurf_alt.pdf` |
 | PNOG-Einigung | `raw/pnog/aenderungen_referentenentwurf_vorl.pdf` (Papier vom 03.12.2026, nicht amtlich) |
+| PNOG-BE | `raw/pnog/beschlussfassung_pnog_111226.pdf` (Beschlussempfehlung Gesundheitsausschuss, Drucksache 21/9687 vom 09.12.2026; jüngste PNOG-Quelle) |
 | WIdO | `raw/studien/wido_pflegebegutachtung.pdf` |
 | IGES | `raw/studien/IGES_Entwicklung_Pflegepraevalenz_Abschlussbericht.pdf` |
 | MD-Report | `raw/md_bund/reports/*.pdf` |
@@ -166,7 +167,7 @@ Auf diese Dateinamen darf verlinkt werden. Neue Seiten hier nachtragen.
 **recht/** `sgb-xi-uebersicht`, `sgb-xi-14`, `sgb-xi-15`, `sgb-xi-17`, `sgb-xi-18`, `sgb-xi-18a`, `sgb-xi-18b`,
 `sgb-xi-18c`, `sgb-xi-18d`, `sgb-xi-18e`, `sgb-xi-33`, `sgb-xi-53d`, `sgb-xi-140`, `sgb-xi-142a`,
 `sgb-xi-anlagen-1-und-2`, `pnog-uebersicht`, `pnog-schwellenwerte`, `pnog-paragrafen-synopse`,
-`pnog-einigung-2026-12-03`, `pnog-uebergang-und-bestandsschutz`
+`pnog-einigung-2026-12-03`, `pnog-uebergang-und-bestandsschutz`, `pnog-beschlussempfehlung-2026-12-09`
 
 **faelle/** `faelle-uebersicht`, `fall-01`, `fall-02`, `fall-03`, `fall-04`, `fall-frau-p`, `fall-herr-p`
 
@@ -180,7 +181,7 @@ Auf diese Dateinamen darf verlinkt werden. Neue Seiten hier nachtragen.
 `urteile-kinder`, `urteile-gutachten-und-beweis`, `urteile-fristen-und-verfahren`,
 `urteile-besondere-bedarfskonstellation`, `urteile-leistungsrecht`, plus Einzelseiten `urteil-…`
 
-**quellen/** `quelle-bri-2026`, `quelle-sgb-xi`, `quelle-pnog-referentenentwurf`, `quelle-pnog-einigungspapier`,
+**quellen/** `quelle-bri-2026`, `quelle-sgb-xi`, `quelle-pnog-referentenentwurf`, `quelle-pnog-einigungspapier`, `quelle-pnog-beschlussempfehlung`,
 `quelle-wido-studie`, `quelle-iges-pflegepraevalenz`, `quelle-md-report-pflegegutachten`,
 `quelle-versichertenbefragung`, `quelle-kqp-verfahrenshandbuch`, `quelle-rl-qualitaetssicherung`,
 `quelle-dienstleistungs-richtlinien`, `quelle-sprint-studie`, `quelle-ueberleitungsgutachten`,

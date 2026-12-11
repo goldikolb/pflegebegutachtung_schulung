@@ -2,8 +2,8 @@
 typ: konzept
 titel: Antragsarten und Begutachtungsanlässe im Überblick
 kurz: Erstantrag, Höherstufungsantrag, Wiederholungsbegutachtung, Widerspruch und Rückstufung im Vergleich – Auslöser, Prüfung, Ergebnis, Stolperfallen.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
 tags: [antragsarten, erstantrag, hoeherstufung, wiederholungsbegutachtung, widerspruch, rueckstufung]
 pnog: ja
 ---
@@ -86,12 +86,12 @@ Diese Regeln gelten für Höherstufungs- und Rückstufungsanträge, Widerspruchs
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - Vor der Begutachtung soll in geeigneten Fällen eine Plausibilitätskontrolle mit Beratung zu den Erfolgsaussichten stattfinden. Ob das auch für Höherstufungsanträge gilt, soll der Medizinische Dienst Bund entscheiden (PNOG-RefE, S. 33, 194).
 - Pflegeeinrichtungen sollen eine Wiederholungsbegutachtung nach erfolgreichen aktivierenden oder rehabilitativen Maßnahmen veranlassen können (PNOG-RefE, S. 33, § 18 Abs. 1a neu).
-- Für die neuen Schwellenwerte ist ein Bestandsschutz vorgesehen (PNOG-RefE, S. 62, § 142b). Siehe [[pnog-uebergang-und-bestandsschutz]].
+- Für die neuen Schwellenwerte ist ein Bestandsschutz vorgesehen (PNOG-RefE, S. 62, § 142b). In der Ausschussfassung gilt er dauerhaft, auch nach Höherstufung und Kassenwechsel (PNOG-BE, S. 108–109). Geschützt ist dabei nur der alte Pflegegrad, nicht ein nach neuem Recht neu erreichter höherer (PNOG-BE, Begründung S. 170). Siehe [[pnog-uebergang-und-bestandsschutz]].
 
 Mehr: [[pnog-uebersicht]].
 
@@ -108,3 +108,4 @@ Mehr: [[pnog-uebersicht]].
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 21–22 (Kapitel 3.1), S. 30–31 (Kapitel 3.2.6 bis 3.2.8), S. 44, 46, 98, 143 (F 9), S. 221–224 (Kapitel 7.1), S. 226 (Formular).
 - SGB XI: [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md), [§ 18c](../../raw/sgb_xi/sgb_xi_par_18c.md), [§ 18d](../../raw/sgb_xi/sgb_xi_par_18d.md), [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md), [§ 142a](../../raw/sgb_xi/sgb_xi_par_142a.md).
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 33, 62, 194.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

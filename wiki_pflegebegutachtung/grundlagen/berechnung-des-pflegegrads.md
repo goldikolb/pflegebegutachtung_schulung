@@ -2,7 +2,7 @@
 typ: konzept
 titel: Berechnung des Pflegegrads – Schritt für Schritt
 kurz: Von den Einzelpunkten je Kriterium über Modulsumme und gewichtete Punkte zu den Gesamtpunkten und zum Pflegegrad, mit Rechenbeispielen.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
 tags: [pflegegrad, berechnung, gewichtete-punkte, anlage-2, schwellenwert]
 pnog: ja
@@ -267,8 +267,8 @@ Hinweis zu den Rändern: Modul 1 (Summe 9) und Modul 6 (Summe 11) stehen am ober
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Angaben beschreiben einen Gesetzentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Angaben beschreiben einen Gesetzentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt Schwellenwerte und Anlage 2 unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - Der Entwurf ändert die Schwellenwerte für die Pflegegrade: 15 / 30 / 50 / 70 / 90 statt 12,5 / 27 / 47,5 / 70 / 90 (PNOG-RefE, S. 31–32, Art. 1 Nr. 16).
 - Der Entwurf ersetzt außerdem die Anlage 2, also die Tabelle mit den Punktbereichen (PNOG-RefE, S. 63, Art. 1 Nr. 89). Die Tabelle und die Rechenbeispiele auf dieser Seite gelten dann so nicht mehr.

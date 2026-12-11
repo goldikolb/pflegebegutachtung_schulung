@@ -2,7 +2,7 @@
 typ: quelle
 titel: Quelle: IGES-Abschlussbericht „Entwicklung der Pflegeprävalenz“ (2026)
 kurz: Vorstudie für den GKV-Spitzenverband – erklärt den Anstieg der Pflegebedürftigen und empfiehlt, die Schwellenwerte zu überprüfen.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/studien/IGES_Entwicklung_Pflegepraevalenz_Abschlussbericht.pdf]
 tags: [quelle, studie, iges, pflegepraevalenz, schwellenwerte, pnog]
 pnog: ja
@@ -58,7 +58,7 @@ Das IGES Institut hat untersucht, warum die Zahl der Pflegebedürftigen seit 201
 - Vorstudie. IGES selbst fordert eine gründlichere Überprüfung des Instruments (IGES 2026, S. 116).
 - Auftraggeber ist der Verband der Kostenträger.
 - Die Simulation stammt von MD Bund und Medicproof, nicht von IGES. Sie betrifft nur neue Gutachten, nicht den Bestand.
-- Die Studie enthält keinen Gesetzestext und keine PNOG-Werte. Entwurf, noch nicht verabschiedet: siehe [[pnog-schwellenwerte]].
+- Die Studie enthält keinen Gesetzestext und keine PNOG-Werte. PNOG, noch nicht in Kraft: siehe [[pnog-schwellenwerte]].
 - Uneinheitliche Zahlen in der Quelle: Pflegebedürftige 2024 (5,5 / 5,6 / 5,64 Mio.); Variante 1 im Text 360.319, in Tabelle 8 360.395.
 - IGES widerspricht einem Befund des WIdO zu stabilen Pflegeeintritten (IGES 2026, S. 51). Siehe [[quelle-wido-studie]].
 - Für dieses Wiki wurde die Studie nicht vollständig gelesen. Gelesen wurden Zusammenfassung, Kapitel 1, Abschnitt 3.1, Teile von 3.2 (vor allem 3.2.5), Abschnitt 3.3 und Kapitel 4. Der Anhang wurde nicht ausgewertet.

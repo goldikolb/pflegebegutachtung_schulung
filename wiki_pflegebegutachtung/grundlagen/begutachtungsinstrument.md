@@ -2,7 +2,7 @@
 typ: konzept
 titel: Das Begutachtungsinstrument – Überblick
 kurz: Sechs Module mit fester Gewichtung, zwei Zusatzbereiche ohne Punkte und der Weg von Einzelpunkten zum Pflegegrad.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
 tags: [grundlagen, begutachtungsinstrument, module, gewichtung, sgb-xi-15]
 pnog: ja
@@ -125,8 +125,8 @@ Die vollständige Tabelle der Punktbereiche und Rechenbeispiele stehen auf [[ber
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf zum PNOG. Sie sind **kein geltendes Recht**. Ob das Einigungspapier vom 03.12.2026 daran etwas ändert, steht auf [[pnog-einigung-2026-12-03]].
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf zum PNOG. Sie sind **kein geltendes Recht**. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 | Thema | Geltendes Recht | PNOG-RefE | Beleg |
 |---|---|---|---|

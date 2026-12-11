@@ -2,8 +2,8 @@
 typ: konzept
 titel: Erstantrag
 kurz: Der erste Antrag auf Pflegeleistungen – Voraussetzungen, Leistungsbeginn, Begutachtungsart (immer persönlich), Fristen und Stolperfallen.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
 tags: [antragsarten, erstantrag, leistungsbeginn, eilbegutachtung]
 pnog: ja
 ---
@@ -102,12 +102,12 @@ So läuft es ab:
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - **Plausibilitätskontrolle.** In geeigneten Fällen soll vor der Begutachtung der tatsächliche Bedarf erfragt werden. Die Person wird zu den Erfolgsaussichten beraten und kann den Antrag zurücknehmen (PNOG-RefE, S. 33, § 18 Abs. 1 neu). Wer den Antrag aufrechterhält, darf laut Begründung keine Nachteile haben (PNOG-RefE, S. 194).
 - **Maßgebliches Recht.** Ob Pflegebedürftigkeit vorliegt, soll sich nach dem Recht richten, das bei Antragstellung gilt (PNOG-RefE, S. 62, § 142b Abs. 1).
-- **Bescheidfrist.** Die 25-Tage-Frist soll vom 1. Januar bis 30. April 2027 ausgesetzt werden, außer bei besonders dringlichem Entscheidungsbedarf (PNOG-RefE, S. 62, § 142b Abs. 3).
+- **Bescheidfrist.** Die 25-Tage-Frist soll vom 1. Januar bis 30. April 2027 ausgesetzt werden, außer bei besonders dringlichem Entscheidungsbedarf (PNOG-RefE, S. 62, § 142b Abs. 3). Die Ausschussfassung übernimmt das (PNOG-BE, S. 109).
 
 Mehr: [[pnog-uebersicht]], [[pnog-schwellenwerte]], [[pnog-uebergang-und-bestandsschutz]].
 
@@ -123,3 +123,4 @@ Mehr: [[pnog-uebersicht]], [[pnog-schwellenwerte]], [[pnog-uebergang-und-bestand
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 19–24 (Kapitel 3.1, 3.2.2), S. 33–35, S. 98, S. 143, S. 221–224, S. 226.
 - SGB XI: [§ 18](../../raw/sgb_xi/sgb_xi_par_18.md), [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md), [§ 18c](../../raw/sgb_xi/sgb_xi_par_18c.md), [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md), [§ 142a](../../raw/sgb_xi/sgb_xi_par_142a.md).
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 33, 62, 194.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

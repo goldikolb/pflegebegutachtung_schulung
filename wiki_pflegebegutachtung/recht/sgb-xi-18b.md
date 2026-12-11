@@ -2,8 +2,8 @@
 typ: recht
 titel: § 18b SGB XI – Inhalt und Übermittlung des Gutachtens
 kurz: § 18b legt fest, was im Pflegegutachten stehen muss und welche Empfehlungen als Antrag gelten. Das PNOG plant neuen Gutachtenabschnitt und Reha-Regel.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_18b.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_18b.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, gutachten, empfehlungen, rehabilitation, hilfsmittel, pnog]
 pnog: ja
 ---
@@ -46,19 +46,19 @@ Das Gutachten enthält mehr als den Pflegegrad. Es muss auch sagen, welche Maßn
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Fundstellen: Artikel 1 Nummer 20 (PNOG-RefE, S. 33–35) und Artikel 1 Nummer 86 – neuer § 142c (PNOG-RefE, S. 62). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72); der neue Gutachtenabschnitt erst für Anträge ab 1. Januar 2029 (§ 142c).
+Fundstellen: Artikel 1 Nummer 20 (PNOG-RefE, S. 33–35) und Artikel 1 Nummer 86 – neuer § 142c (PNOG-RefE, S. 62). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143); der neue Gutachtenabschnitt erst für Anträge ab 1. Januar 2029 (§ 142c). **Ausschussfassung:** Abs. 1 Nr. 2 und Abs. 3 unverändert; der neue Abschnitt, die Empfehlungen für die Pflegebegleitung und die Übermittlung an die Pflegebegleitung gelten ab **1. Juli 2028** (PNOG-BE, Art. 1 Nr. 20, S. 57–59; Nr. 85 – § 142c, S. 109).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
 | Abs. 1 Satz 1 Nr. 2 Buchst. b | Empfehlungen zu „Maßnahmen der medizinischen Rehabilitation“ | „Maßnahmen der medizinischen Rehabilitation, **sofern nicht Gründe entgegenstehen, die im Gutachten für den einzelnen Fall gesondert zu erläutern sind**“ (Art. 1 Nr. 20 Buchst. a) |
-| Abs. 1 Satz 1 neue Nr. 3 | – | **Eigener Gutachtenabschnitt:** Feststellungen zu den wichtigsten erkennbaren Einschränkungen der Selbständigkeit oder der Fähigkeiten und zu den voraussichtlich erforderlichen **Schwerpunkten der pflegerischen Versorgung**. Dazu Empfehlungen für die **Pflegebegleitung** ab 1. Januar 2029, insbesondere a) erste Schritte zur Einleitung der Versorgung und, wenn nötig, eines Fallmanagements; b) Vermeidung einer Überlastung der genannten Pflegepersonen, wenn sie beim Termin anwesend waren und auf gezielte Nachfrage eine besondere Belastung beschrieben haben. (Art. 1 Nr. 20 Buchst. a) |
+| Abs. 1 Satz 1 neue Nr. 3 | – | **Eigener Gutachtenabschnitt:** Feststellungen zu den wichtigsten erkennbaren Einschränkungen der Selbständigkeit oder der Fähigkeiten und zu den voraussichtlich erforderlichen **Schwerpunkten der pflegerischen Versorgung**. Dazu Empfehlungen für die **Pflegebegleitung** ab 1. Januar 2029 (Ausschussfassung: ab 1. Juli 2028), insbesondere a) erste Schritte zur Einleitung der Versorgung und, wenn nötig, eines Fallmanagements; b) Vermeidung einer Überlastung der genannten Pflegepersonen, wenn sie beim Termin anwesend waren und auf gezielte Nachfrage eine besondere Belastung beschrieben haben. (Art. 1 Nr. 20 Buchst. a) |
 | Abs. 3, neuer Satz 6 | – | Die Begutachtungs-Richtlinien konkretisieren die Inhalte der neuen Nr. 3 und sind regelmäßig an neue pflegefachliche Erkenntnisse anzupassen. (Art. 1 Nr. 20 Buchst. b) |
-| Abs. 4 | Übermittlung des Gutachtens an die Pflegekasse in gesicherter elektronischer Form (mit Übergangsfrist bis 30.11.2023) | Neu gefasst: 1. Übermittlung an die Pflegekasse wie bisher (ohne die alte Übergangsfrist). 2. Ab 1. Januar 2029 gehen die für die Pflegebegleitung nötigen Informationen **mit Einwilligung des Pflegebedürftigen** an die für die Pflegebegleitung zuständige Stelle. Die Stelle ist vorher konkret zu benennen. 3. Auf Verlangen des **Trägers der Sozialhilfe** geht das Gutachten auch an diesen, soweit das für eine bedarfsgerechte Leistungsgewährung erforderlich ist. (Art. 1 Nr. 20 Buchst. c) |
+| Abs. 4 | Übermittlung des Gutachtens an die Pflegekasse in gesicherter elektronischer Form (mit Übergangsfrist bis 30.11.2023) | Neu gefasst: 1. Übermittlung an die Pflegekasse wie bisher (ohne die alte Übergangsfrist). 2. Ab 1. Januar 2029 (Ausschussfassung: bei Anträgen ab 1. Juli 2028) gehen die für die Pflegebegleitung nötigen Informationen **mit Einwilligung des Pflegebedürftigen** an die für die Pflegebegleitung zuständige Stelle. Die Stelle ist vorher konkret zu benennen. 3. Auf Verlangen des **Trägers der Sozialhilfe** geht das Gutachten auch an diesen, soweit das für eine bedarfsgerechte Leistungsgewährung erforderlich ist. (Art. 1 Nr. 20 Buchst. c) |
 | Abs. 2 | – | im Entwurf keine Änderung gefunden |
-| neuer § 142c | – | Das Gutachten muss die Feststellungen nach der neuen Nr. 3 erst bei Anträgen **ab dem 1. Januar 2029** enthalten. (Art. 1 Nr. 86) |
+| neuer § 142c | – | Das Gutachten muss die Feststellungen nach der neuen Nr. 3 erst bei Anträgen **ab dem 1. Januar 2029** enthalten. (Art. 1 Nr. 86) **Ausschussfassung:** ab dem **1. Juli 2028** (Art. 1 Nr. 85). |
 
 **Begründung zur Reha-Regel** (PNOG-RefE, S. 195):
 
@@ -72,8 +72,8 @@ Fundstellen: Artikel 1 Nummer 20 (PNOG-RefE, S. 33–35) und Artikel 1 Nummer 86
 - Der Schwerpunkt der Begutachtung soll weiter auf der Feststellung der Pflegebedürftigkeit liegen.
 - Wer **nicht** in die Übermittlung an die Pflegebegleitung einwilligt, verletzt keine Mitwirkungspflicht und darf nicht benachteiligt werden (PNOG-RefE, S. 196).
 
-> [!warning] Offen
-> Das Einigungspapier vom 03.12.2026 nennt für die Pflegebegleitung den 1. Juli 2028 statt 2029 (PNOG-Einigung, Nr. 6). Ob sich dadurch die Daten in § 18b und § 142c ändern, sagt das Papier nicht.
+> [!tip] Geklärt durch die Beschlussempfehlung
+> Das Einigungspapier nannte für die Pflegebegleitung den 1. Juli 2028 (PNOG-Einigung, Nr. 6). Der Gesundheitsausschuss hat die Daten in § 18b Abs. 1 und 4 und in § 142c deshalb auf den 1. Juli 2028 vorgezogen – als „Folgeänderung“ (PNOG-BE, Begründung S. 163, 171).
 
 > [!tip] Bedeutung für die Beratung, falls es so kommt
 > Der neue Abschnitt wäre ein direkter Einstieg in die Beratung: wichtigste Einschränkungen, Versorgungsschwerpunkte, Belastung der Pflegeperson. Bei fehlender Reha-Empfehlung lohnt dann der Blick, ob das Gutachten die Gründe dafür nennt.
@@ -89,6 +89,7 @@ Fundstellen: Artikel 1 Nummer 20 (PNOG-RefE, S. 33–35) und Artikel 1 Nummer 86
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Art. 1 Nr. 20 (S. 57–59), Nr. 85 – § 142c (S. 109); Begründung S. 163, 171
 - [§ 18b SGB XI](../../raw/sgb_xi/sgb_xi_par_18b.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 20 (S. 33–35), Art. 1 Nr. 86 (S. 62), Begründung (S. 195–197, 237)
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), Nr. 6 (S. 2)

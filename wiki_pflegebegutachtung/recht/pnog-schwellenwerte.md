@@ -2,20 +2,20 @@
 typ: recht
 titel: PNOG – Neue Schwellenwerte und neue Bewertungssystematik
 kurz: Der PNOG-Entwurf hebt die Pflegegrad-Schwellen auf 15/30/50 an und verschiebt in Anlage 2 die Punktbereiche der Module 1, 4 und 6. Alt/neu mit Beispielen.
-stand: 2026-12-07
-quellen: [raw/pnog/referententwurf_alt.pdf, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/studien/IGES_Entwicklung_Pflegepraevalenz_Abschlussbericht.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/pnog/referententwurf_alt.pdf, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/studien/IGES_Entwicklung_Pflegepraevalenz_Abschlussbericht.pdf]
 tags: [pnog, schwellenwerte, pflegegrad, anlage-2, bewertungssystematik, iges, kinder]
 pnog: ja
 ---
 
 # PNOG – Neue Schwellenwerte und neue Bewertungssystematik
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das Pflegeneuordnungsgesetz (PNOG) ist **nicht beschlossen**. Diese Seite beschreibt den Entwurf mit Stand 30.09.2026. Bis zur Verkündung im Bundesgesetzblatt gelten die heutigen Werte: 12,5 / 27 / 47,5 / 70 / 90 (§ 15 Abs. 3 SGB XI). Das Einigungspapier vom 03.12.2026 erwähnt die Schwellenwerte nicht (PNOG-Einigung, S. 2).
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das Pflegeneuordnungsgesetz (PNOG) ist **noch nicht in Kraft**. Diese Seite beschreibt den Entwurf mit Stand 30.09.2026. Der Gesundheitsausschuss hat Schwellenwerte und Anlage 2 am 09.12.2026 **unverändert** übernommen (PNOG-BE, S. 54–55 und 111–112; [[pnog-beschlussempfehlung-2026-12-09]]). Bis zur Verkündung im Bundesgesetzblatt gelten die heutigen Werte: 12,5 / 27 / 47,5 / 70 / 90 (§ 15 Abs. 3 SGB XI).
 
 ## Kurz gesagt
 
-Der Entwurf dreht an **zwei Schrauben gleichzeitig**. Erstens steigen die Schwellenwerte für die Pflegegrade 1, 2 und 3 (PNOG-RefE, Art. 1 Nr. 16, S. 31–32). Zweitens braucht man in den Modulen 1, 4 und 6 mehr Einzelpunkte, um dieselben gewichteten Punkte zu bekommen (PNOG-RefE, Art. 1 Nr. 89, S. 63–64). Beides zusammen macht es schwerer, einen Pflegegrad zu erreichen. Geplanter Stichtag: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Der Entwurf dreht an **zwei Schrauben gleichzeitig**. Erstens steigen die Schwellenwerte für die Pflegegrade 1, 2 und 3 (PNOG-RefE, Art. 1 Nr. 16, S. 31–32). Zweitens braucht man in den Modulen 1, 4 und 6 mehr Einzelpunkte, um dieselben gewichteten Punkte zu bekommen (PNOG-RefE, Art. 1 Nr. 89, S. 63–64). Beides zusammen macht es schwerer, einen Pflegegrad zu erreichen. Geplanter Stichtag: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 ## Schraube 1: Die Schwellenwerte (§ 15 Abs. 3 Satz 4)
 
@@ -267,40 +267,40 @@ Für die private Pflegepflichtversicherung (Medicproof) nennt die Studie für 20
 
 > [!warning] Einordnung
 > - Die Simulation rechnet vorhandene Gutachten von 2024 um. Sie sagt nicht, wie sich Anträge und Begutachtungen nach einer Reform tatsächlich verhalten.
-> - Die simulierten niedrigeren Pflegegrade bei Höherstufungsgutachten (5 bzw. 10 Prozent) berücksichtigen den geplanten Bestandsschutz nach § 142b nicht; die Studie ist älter als der Entwurf. Siehe [[pnog-uebergang-und-bestandsschutz]].
+> - Die simulierten niedrigeren Pflegegrade bei Höherstufungsgutachten (5 bzw. 10 Prozent) berücksichtigen den Bestandsschutz nach § 142b nicht; die Studie ist älter als der Entwurf. In der Ausschussfassung schützt § 142b den alten Pflegegrad auch bei Höherstufungen dauerhaft (PNOG-BE, Begründung S. 170). Siehe [[pnog-uebergang-und-bestandsschutz]].
 > - Der Entwurf zitiert die Studie mit eigenen Seitenzahlen (16, 17, 33, 94). Diese wurden hier nicht einzeln mit der PDF-Zählung abgeglichen.
 
 Mehr zur Studie: [[pflegepraevalenz]], [[quelle-iges-pflegepraevalenz]].
 
 ## Stichtag und Übergang
 
-| Frage | Antwort laut Entwurf | Fundstelle |
+| Frage | Antwort laut Entwurf und Ausschussfassung | Fundstelle |
 |---|---|---|
-| Ab wann? | 1. Januar 2027 | Art. 11 Abs. 1, S. 72; Überschrift § 142b, S. 62 |
+| Ab wann? | 1. Januar 2027 | Art. 11 Abs. 1, S. 72; Überschrift § 142b, S. 62; PNOG-BE, Art. 15 Abs. 1, S. 143 |
 | Welches Recht gilt für einen Antrag? | Das Recht zum **Zeitpunkt der Antragstellung** | § 142b Abs. 1, S. 62 |
 | Und bei Wiederholungsbegutachtungen? | Der **Tag der Begutachtung** | § 142b Abs. 1, S. 62 |
-| Was ist mit bestehenden Pflegegraden? | Bestandsschutz: kein Verlust allein wegen der neuen Schwellen und der neuen Anlage 2 | § 142b Abs. 2, S. 62 |
+| Was ist mit bestehenden Pflegegraden? | Bestandsschutz: kein Verlust allein wegen der neuen Schwellen und der neuen Anlage 2 – laut Ausschussfassung bei allen künftigen Einstufungen, also dauerhaft | § 142b Abs. 2, S. 62; PNOG-BE, S. 108 |
 
 Alle Einzelheiten: [[pnog-uebergang-und-bestandsschutz]].
 
 ## Für die Beratung
 
 - **Heute gilt altes Recht.** Niemand darf jetzt schon nach den neuen Werten eingestuft werden.
-- **Das Antragsdatum kann entscheiden.** Nach dem Entwurf gilt für einen Antrag das Recht am Tag der Antragstellung (§ 142b Abs. 1). Der Entwurf selbst rechnet mit „Vorzieheffekten“ (PNOG-RefE, S. 236). Ob das Gesetz so und zu diesem Datum kommt, ist offen.
+- **Das Antragsdatum kann entscheiden.** Nach dem Entwurf gilt für einen Antrag das Recht am Tag der Antragstellung (§ 142b Abs. 1). Der Entwurf selbst rechnet mit „Vorzieheffekten“ (PNOG-RefE, S. 236). Ob das Gesetz rechtzeitig verkündet wird, ist offen.
 - **Besonders betroffen wären** Menschen mit geringen Einschränkungen in Modul 4 (3 oder 8 bis 9 Einzelpunkte) und Menschen knapp über einer heutigen Schwelle. Siehe [[schwellenwert-effekt]].
 - **Bestehende Pflegegrade nicht verunsichern.** Der Entwurf sieht keine Neubegutachtung nur wegen der Reform vor (PNOG-RefE, S. 236).
 - **Rechnen üben mit beiden Tabellen:** [[berechnung-des-pflegegrads]], [[sgb-xi-anlagen-1-und-2]].
 
 > [!warning] Offen
-> - Kommt das Gesetz in dieser Form? Das Einigungspapier vom 03.12.2026 nennt die Schwellenwerte nicht. Daraus folgt weder, dass sie bleiben, noch dass sie geändert wurden. Siehe [[pnog-einigung-2026-12-03]].
+> - Kommt das Gesetz in dieser Form? Die Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026 übernimmt Schwellenwerte und Anlage 2 unverändert. Gesetz sind sie erst nach Verkündung. Siehe [[pnog-beschlussempfehlung-2026-12-09]].
 > - Wie werden die Begutachtungs-Richtlinien (BRi) angepasst? Die geltende BRi enthält die alten Tabellen.
-> - Die vorliegende Entwurfsdatei heißt „referententwurf_alt“. Es kann neuere Fassungen geben. Siehe [[quelle-pnog-referentenentwurf]].
 
 ## Verwandte Seiten
 
 - [[pnog-uebersicht]] – das Gesetz im Überblick
 - [[pnog-uebergang-und-bestandsschutz]] – § 142b
 - [[pnog-paragrafen-synopse]] – alle begutachtungsrelevanten Änderungen
+- [[pnog-beschlussempfehlung-2026-12-09]] – Fassung des Gesundheitsausschusses
 - [[pnog-einigung-2026-12-03]] – Einigungspapier
 - [[sgb-xi-15]], [[sgb-xi-anlagen-1-und-2]] – geltendes Recht
 - [[pflegegrade-und-schwellenwerte]], [[berechnung-des-pflegegrads]], [[schwellenwert-effekt]]
@@ -308,6 +308,7 @@ Alle Einzelheiten: [[pnog-uebergang-und-bestandsschutz]].
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Art. 1 Nr. 16 (S. 54–55), Nr. 85 (S. 108), Nr. 88 (S. 111–112), Art. 15 (S. 143); Begründung S. 170
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf): Vorblatt (S. 4–5), Art. 1 Nr. 16 (S. 31–32), Art. 1 Nr. 86 (S. 62), Art. 1 Nr. 89 (S. 63–64), Art. 11 (S. 72), Begründung Allgemeiner Teil (S. 81–82), Begründung zu Nr. 16 (S. 191), zu Nr. 86 (S. 236), zu Nr. 89 (S. 238–239)
 - [§ 15 SGB XI](../../raw/sgb_xi/sgb_xi_par_15.md) und [Anlage 2 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_2.md), Abruf 07.12.2026
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), S. 2

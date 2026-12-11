@@ -2,8 +2,8 @@
 typ: recht
 titel: § 140 SGB XI – Anzuwendendes Recht und Überleitung in die Pflegegrade
 kurz: § 140 regelte 2017 die Überleitung von Pflegestufen in Pflegegrade ohne neue Begutachtung und schützt den übergeleiteten Pflegegrad bis heute.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_140.md]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_140.md]
 tags: [recht, sgb-xi, ueberleitung, pflegestufe, bestandsschutz]
 pnog: nein
 ---
@@ -53,8 +53,9 @@ Zum 1. Januar 2017 wurden aus drei Pflegestufen fünf Pflegegrade. § 140 hat al
 - [[sgb-xi-15]] – die Pflegegrade
 - [[rueckstufung]], [[wiederholungsbegutachtung]], [[hoeherstufungsantrag]]
 - [[urteile-rueckstufung-und-aufhebung]]
-- [[pnog-uebergang-und-bestandsschutz]] – der PNOG-Entwurf plant mit § 142b eine eigene, neue Übergangsregel; § 140 selbst wird im Entwurf nicht geändert (im Entwurf keine Änderung gefunden)
+- [[pnog-uebergang-und-bestandsschutz]] – der PNOG-Entwurf plant mit § 142b eine eigene, neue Übergangsregel; § 140 selbst wird im Entwurf nicht geändert (im Entwurf keine Änderung gefunden). In der Ausschussfassung stellt § 142b Abs. 2 klar, dass § 140 Abs. 3 unberührt bleibt (PNOG-BE, S. 108)
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf), S. 108 (§ 142b Abs. 2 Satz 2)
 - [§ 140 SGB XI](../../raw/sgb_xi/sgb_xi_par_140.md), Abruf 07.12.2026

@@ -2,7 +2,7 @@
 typ: konzept
 titel: Schwellenwert-Effekt – Häufungen an den Pflegegrad-Grenzen
 kurz: Was die WIdO-Studie 2026 zu Häufungen direkt über den Schwellenwerten und zu Widersprüchen knapp darunter zeigt – mit Zahlen und Folgen für die Beratung.
-stand: 2026-12-08
+stand: 2026-12-11
 quellen: [raw/studien/wido_pflegebegutachtung.pdf]
 tags: [widerspruch, schwellenwert, bunching, statistik, wido, pnog]
 pnog: ja
@@ -236,8 +236,8 @@ Die folgenden Punkte sind **Ableitungen** aus den Zahlen. Sie stehen so nicht in
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Angaben stammen aus der WIdO-Studie. Sie beziehen sich auf den Referentenentwurf vom 5. Juni 2026. Den aktuellen Stand zeigen [[pnog-schwellenwerte]] und [[pnog-einigung-2026-12-03]].
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Angaben stammen aus der WIdO-Studie. Sie beziehen sich auf den Referentenentwurf vom 5. Juni 2026. Den aktuellen Stand zeigen [[pnog-schwellenwerte]] und [[pnog-beschlussempfehlung-2026-12-09]]: Der Gesundheitsausschuss hat Schwellen und Anlage 2 am 09.12.2026 unverändert übernommen.
 
 Der Entwurf will die Schwellen für Neuanträge und Höherstufungen in den Pflegegraden 1 bis 3 anheben. Vorbild ist der Vorschlag des Expertenbeirats von 2013 (WIdO 2026, S. 7).
 

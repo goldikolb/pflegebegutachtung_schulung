@@ -2,7 +2,7 @@
 typ: konzept
 titel: Das Widerspruchsverfahren gegen den Pflegegrad-Bescheid
 kurz: Frist und Form, Ablauf bei Kasse und MD (Abhilfe, Widerspruchsgutachten, Ausschuss, Bescheid), Klage, private Versicherung, Risiken und „Wann was?“.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/secret/Kursunterlage Pflegeversicherung Pflegebegutachtung, raw/studien/wido_pflegebegutachtung.pdf, raw/md_bund/Dienstleistiung_Richtlinien.pdf, raw/md_bund/kqp/KQP_Verfahrenshandbuch_2026.pdf, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/urteile, raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf]
 tags: [widerspruch, verfahren, widerspruchsgutachten, widerspruchsausschuss, klage, einwendung, beschwerde, hoeherstufung]
 pnog: ja
@@ -256,8 +256,8 @@ Bescheid der Pflegekasse liegt vor
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Der PNOG-Entwurf regelt das Widerspruchsverfahren nicht neu. Er ändert aber die Schwellenwerte (geplant: 15 / 30 / 50 / 70 / 90) und die Punktbereiche der Module 1, 4 und 6 (PNOG-RefE, S. 31–32, 63–64). Siehe [[pnog-schwellenwerte]].
+> [!warning] PNOG: noch nicht in Kraft
+> Der PNOG-Entwurf regelt das Widerspruchsverfahren nicht neu. Er ändert aber die Schwellenwerte (geplant: 15 / 30 / 50 / 70 / 90) und die Punktbereiche der Module 1, 4 und 6 (PNOG-RefE, S. 31–32, 63–64). Der Gesundheitsausschuss hat Schwellen und Anlage 2 am 09.12.2026 unverändert übernommen ([[pnog-beschlussempfehlung-2026-12-09]]). Siehe [[pnog-schwellenwerte]].
 > Für Widersprüche gegen Bescheide über Anträge bis 31.12.2026 nennt der Entwurf keine eigene Regel. Die Seite [[pnog-uebergang-und-bestandsschutz]] leitet ab, dass dann das alte Recht maßgeblich bleibt; das steht so nicht im Entwurf.
 
 ## Verwandte Seiten

@@ -2,8 +2,8 @@
 typ: konzept
 titel: Ablauf der Begutachtung – vom Antrag bis zum Bescheid
 kurz: Schritt für Schritt vom Antrag bei der Pflegekasse über Auftrag, Termin und Gutachten bis zum Bescheid – wer macht was und wann.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
 tags: [ablauf, verfahren, pflegekasse, medizinischer-dienst, bescheid]
 pnog: ja
 ---
@@ -164,12 +164,12 @@ Leistungen gibt es ab Antragstellung, frühestens ab dem Zeitpunkt, zu dem die V
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - **Plausibilitätskontrolle vor der Begutachtung.** Die Richtlinien sollen regeln, in welchen Fällen vor der Begutachtung der tatsächliche Bedarf erfragt wird. Die Person soll zu den Erfolgsaussichten beraten werden und den Antrag zurücknehmen können. Bei Rücknahme entfällt die Begutachtung (PNOG-RefE, S. 33, § 18 Abs. 1 neu). Nach der Begründung bleibt das Recht auf Begutachtung unangetastet (PNOG-RefE, S. 194).
 - **Hinweis auf fehlende Mitwirkung.** Der MD soll frühzeitig über die möglichen Folgen fehlender Mitwirkung informieren (PNOG-RefE, S. 33, § 18a Abs. 2 Satz 3 neu).
-- **Neuer Gutachtenabschnitt.** Das Gutachten soll zusätzlich die wichtigsten Einschränkungen und die Schwerpunkte der pflegerischen Versorgung in einem eigenen Abschnitt nennen, bei Anträgen ab dem 1. Januar 2029 (PNOG-RefE, S. 34, § 18b Abs. 1 Nr. 3 neu; S. 62, § 142c).
+- **Neuer Gutachtenabschnitt.** Das Gutachten soll zusätzlich die wichtigsten Einschränkungen und die Schwerpunkte der pflegerischen Versorgung in einem eigenen Abschnitt nennen, laut Entwurf bei Anträgen ab dem 1. Januar 2029 (PNOG-RefE, S. 34, § 18b Abs. 1 Nr. 3 neu; S. 62, § 142c). **Ausschussfassung:** bei Anträgen ab dem **1. Juli 2028**, weil die Pflegebegleitung früher startet (PNOG-BE, S. 58 und 109).
 
 Mehr: [[pnog-uebersicht]], [[pnog-paragrafen-synopse]].
 
@@ -187,3 +187,4 @@ Mehr: [[pnog-uebersicht]], [[pnog-paragrafen-synopse]].
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), Kapitel 3.1 bis 3.2.5, S. 19–30.
 - SGB XI: [§ 18](../../raw/sgb_xi/sgb_xi_par_18.md), [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md), [§ 18b](../../raw/sgb_xi/sgb_xi_par_18b.md), [§ 18c](../../raw/sgb_xi/sgb_xi_par_18c.md), [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md).
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 33–35, 62, 194.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

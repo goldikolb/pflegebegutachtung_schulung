@@ -2,8 +2,8 @@
 typ: konzept
 titel: Fristen im Begutachtungsverfahren
 kurz: Alle Bearbeitungs- und Begutachtungsfristen (3, 5, 10, 20, 25 Arbeitstage), ihre Auslöser, Verzögerungsgründe und die 70-Euro-Zahlung.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
 tags: [fristen, verfahren, pflegekasse, eilbegutachtung, verzoegerung]
 pnog: ja
 ---
@@ -174,10 +174,10 @@ Bei einem Abbruch sind die Gründe zu erläutern (BRi 2026, S. 41). Laut Vorwort
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
-- **25-Tage-Frist soll vier Monate ausgesetzt werden.** Die Frist nach § 18c Abs. 1 Satz 1 soll vom 1. Januar 2027 bis zum 30. April 2027 „unbeachtlich“ sein. Ausnahme: Bei „besonders dringlichem Entscheidungsbedarf“ bleibt es bei 25 Arbeitstagen. Die Kriterien dafür soll der Spitzenverband Bund der Pflegekassen entwickeln (PNOG-RefE, S. 62, § 142b Abs. 3). Grund laut Begründung: erwartete „Vorzieheffekte“ durch die geänderten Schwellenwerte (PNOG-RefE, S. 236).
+- **25-Tage-Frist soll vier Monate ausgesetzt werden.** Die Frist nach § 18c Abs. 1 Satz 1 soll vom 1. Januar 2027 bis zum 30. April 2027 „unbeachtlich“ sein. Ausnahme: Bei „besonders dringlichem Entscheidungsbedarf“ bleibt es bei 25 Arbeitstagen. Die Kriterien dafür soll der Spitzenverband Bund der Pflegekassen entwickeln (PNOG-RefE, S. 62, § 142b Abs. 3). Grund laut Begründung: erwartete „Vorzieheffekte“ durch die geänderten Schwellenwerte (PNOG-RefE, S. 236). **Ausschussfassung:** War die Frist schon vor dem 1. Januar 2027 überschritten, läuft die Zusatzzahlung nach § 18c Abs. 5 auch in diesen vier Monaten weiter (PNOG-BE, S. 109; Begründung S. 171).
 - **70-Euro-Zahlung.** In § 18c Abs. 5 Satz 2 soll „und solange“ eingefügt werden (PNOG-RefE, S. 35). Laut Begründung soll damit klar sein: Auch nach Fristablauf ist keine Zahlung fällig, solange ein nicht zu vertretender Verzögerungsgrund die weitere Verzögerung verursacht (PNOG-RefE, S. 197).
 
 Mehr: [[pnog-uebersicht]], [[pnog-uebergang-und-bestandsschutz]], [[pnog-paragrafen-synopse]].
@@ -194,3 +194,4 @@ Mehr: [[pnog-uebersicht]], [[pnog-uebergang-und-bestandsschutz]], [[pnog-paragra
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), Kapitel 3.1 (S. 19–21), 3.2.3 (S. 26–27), 3.3 (S. 32–33), 5.4 (S. 41), 7.1.4 (S. 224), Formular S. 226.
 - SGB XI: [§ 18](../../raw/sgb_xi/sgb_xi_par_18.md) Abs. 1 und 3, [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md) Abs. 5 bis 7, [§ 18b](../../raw/sgb_xi/sgb_xi_par_18b.md) Abs. 4, [§ 18c](../../raw/sgb_xi/sgb_xi_par_18c.md) Abs. 1, 5 und 6, [§ 18d](../../raw/sgb_xi/sgb_xi_par_18d.md) Abs. 4, [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md) Abs. 1.
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 35, 62, 197, 236.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

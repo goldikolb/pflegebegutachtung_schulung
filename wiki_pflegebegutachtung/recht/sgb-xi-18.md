@@ -2,8 +2,8 @@
 typ: recht
 titel: § 18 SGB XI – Beauftragung der Begutachtung
 kurz: Die Pflegekasse beauftragt den Medizinischen Dienst binnen drei Arbeitstagen. Das PNOG plant eine Plausibilitätskontrolle vor der Begutachtung.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_18.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_18.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, beauftragung, fristen, gutachter, pnog]
 pnog: ja
 ---
@@ -41,10 +41,10 @@ Alle Fristen des Verfahrens: [[fristen]].
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Fundstelle: Artikel 1 Nummer 18 (PNOG-RefE, S. 33). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstelle: Artikel 1 Nummer 18 (PNOG-RefE, S. 33). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
@@ -78,5 +78,6 @@ Fundstelle: Artikel 1 Nummer 18 (PNOG-RefE, S. 33). Geplantes Inkrafttreten: 1. 
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - [§ 18 SGB XI](../../raw/sgb_xi/sgb_xi_par_18.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 18 (S. 33), Art. 1 Nr. 62 (S. 55), Begründung (S. 193–194)

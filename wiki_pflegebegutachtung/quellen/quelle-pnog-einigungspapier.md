@@ -2,8 +2,8 @@
 typ: quelle
 titel: Quelle – Einigungspapier zum PNOG vom 3. Dezember 2026
 kurz: Steckbrief des zweiseitigen, nicht amtlichen Einigungspapiers zum PNOG: Herkunft, sechs Punkte zu Leistungen, Verlässlichkeit. Nichts zu Schwellenwerten.
-stand: 2026-12-07
-quellen: [raw/pnog/aenderungen_referentenentwurf_vorl.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/pnog/aenderungen_referentenentwurf_vorl.pdf]
 tags: [quelle, pnog, einigungspapier, leistungen]
 pnog: ja
 ---
@@ -11,7 +11,7 @@ pnog: ja
 # Quelle – Einigungspapier zum PNOG vom 3. Dezember 2026
 
 > [!warning] Inoffiziell und nicht verabschiedet
-> Das Papier ist kein Gesetz und kein amtlich veröffentlichter Text. Es gibt einen Verhandlungsstand wieder (PNOG-Einigung, S. 1). Stand 07.12.2026 ist das PNOG nicht beschlossen.
+> Das Papier ist kein Gesetz und kein amtlich veröffentlichter Text. Es gibt einen Verhandlungsstand wieder (PNOG-Einigung, S. 1). Die amtliche Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026 hat alle Punkte übernommen ([[quelle-pnog-beschlussempfehlung]]). Stand 11.12.2026 ist das PNOG noch nicht in Kraft.
 
 ## Kurz gesagt
 
@@ -67,19 +67,20 @@ Gut lesbar. Die Tabelle zur Verhinderungspflege steht im extrahierten Text am En
 
 ## Offene Fragen an die Quelle
 
-> [!warning] Offen
-> - Bleiben die Regelungen zur Begutachtung aus dem Entwurf unverändert? Das Papier schweigt dazu.
-> - Was gilt für Menschen, die erst ab 2027 Pflegegrad 1 erhalten? Punkt 3 nennt nur Bestandsfälle.
-> - Verschieben sich mit dem früheren Start der Pflegebegleitung (1. Juli 2028) auch die Daten in § 18b, § 142c und § 144 Abs. 4 des Entwurfs?
-> - In der Einleitung steht „Entlastungsbetrag/Sozialraumbudget“. Punkt 2 nennt nur den Entlastungsbetrag. Was aus dem Sozialraumbudget des Entwurfs wird, sagt das Papier nicht ausdrücklich.
+> [!tip] Durch die Beschlussempfehlung vom 09.12.2026 beantwortet
+> - Begutachtung: Schwellenwerte, Anlage 2 und Verfahren bleiben wie im Entwurf; der Bestandsschutz wird erweitert (PNOG-BE, S. 54–59, 108–112).
+> - Neue Fälle mit Pflegegrad 1 ab 2027 erhalten keinen Entlastungsbetrag (PNOG-BE, Begründung S. 167).
+> - § 18b und § 142c gelten ab 1. Juli 2028, die alten Pflegeberatungs-Richtlinien (§ 144 Abs. 4) bis 30. Juni 2028 (PNOG-BE, S. 58–59, 109–110).
+> - Das Sozialraumbudget entfällt; es bleibt beim Entlastungsbetrag (PNOG-BE, S. 82).
 
 ## Verwandte Seiten
 
 - [[pnog-einigung-2026-12-03]] – der Inhalt Punkt für Punkt
 - [[pnog-uebersicht]], [[pnog-schwellenwerte]], [[pnog-uebergang-und-bestandsschutz]], [[pnog-paragrafen-synopse]]
-- [[quelle-pnog-referentenentwurf]], [[quelle-sgb-xi]]
+- [[quelle-pnog-beschlussempfehlung]], [[quelle-pnog-referentenentwurf]], [[quelle-sgb-xi]]
 - [[leistungen-nach-pflegegrad]]
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 66–70, 82, 110, 113–114, 144; Begründung S. 163–171
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), S. 1–2

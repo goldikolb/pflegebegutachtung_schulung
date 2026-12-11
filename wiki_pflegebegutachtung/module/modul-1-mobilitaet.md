@@ -2,7 +2,7 @@
 typ: modul
 titel: Modul 1 – Mobilität
 kurz: Alle fünf Kriterien von Modul 1 mit Stufen, Punkten, Abgrenzungen, Beispielen und der besonderen Bedarfskonstellation.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/sgb_xi/sgb_xi_par_15.md, raw/pnog/referententwurf_alt.pdf]
 tags: [modul, mobilitaet, modul-1, kriterien, punkte, besondere-bedarfskonstellation]
 pnog: ja
@@ -277,8 +277,8 @@ Fragen an Angehörige, um Modul 1 gut vorzubereiten:
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Angaben stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Angaben stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 Der Referentenentwurf ersetzt die Anlage 2 SGB XI (PNOG-RefE, Nr. 89, S. 63). Für Modul 1 ändern sich zwei Punktbereiche:
 

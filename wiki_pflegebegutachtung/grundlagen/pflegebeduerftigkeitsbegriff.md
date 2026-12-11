@@ -2,7 +2,7 @@
 typ: konzept
 titel: Der Pflegebedürftigkeitsbegriff (§ 14 SGB XI)
 kurz: Wer gilt als pflegebedürftig? Definition, sechs Bereiche, Dauer von sechs Monaten und was bei der Feststellung nicht zählt.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/sgb_xi/sgb_xi_par_14.md, raw/sgb_xi/sgb_xi_par_15.md, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
 tags: [grundlagen, pflegebeduerftigkeit, sgb-xi-14, definition]
 pnog: ja
@@ -105,8 +105,8 @@ Bei Kindern wird der Pflegegrad durch einen Vergleich mit altersentsprechend ent
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf zum PNOG. Sie sind **kein geltendes Recht**. Ob das Einigungspapier vom 03.12.2026 daran etwas ändert, steht auf [[pnog-einigung-2026-12-03]].
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf zum PNOG. Sie sind **kein geltendes Recht**. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 | Thema | Geltendes Recht | PNOG-RefE | Beleg |
 |---|---|---|---|

@@ -2,8 +2,8 @@
 typ: konzept
 titel: Höherstufungsantrag
 kurz: Antrag auf einen höheren Pflegegrad bei Verschlechterung – was geprüft wird, welche Begutachtungsart möglich ist und warum auch eine Rückstufung droht.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
 tags: [antragsarten, hoeherstufung, aenderungsantrag, telefoninterview]
 pnog: ja
 ---
@@ -128,11 +128,11 @@ Siehe [[widerspruchsverfahren]].
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - **Plausibilitätskontrolle.** Ob die geplante Bedarfsabfrage vor der Begutachtung auch bei Höherstufungsanträgen gilt, soll der Medizinische Dienst Bund entscheiden (PNOG-RefE, S. 194).
-- **Bestandsschutz.** Der bisherige Pflegegrad soll nicht allein wegen der geänderten Schwellenwerte und der neuen Bewertungssystematik verloren gehen (PNOG-RefE, S. 62, § 142b Abs. 2). Ein Verlust, zu dem es auch nach altem Recht gekommen wäre, bleibt laut Begründung möglich (PNOG-RefE, S. 236).
+- **Bestandsschutz.** Der bisherige Pflegegrad soll nicht allein wegen der geänderten Schwellenwerte und der neuen Bewertungssystematik verloren gehen (PNOG-RefE, S. 62, § 142b Abs. 2). Ein Verlust, zu dem es auch nach altem Recht gekommen wäre, bleibt laut Begründung möglich (PNOG-RefE, S. 236). **Ausschussfassung:** Der Schutz gilt auch für „künftige weitere Einstufungen“, ist zeitlich nicht begrenzt und bleibt auch nach einer Höherstufung und beim Kassenwechsel bestehen (PNOG-BE, S. 108–109; Begründung S. 170–171). Wichtig für Höherstufungen: Der **alte** Pflegegrad bleibt als Untergrenze geschützt, der **neu erreichte** höhere Pflegegrad nicht (PNOG-BE, Begründung S. 170). Für den Aufstieg selbst gelten bei Anträgen ab 2027 die neuen Schwellen: Wer mit Pflegegrad 2 nach altem Recht 2027 auf 47,5 Punkte kommt, bleibt bei Pflegegrad 2; Pflegegrad 3 gibt es erst ab 50 Punkten ([[pnog-uebergang-und-bestandsschutz]], Beispiel E).
 - **Maßgebliches Recht.** Es soll das Recht gelten, das bei Antragstellung gilt (PNOG-RefE, S. 62, § 142b Abs. 1).
 
 Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-schwellenwerte]], [[pnog-uebersicht]].
@@ -150,3 +150,4 @@ Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-schwellenwerte]], [[pnog-ueb
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 22 (Fußnote 3), S. 30–31 (Kapitel 3.2.6, 3.2.7), S. 44, S. 46, S. 98, S. 143 (F 9), S. 221–224 (Kapitel 7.1).
 - SGB XI: [§ 18c](../../raw/sgb_xi/sgb_xi_par_18c.md) Abs. 1, [§ 18d](../../raw/sgb_xi/sgb_xi_par_18d.md) Abs. 3, [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md) Abs. 1, [§ 142a](../../raw/sgb_xi/sgb_xi_par_142a.md) Abs. 2 und 4.
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 62, 194, 236.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

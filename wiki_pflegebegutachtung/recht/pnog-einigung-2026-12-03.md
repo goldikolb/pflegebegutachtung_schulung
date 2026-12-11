@@ -2,8 +2,8 @@
 typ: recht
 titel: PNOG – Einigungspapier vom 3. Dezember 2026
 kurz: Nicht amtliches Einigungspapier zum PNOG Punkt für Punkt: Verhinderungspflege, Entlastungsbetrag, Pflegegrad 1, Pflegegeld. Nichts zu Schwellenwerten.
-stand: 2026-12-07
-quellen: [raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/pnog/referententwurf_alt.pdf]
 tags: [pnog, einigungspapier, leistungen, verhinderungspflege, entlastungsbetrag, pflegegrad-1, pflegegeld, pflegebegleitung]
 pnog: ja
 ---
@@ -11,7 +11,10 @@ pnog: ja
 # PNOG – Einigungspapier vom 3. Dezember 2026
 
 > [!warning] Inoffiziell und nicht verabschiedet
-> Das Papier gibt einen **Verhandlungsstand** wieder. Es ist kein Gesetz und kein amtlicher Gesetzestext. Laut Deckblatt war „eine amtliche Veröffentlichung als Einigungspapier … zum Zeitpunkt der Aufbereitung nicht bestätigt“ (PNOG-Einigung, S. 1). Stand 07.12.2026 ist das PNOG nicht beschlossen.
+> Das Papier gibt einen **Verhandlungsstand** wieder. Es ist kein Gesetz und kein amtlicher Gesetzestext. Laut Deckblatt war „eine amtliche Veröffentlichung als Einigungspapier … zum Zeitpunkt der Aufbereitung nicht bestätigt“ (PNOG-Einigung, S. 1). 
+
+> [!tip] Bestätigt durch die Beschlussempfehlung
+> Der Gesundheitsausschuss hat alle sechs Punkte am 09.12.2026 in die Gesetzesfassung übernommen (PNOG-BE; [[pnog-beschlussempfehlung-2026-12-09]]). Stand 11.12.2026 ist das PNOG noch nicht in Kraft.
 
 ## Kurz gesagt
 
@@ -55,8 +58,8 @@ Pflegegrad 1 kommt in der Tabelle nicht vor.
 - Pflegebedürftige des Pflegegrades 1, die **im Jahr 2026 Anspruch** auf den Entlastungsbetrag nach § 45b hatten, behalten ihn „in der oben genannten Form“ bis einschließlich **30.06.2028**, also bis zur Einführung der Pflegebegleitung ab 01.07.2028 (PNOG-Einigung, Nr. 3).
 - Das Papier fasst zusammen: „Bestandsfälle in Pflegegrad 1 erhalten Bestandsschutz“ (PNOG-Einigung, Nr. 3).
 
-> [!warning] Offen
-> Was für Menschen gilt, die **erst ab 2027** Pflegegrad 1 bekommen, sagt das Papier nicht ausdrücklich. Punkt 3 nennt nur die Bestandsfälle. Der Entwurf sieht für Pflegegrad 1 die Streichung des Entlastungsbetrags vor (PNOG-RefE, S. 5 und 82).
+> [!tip] Geklärt durch die Beschlussempfehlung
+> Das Papier sagte nicht ausdrücklich, was für Menschen gilt, die **erst ab 2027** Pflegegrad 1 bekommen. Die Ausschussfassung klärt es: Der Entlastungsbetrag gilt nur noch für Pflegegrad 2 bis 5. Nur wer am 31.12.2026 Pflegegrad 1 hatte, behält ihn bis 30.06.2028 (§ 45b und § 144 Abs. 8; PNOG-BE, S. 82, 110; Begründung S. 167).
 
 ### 4. Pflegegeld
 
@@ -82,20 +85,20 @@ Pflegegrad 1 kommt in der Tabelle nicht vor.
 | Pflegegrad 1 | Entlastungsbetrag entfällt; Zuschuss im Heim nur noch für Bestandsfälle (PNOG-RefE, S. 82; § 144 Abs. 7, S. 62–63) | Bestandsfälle behalten den Entlastungsbetrag bis 30.06.2028 (Nr. 3) |
 | Pflegehilfsmittel zum Verbrauch | § 40 Abs. 2 wird gestrichen (PNOG-RefE, Art. 1 Nr. 33, S. 42–43); laut Begründung können sie im Umfang des neuen Entlastungsbudgets über das Pflegegeld bezogen werden (PNOG-RefE, S. 172) | bleiben für Pflegebedürftige bis zur Vollendung des 25. Lebensjahrs (Nr. 5) |
 | Start der Pflegebegleitung | Anspruch „ab dem 1. Januar 2029“ (PNOG-RefE, Art. 1 – § 7c Abs. 1 neu, S. 16; Begründung S. 192) | 1. Juli 2028 (Nr. 6) |
-| Schwellenwerte, Anlage 2, § 142b | Anhebung und Bestandsschutz, siehe [[pnog-schwellenwerte]] | **nicht erwähnt** |
+| Schwellenwerte, Anlage 2, § 142b | Anhebung und Bestandsschutz, siehe [[pnog-schwellenwerte]] | **nicht erwähnt** (Ausschussfassung: Schwellen und Anlage 2 unverändert, Bestandsschutz erweitert) |
 
 > [!warning] Widerspruch zwischen Quellen
-> Entwurf und Einigungspapier weichen bei Überbrückungsbudget, Verhinderungspflege, Entlastungsbetrag, Pflegehilfsmitteln und beim Startdatum der Pflegebegleitung voneinander ab. Das Papier ist jünger. Es ist aber nicht amtlich und enthält keinen Gesetzestext. Was gilt, steht erst im beschlossenen Gesetz.
+> Entwurf und Einigungspapier weichen bei Überbrückungsbudget, Verhinderungspflege, Entlastungsbetrag, Pflegehilfsmitteln und beim Startdatum der Pflegebegleitung voneinander ab. Die amtliche Beschlussempfehlung vom 09.12.2026 folgt in allen diesen Punkten dem Einigungspapier. Konkrete Beträge: [[leistungen-nach-pflegegrad]]. Was gilt, steht erst im verkündeten Gesetz.
 
 ## Bedeutung für die Begutachtung
 
 - **Direkt: keine.** Das Papier ändert nichts an Pflegebedürftigkeitsbegriff, Modulen, Punkten oder Verfahren.
 - **Indirekt:** Der Pflegegrad entscheidet über die Höhe der Verhinderungspflege (Tabelle oben). Und Pflegegrad 1 würde für Neufälle weniger Leistungen bringen. Dadurch wird die Schwelle zu Pflegegrad 2 für Ratsuchende noch wichtiger. Nach dem Entwurf läge sie bei 30 statt 27 Punkten ([[pnog-schwellenwerte]]).
-- **Daten:** Wenn die Pflegebegleitung schon am 1. Juli 2028 startet, passen die Daten „1. Januar 2029“ in § 18b und § 142c des Entwurfs nicht mehr dazu. Das Papier sagt dazu nichts ([[sgb-xi-18b]]).
+- **Daten:** Weil die Pflegebegleitung schon am 1. Juli 2028 startet, hat der Gesundheitsausschuss die Daten in § 18b und § 142c auf den 1. Juli 2028 vorgezogen (PNOG-BE, S. 58–59, 109; [[sgb-xi-18b]]).
 
 ## Für die Beratung
 
-- Aussagen aus diesem Papier nur mit dem Zusatz „Verhandlungsstand, nicht amtlich“ weitergeben.
+- Für Beträge und Daten die Beschlussempfehlung zitieren, nicht dieses Papier ([[pnog-beschlussempfehlung-2026-12-09]]).
 - Keine Leistungsbeträge für 2027 zusagen, bevor das Gesetz im Bundesgesetzblatt steht.
 - Leistungen nach geltendem Recht: [[leistungen-nach-pflegegrad]].
 
@@ -107,5 +110,6 @@ Pflegegrad 1 kommt in der Tabelle nicht vor.
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 66–70, 82, 110, 113–114, 144; Begründung S. 163–171
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), S. 1–2
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf): Vorblatt (S. 5), § 7c neu (S. 16), Art. 1 Nr. 29, 30, 32, 33, 41 (S. 39–46), Art. 1 Nr. 87 (S. 62–63), Art. 11 (S. 72), Begründung (S. 82, 172, 192)

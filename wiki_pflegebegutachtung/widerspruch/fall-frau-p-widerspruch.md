@@ -2,8 +2,8 @@
 typ: fall
 titel: Fall Frau P. – der Widerspruch Schritt für Schritt
 kurz: Fallanalyse: Wie aus 12,5 Punkten (Pflegegrad 1) mit den eigenen Worten des Gutachtens 37,5 Punkte (Pflegegrad 2) werden. Mit Nachrechnung und Musteraufbau.
-stand: 2026-12-07
-quellen: [raw/dummy_gutachten/widerspruch_p_frau_20260626.pdf, raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/dummy_gutachten/widerspruch_p_frau_20260626.pdf, raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
 tags: [widerspruch, fall, frau-p, modul-3, modul-5, modul-6, schwellenwert, muster]
 pnog: ja
 pflegegrad: 1
@@ -203,7 +203,7 @@ Was man noch besser machen kann:
 
 ## Änderung durch das PNOG
 
-**Entwurf, noch nicht verabschiedet.**
+**PNOG, noch nicht in Kraft (Stand 11.12.2026).**
 
 Der Entwurf ändert zwei Dinge zugleich (PNOG-RefE, Art. 1 Nr. 16, S. 31–32, und Nr. 89, S. 63–64):
 
@@ -223,8 +223,8 @@ Neu gerechnet mit beiden Änderungen (eigene Rechnung des Wikis):
 > Nach dem Entwurf hätte Frau P. mit demselben Gutachten **gar keinen Pflegegrad**. Selbst ein vollständig erfolgreicher Widerspruch hätte nur Pflegegrad 1 gebracht, weil die 10 Punkte aus Modul 4 wegfallen und die Schwelle für Pflegegrad 2 auf 30 steigt.
 
 > [!warning] Einordnung
-> - Entwurf, noch nicht verabschiedet. Das Einigungspapier vom 03.12.2026 ändert an Schwellen und Anlage 2 nichts ([[pnog-einigung-2026-12-03]]).
-> - Für Frau P. selbst gilt das alte Recht: Maßgeblich ist laut Entwurf das Recht am Tag der Antragstellung, und ein bestehender Pflegegrad geht nicht allein wegen der neuen Werte verloren (neuer § 142b, PNOG-RefE S. 62). Siehe [[pnog-uebergang-und-bestandsschutz]].
+> - PNOG, noch nicht in Kraft. Die Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026 übernimmt Schwellen und Anlage 2 unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
+> - Für Frau P. selbst gilt das alte Recht: Maßgeblich ist laut Entwurf das Recht am Tag der Antragstellung, und ein bestehender Pflegegrad geht nicht allein wegen der neuen Werte verloren (neuer § 142b, PNOG-RefE S. 62). In der Ausschussfassung gilt der Schutz dauerhaft, auch bei späteren Begutachtungen (PNOG-BE, S. 108). Siehe [[pnog-uebergang-und-bestandsschutz]].
 > - Alle Punktbereiche alt/neu: [[pnog-schwellenwerte]].
 
 ## Verwandte Seiten
@@ -236,6 +236,7 @@ Neu gerechnet mit beiden Änderungen (eigene Rechnung des Wikis):
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf), S. 108 (§ 142b Abs. 2)
 - Widerspruch Frau P.: `raw/dummy_gutachten/widerspruch_p_frau_20260626.pdf` (nicht öffentlich), 3 Seiten, Vorlage mit Platzhaltern statt Namen.
 - Fall Frau P.: `raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf` (nicht öffentlich), S. 4, 6, 8–11, 14.
 - SGB XI, § 15 Abs. 3, Anlage 1 und Anlage 2 zu § 15 (Abruf 07.12.2026).

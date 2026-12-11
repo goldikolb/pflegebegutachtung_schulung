@@ -61,3 +61,19 @@ Chronologisches Tagebuch. Jeder Eintrag beginnt mit `## [Datum] art | Titel` (ar
 
 ## [2026-12-08] ingest | WIdO-Simulation im Wiki erklärt
 - schwellenwert-effekt, Befund 4: Frage hinter der Simulation, Ablauf in fünf Schritten, Einwand „echte Daten sind schon verschoben“, Qualitätsprüfung (Anhang S. 23) und Grenzen ergänzt (WIdO 2026, S. 12–15, 19, 23).
+
+## [2026-12-11] ingest | PNOG-Beschlussempfehlung (Drucksache 21/9687)
+- Neue Quelle `raw/pnog/beschlussfassung_pnog_111226.pdf` (Gesundheitsausschuss, 09.12.2026, Vorabfassung). Neue Seiten: `quelle-pnog-beschlussempfehlung`, `pnog-beschlussempfehlung-2026-12-09`.
+- Abgleich: Schwellenwerte, Anlage 2, §§ 14, 18, 18a, 18c, 33, 53e und § 142b Abs. 1 unverändert gegenüber dem Entwurf. Geändert: Bestandsschutz (§ 142b Abs. 2: dauerhaft, auch nach Höherstufung und Kassenwechsel), Zusatzzahlung (§ 142b Abs. 3), § 18b und § 142c ab 01.07.2028, § 144 Abs. 4 bis 30.06.2028, § 17 Abs. 1a, § 18f Abs. 9, Leistungen (§§ 36, 37, 39, 39b, 45b, 144 Abs. 8), Inkrafttreten jetzt Art. 15.
+- Offene Frage zu neuen Fällen mit Pflegegrad 1 geklärt (kein Entlastungsbetrag ab 2027). `pnog-uebergang-und-bestandsschutz` neu geschrieben; Übersicht, Synopse, Schwellenwerte, Einigung, Leistungen, §§ 17, 18a, 18b, 18c, 140 und die Grundlagenseiten nachgezogen.
+- Statushinweis im ganzen Wiki: „PNOG: noch nicht in Kraft“ mit Stand 11.12.2026. Regel in `CLAUDE.md` (Abschnitt 5) entsprechend angepasst; Kürzel PNOG-BE und Seitenplan ergänzt.
+- Präsentation: Hinweis-Pills, Kapitelfolie, Notizen und Quellenzeilen aktualisiert; PPTX neu gebaut.
+
+## [2026-12-11] lint | Nachprüfung PNOG-Beschlussempfehlung
+- Bestandsschutz auf den Übersichtsseiten präzisiert: nach Höherstufung nur der alte Pflegegrad geschützt, nicht der neu erreichte; Schutz vor Absturz um mehrere Stufen; § 140 Abs. 3 bleibt; Kassenwechsel auch GKV/PKV (Begründung S. 170–171).
+- Pflegegrad 1: Zweckbindung nach § 144 Abs. 8 ergänzt (auch ambulante Pflegedienste bei der Selbstversorgung).
+- Quellensteckbriefe: Spalte „Entwurf“ der Beschlussempfehlung ist der Regierungsentwurf; Änderungen zwischen Referenten- und Regierungsentwurf sind daraus nicht ablesbar.
+
+## [2026-12-11] ingest | Bundestagsbeschluss PNOG und Beispiel E
+- Status im Wiki, in README und in den Folien: Bundestag hat das PNOG am 11.12.2026 in der Fassung des Gesundheitsausschusses beschlossen (Angabe des Projekts, kein amtlicher Beleg in `raw/`); Bundesrat und Verkündung stehen aus, noch nicht in Kraft.
+- `pnog-uebergang-und-bestandsschutz`: Beispiel E (Höherstufung 2027 bei Pflegegrad 2 nach altem Recht: Bestandsschutz nur nach unten, für den Aufstieg gelten die neuen Schwellen). Auch auf `hoeherstufungsantrag` und in den Notizen der Folie „Höhere Schwellenwerte“.

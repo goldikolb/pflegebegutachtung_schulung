@@ -2,8 +2,8 @@
 typ: recht
 titel: SGB XI – Die begutachtungsrelevanten Paragrafen im Überblick
 kurz: Einstiegsseite zum Recht der Pflegebegutachtung: alle wichtigen Paragrafen des SGB XI mit einem Satz Inhalt und der Angabe, ob das PNOG etwas ändert.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_14.md, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_17.md, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_18e.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_53d.md, raw/sgb_xi/sgb_xi_par_140.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_14.md, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_17.md, raw/sgb_xi/sgb_xi_par_18.md, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_18b.md, raw/sgb_xi/sgb_xi_par_18c.md, raw/sgb_xi/sgb_xi_par_18d.md, raw/sgb_xi/sgb_xi_par_18e.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_53d.md, raw/sgb_xi/sgb_xi_par_140.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, ueberblick, pnog]
 pnog: ja
 ---
@@ -16,7 +16,7 @@ Das Elfte Buch Sozialgesetzbuch (SGB XI) regelt die soziale Pflegeversicherung. 
 
 ## Alle Paragrafen auf einen Blick
 
-Spalte „PNOG“: Stand des Entwurfs vom 30.09.2026. **Entwurf, noch nicht verabschiedet** (Stand 07.12.2026).
+Spalte „PNOG“: Stand des Entwurfs vom 30.09.2026. **Noch nicht in Kraft** (Stand 11.12.2026). Der Gesundheitsausschuss hat die Zeilen am 09.12.2026 übernommen; abweichende Daten zu § 18b und § 142c (1. Juli 2028) und den erweiterten Bestandsschutz zeigt [[pnog-beschlussempfehlung-2026-12-09]].
 
 | Paragraf | Überschrift | Worum geht es? | Ändert das PNOG etwas? | Seite |
 |---|---|---|---|---|
@@ -93,10 +93,10 @@ Im Zusammenhang erklärt: [[fristen]], [[ablauf-der-begutachtung]], [[pflegegrad
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Die Verabschiedung wird in dieser Woche erwartet. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Von den 16 Normen der Tabelle oben will der Entwurf **neun direkt ändern** (§§ 14, 15, 17, 18, 18a, 18b, 18c, 33 und Anlage 2). **Drei sind mittelbar betroffen** (§§ 18d, 18e, 53d). **Bei vier wurde keine Änderung gefunden** (Anlage 1, §§ 140, 142, 142a). Dazu kommen vier neue Paragrafen (§§ 18f, 53e, 142b, 142c). Geplantes Inkrafttreten der begutachtungsrelevanten Teile: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Von den 16 Normen der Tabelle oben will der Entwurf **neun direkt ändern** (§§ 14, 15, 17, 18, 18a, 18b, 18c, 33 und Anlage 2). **Drei sind mittelbar betroffen** (§§ 18d, 18e, 53d). **Bei vier wurde keine Änderung gefunden** (Anlage 1, §§ 140, 142, 142a). Dazu kommen vier neue Paragrafen (§§ 18f, 53e, 142b, 142c). Geplantes Inkrafttreten der begutachtungsrelevanten Teile: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 Die Kernpunkte:
 
@@ -115,5 +115,6 @@ Die Kernpunkte:
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - SGB XI, §§ 14, 15, 17, 18, 18a–18e, 33, 53d, 140, 142, 142a, Anlagen 1 und 2: `raw/sgb_xi/*.md`, Abruf 07.12.2026 von gesetze-im-internet.de; zum Beispiel [§ 142 SGB XI](../../raw/sgb_xi/sgb_xi_par_142.md)
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 15–22, 26, 47, 85–89 (S. 31–64), Art. 2 Nr. 6 (S. 65), Art. 11 (S. 72)

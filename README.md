@@ -266,7 +266,7 @@ Danach lassen Sie die KI einen Ingest machen (siehe Abschnitt 4). So wächst Ihr
 
 Das Wiki ist Lernmaterial, keine Rechtsberatung. Es kann Fehler enthalten.
 Jede Aussage hat einen Beleg, damit man nachprüfen kann. Maßgeblich sind immer die Originaltexte der Begutachtungs-Richtlinien und des SGB XI.
-Das PNOG ist ein Entwurf (Stand Dezember 2026) und noch nicht verabschiedet.
+Das PNOG hat der Bundestag am 11.12.2026 beschlossen. In Kraft ist es erst nach Bundesrat und Verkündung im Bundesgesetzblatt (geplant: 1. Januar 2027).
 
 ## Lizenz: frei nutzen und erweitern
 

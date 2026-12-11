@@ -1,6 +1,6 @@
 # Index – Wiki Pflegebegutachtung
 
-Stand: 2026-12-08 · 182 Seiten · erzeugt mit `tools/wiki_index.py`
+Stand: 2026-12-11 · 184 Seiten · erzeugt mit `tools/wiki_index.py`
 
 Dieser Index ist der Einstieg ins Wiki. Die KI liest ihn zuerst und öffnet dann die passenden Seiten.
 Das Regelwerk steht in [CLAUDE.md](CLAUDE.md), das Tagebuch in [log.md](log.md).
@@ -69,15 +69,16 @@ Das Regelwerk steht in [CLAUDE.md](CLAUDE.md), das Tagebuch in [log.md](log.md).
 - [[fall-frau-p-widerspruch|Fall Frau P. – der Widerspruch Schritt für Schritt]] – Fallanalyse: Wie aus 12,5 Punkten (Pflegegrad 1) mit den eigenen Worten des Gutachtens 37,5 Punkte (Pflegegrad 2) werden. Mit Nachrechnung und Musteraufbau. · PNOG
 - [[schwellenwert-effekt|Schwellenwert-Effekt – Häufungen an den Pflegegrad-Grenzen]] – Was die WIdO-Studie 2026 zu Häufungen direkt über den Schwellenwerten und zu Widersprüchen knapp darunter zeigt – mit Zahlen und Folgen für die Beratung. · PNOG
 
-## Recht: SGB XI und PNOG (20)
+## Recht: SGB XI und PNOG (21)
 *Begutachtungsrelevante Paragrafen und geplante Änderungen*
 
 - [[sgb-xi-anlagen-1-und-2|Anlagen 1 und 2 zu § 15 SGB XI – Einzelpunkte und Bewertungssystematik]] – Anlage 1 nennt die Einzelpunkte aller Kriterien, Anlage 2 rechnet sie in gewichtete Punkte um. Das PNOG will Anlage 2 in den Modulen 1, 4 und 6 ändern. · PNOG
+- [[pnog-beschlussempfehlung-2026-12-09|PNOG – Beschlussempfehlung des Gesundheitsausschusses (09.12.2026)]] – Was der Gesundheitsausschuss am PNOG-Entwurf geändert hat und was gleich bleibt – Schwerpunkt Begutachtung, Bestandsschutz und Leistungen. · PNOG
 - [[pnog-einigung-2026-12-03|PNOG – Einigungspapier vom 3. Dezember 2026]] – Nicht amtliches Einigungspapier zum PNOG Punkt für Punkt: Verhinderungspflege, Entlastungsbetrag, Pflegegrad 1, Pflegegeld. Nichts zu Schwellenwerten. · PNOG
 - [[pnog-schwellenwerte|PNOG – Neue Schwellenwerte und neue Bewertungssystematik]] – Der PNOG-Entwurf hebt die Pflegegrad-Schwellen auf 15/30/50 an und verschiebt in Anlage 2 die Punktbereiche der Module 1, 4 und 6. Alt/neu mit Beispielen. · PNOG
-- [[pnog-uebersicht|PNOG – Pflegeneuordnungsgesetz im Überblick]] – Was das geplante Pflegeneuordnungsgesetz ist, wie weit das Verfahren am 07.12.2026 ist und was es für Begutachtung und Leistungen ändern soll. · PNOG
-- [[pnog-paragrafen-synopse|PNOG – Synopse der begutachtungsrelevanten Paragrafen]] – Vergleichstabelle geltendes Recht gegen PNOG-Entwurf für alle begutachtungsrelevanten Paragrafen, mit Bedeutung für Pflegeberater. · PNOG
-- [[pnog-uebergang-und-bestandsschutz|PNOG – Übergangsregeln und Bestandsschutz (§ 142b)]] – Was der PNOG-Entwurf für bestehende Pflegegrade, laufende Anträge, Höherstufung, Wiederholungsbegutachtung und Widerspruch regelt – und was er offen lässt. · PNOG
+- [[pnog-uebersicht|PNOG – Pflegeneuordnungsgesetz im Überblick]] – Was das Pflegeneuordnungsgesetz ist, wie weit das Verfahren am 11.12.2026 ist und was es in der Fassung des Gesundheitsausschusses für Begutachtung und Leistungen ändert. · PNOG
+- [[pnog-paragrafen-synopse|PNOG – Synopse der begutachtungsrelevanten Paragrafen]] – Vergleichstabelle geltendes Recht gegen PNOG (Entwurf und Ausschussfassung) für alle begutachtungsrelevanten Paragrafen, mit Bedeutung für Pflegeberater. · PNOG
+- [[pnog-uebergang-und-bestandsschutz|PNOG – Übergangsregeln und Bestandsschutz (§ 142b)]] – Was das PNOG in der Fassung des Gesundheitsausschusses für bestehende Pflegegrade, laufende Anträge, Höherstufung, Kassenwechsel und Fristen regelt – und was offen bleibt. · PNOG
 - [[sgb-xi-uebersicht|SGB XI – Die begutachtungsrelevanten Paragrafen im Überblick]] – Einstiegsseite zum Recht der Pflegebegutachtung: alle wichtigen Paragrafen des SGB XI mit einem Satz Inhalt und der Angabe, ob das PNOG etwas ändert. · PNOG
 - [[sgb-xi-14|§ 14 SGB XI – Begriff der Pflegebedürftigkeit]] – Wer gilt als pflegebedürftig? § 14 nennt die Voraussetzungen und die sechs Bereiche mit allen Kriterien. Das PNOG will die Dauer-Prognose verschärfen. · PNOG
 - [[sgb-xi-140|§ 140 SGB XI – Anzuwendendes Recht und Überleitung in die Pflegegrade]] – § 140 regelte 2017 die Überleitung von Pflegestufen in Pflegegrade ohne neue Begutachtung und schützt den übergeleiteten Pflegegrad bis heute.
@@ -212,7 +213,7 @@ Das Regelwerk steht in [CLAUDE.md](CLAUDE.md), das Tagebuch in [log.md](log.md).
 | 2017-01-25 | Bundessozialgericht | [[urteil-bsg-2017-01-25-b-3-p-23-16-b\|B 3 P 23/16 B]] | kein-erfolg | Eine Zustellung an die betreute Klägerin wird geheilt, wenn ein Betreuer das Schriftstück erhält; Rechtsmittel muss der gesetzliche Vertreter einlegen. |
 | 2017-01-25 | Bundessozialgericht | [[urteil-bsg-2017-01-25-b-3-p-4-16-r\|B 3 P 4/16 R]] | kein-erfolg | Reparaturen einer wohnumfeldverbessernden Maßnahme werden nur bezuschusst, soweit der Höchstbetrag noch nicht ausgeschöpft ist. |
 
-## Quellen (17)
+## Quellen (18)
 *Steckbriefe der Rohquellen*
 
 - [[quelle-bri-2026|Quelle – Begutachtungs-Richtlinien (BRi) 2026]] – Steckbrief der BRi in der Fassung ab 01.10.2026 – Rechtsgrundlage, Daten, Neuerungen und Kapitelübersicht mit Seitenzahlen.
@@ -222,6 +223,7 @@ Das Regelwerk steht in [CLAUDE.md](CLAUDE.md), das Tagebuch in [log.md](log.md).
 - [[quelle-pnog-referentenentwurf|Quelle – Entwurf des Pflegeneuordnungsgesetzes (PNOG-RefE)]] – Steckbrief des 249-seitigen PNOG-Entwurfs mit Stand 30.09.2026: Aufbau, Fundstellen der begutachtungsrelevanten Änderungen, Verlässlichkeit und Auffälligkeiten. · PNOG
 - [[quelle-kursunterlage|Quelle – Kursunterlage zur Pflegebegutachtung (2025, nicht öffentlich)]] – Steckbrief einer Kursunterlage zur Pflegebegutachtung (Stand 08/2025, nicht öffentlich) mit Kapitelübersicht, Seitenzahlen und Zuordnung zu Wiki-Seiten.
 - [[quelle-md-report-pflegegutachten|Quelle – MD-Reports Pflegebedürftigkeit 2025 und 2026]] – Steckbrief der beiden Reports des Medizinischen Dienstes Bund (Datenjahre 2024 und 2025) – Inhalt, Datenbasis, Kernaussagen, Lücken.
+- [[quelle-pnog-beschlussempfehlung|Quelle – PNOG-Beschlussempfehlung des Gesundheitsausschusses (Drucksache 21/9687)]] – Steckbrief der Beschlussempfehlung vom 09.12.2026 zum Pflegeneuordnungsgesetz – amtlich, Vorabfassung, mit Gegenüberstellung Entwurf und Ausschussfassung. · PNOG
 - [[quelle-sgb-xi|Quelle – SGB XI (begutachtungsrelevante Paragrafen und Anlagen)]] – Steckbrief der 16 Gesetzestext-Dateien zum SGB XI in raw/sgb_xi: Inhalt, Herkunft, Verlässlichkeit und Verwendung im Wiki. · PNOG
 - [[quelle-urteile|Quelle – Urteilssammlung (raw/urteile)]] – Steckbrief der 274 Gerichtsentscheidungen in raw/urteile – Umfang, Format, Herkunft, Erschließung per Katalog und Einzelseiten, Grenzen.
 - [[quelle-wido-studie|Quelle – WIdO-Studie „Punktlandung Pflegegrad?“ (2026)]] – Steckbrief der WIdO-Studie zu Häufungen an den Pflegegrad-Schwellen – Herausgeber, Daten, Methode, Kernaussagen und Grenzen. · PNOG

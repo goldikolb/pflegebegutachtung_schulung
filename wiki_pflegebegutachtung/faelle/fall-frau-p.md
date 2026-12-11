@@ -2,7 +2,7 @@
 typ: fall
 titel: Fall Frau P. – Angststörung anerkannt, aber nicht bewertet (Pflegegrad 1 mit 12,5 Punkten)
 kurz: Erstgutachten, genau 12,5 Punkte, Pflegegrad 1. Die anerkannte Angst- und depressive Störung bringt in keinem Modul Punkte. Ausgangsfall für den Widerspruch.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/dummy_gutachten/p_frau_pflegegutachten_anonymisiert.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf]
 tags: [fall, pflegegrad-1, angststoerung, depression, modul-3, widerspruch, schwellenwert]
 pnog: ja
@@ -225,7 +225,7 @@ Die Nummern 1 bis 5 sind die Grundlage des Widerspruchs. Die genaue Rechnung ste
 
 ## Änderung durch das PNOG
 
-**Entwurf, noch nicht verabschiedet.** Mit den Werten des Referentenentwurfs ergäbe dasselbe Gutachten nur **2,5 Punkte und keinen Pflegegrad**: Die Schwelle für Pflegegrad 1 steigt auf 15 Punkte, und 3 Einzelpunkte in Modul 4 ergeben nach der neuen Anlage 2 keine gewichteten Punkte mehr (PNOG-RefE, S. 31–32 und 63–64; eigene Rechnung). Für Frau P. selbst gilt das Recht am Tag ihrer Antragstellung. Details: [[fall-frau-p-widerspruch]], [[pnog-schwellenwerte]], [[pnog-uebergang-und-bestandsschutz]].
+**PNOG, noch nicht in Kraft (Stand 11.12.2026).** Mit den Werten des Entwurfs, die der Gesundheitsausschuss am 09.12.2026 unverändert übernommen hat ([[pnog-beschlussempfehlung-2026-12-09]]), ergäbe dasselbe Gutachten nur **2,5 Punkte und keinen Pflegegrad**: Die Schwelle für Pflegegrad 1 steigt auf 15 Punkte, und 3 Einzelpunkte in Modul 4 ergeben nach der neuen Anlage 2 keine gewichteten Punkte mehr (PNOG-RefE, S. 31–32 und 63–64; eigene Rechnung). Für Frau P. selbst gilt das Recht am Tag ihrer Antragstellung. Details: [[fall-frau-p-widerspruch]], [[pnog-schwellenwerte]], [[pnog-uebergang-und-bestandsschutz]].
 
 ## Verwandte Seiten
 

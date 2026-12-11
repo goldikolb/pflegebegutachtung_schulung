@@ -2,8 +2,8 @@
 typ: konzept
 titel: Leistungen nach Pflegegrad
 kurz: Welche Leistung es in welchem Pflegegrad gibt, mit Beträgen laut Kursunterlage (Stand 01/2025), dazu die geplanten Änderungen durch das PNOG.
-stand: 2026-12-07
-quellen: [raw/secret/, raw/pnog/aenderungen_referentenentwurf_vorl.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/secret/, raw/pnog/aenderungen_referentenentwurf_vorl.pdf]
 tags: [leistungen, pflegegrad, pflegegeld, sachleistung, entlastungsbetrag, verhinderungspflege, kurzzeitpflege, pnog]
 pnog: ja
 ---
@@ -15,7 +15,7 @@ pnog: ja
 Der Pflegegrad entscheidet, welche Leistungen die Pflegekasse zahlt und wie hoch sie sind.
 Pflegegrad 1 bekommt nur wenige Leistungen. Pflegegeld, Sachleistung, Kurzzeit- und Verhinderungspflege gibt es erst ab Pflegegrad 2 (Kursunterlage 2025, S. 27–29).
 Die Beträge auf dieser Seite stammen aus der Kursunterlage. Sie haben den **Stand Januar 2025** (Kursunterlage 2025, S. 27).
-Das PNOG soll mehrere Leistungen ändern. Es ist noch nicht verabschiedet.
+Das PNOG soll mehrere Leistungen ändern. Es ist noch nicht in Kraft (Stand 11.12.2026).
 
 > [!warning] Stand der Beträge
 > **Stand Kursunterlage 08/2025, aktuelle Beträge bei der Pflegekasse prüfen.**
@@ -149,25 +149,21 @@ Den Pflegeaufwand der Pflegeperson hält das Gutachten fest. Siehe [[f1-vorgesch
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Das PNOG ist noch nicht beschlossen. Die Angaben stammen aus einem nicht amtlichen Einigungspapier vom 03.12.2026. Was gilt, steht erst im Gesetz. Details: [[pnog-einigung-2026-12-03]] und [[pnog-uebersicht]].
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Der Gesundheitsausschuss des Bundestags hat am 09.12.2026 empfohlen, das PNOG in geänderter Fassung anzunehmen (PNOG-BE, S. 11). Die Werte unten stammen aus dieser Fassung. Sie bestätigen weitgehend das Einigungspapier vom 03.12.2026. Gesetz sind sie erst nach Verkündung im Bundesgesetzblatt. Details: [[pnog-beschlussempfehlung-2026-12-09]], [[pnog-uebersicht]].
 
-| Leistung | Geplant laut Einigungspapier | Beleg |
+| Leistung | Ausschussfassung | Beleg |
 |---|---|---|
-| Verhinderungspflege | wird wieder eingeführt, finanziert über das Überbrückungsbudget | PNOG-Einigung, Nr. 1 |
-| Kurzzeitpflege und Notdienst | jährlicher Maximalbetrag 3.539 € für PG 2–5 | PNOG-Einigung, Nr. 1 |
-| davon Verhinderungspflege höchstens | PG 2: 1.100 €, PG 3: 1.650 €, PG 4: 2.375 €, PG 5: 3.000 € | PNOG-Einigung, Nr. 1 |
-| Ambulante Geld- und Sachleistungen | „im Wesentlichen“ Rückführung auf das Recht von 2026; keine Beträge genannt | PNOG-Einigung, Nr. 1 |
-| Entlastungsbetrag | bleibt 131 € mit den heutigen Zwecken; wird als Quartalsanspruch gestaltet (393 € je Quartal) | PNOG-Einigung, Nr. 2 |
-| Pflegegrad 1 | Wer 2026 Anspruch auf den Entlastungsbetrag hatte, behält ihn bis 30.06.2028 (Bestandsschutz) | PNOG-Einigung, Nr. 3 |
-| Pflegegeld | + 9 € in PG 2–5 ab 01.01.2028 | PNOG-Einigung, Nr. 4 |
-| Pflegehilfsmittel zum Verbrauch | ab 01.01.2027 weiter für Pflegebedürftige bis zum vollendeten 25. Lebensjahr | PNOG-Einigung, Nr. 5 |
-| Pflegebegleitung | Start 01.07.2028 | PNOG-Einigung, Nr. 6 |
+| Pflegesachleistung (§ 36) | Die im Entwurf geplanten neuen Beträge entfallen. Es bleibt bei den Beträgen von 2026 (Tabelle oben). | PNOG-BE, S. 66–67; Begründung S. 164 |
+| Pflegegeld (§ 37) | 2027: Beträge von 2026. Ab **01.01.2028** je 9 € mehr: **356 / 608 / 809 / 999 €** für PG 2–5. | PNOG-BE, Art. 2 Nr. 6a, S. 113–114; Begründung S. 171 |
+| Überbrückungsbetrag (§ 39, früher „Überbrückungsbudget“) | bis zu **3.539 €** im Kalenderjahr für PG 2–5, für Kurzzeitpflege, Pflegesachleistungen in Akutsituationen und Verhinderungspflege | PNOG-BE, S. 69–70; Begründung S. 165 |
+| Verhinderungspflege (§ 39b neu) | wird wieder eingeführt, finanziert aus dem Überbrückungsbetrag; höchstens PG 2: 1.100 €, PG 3: 1.650 €, PG 4: 2.375 €, PG 5: 3.000 € | PNOG-BE, S. 70; Begründung S. 165 |
+| Entlastungsbetrag (§ 45b) | nur noch **PG 2 bis 5**, bis zu **393 € je Kalendervierteljahr**, heutige Verwendungszwecke bleiben; Reste aus 2026 bis 30.06.2027 nutzbar | PNOG-BE, S. 82; Begründung S. 167 |
+| Pflegegrad 1 und Entlastungsbetrag | Wer **am 31.12.2026** schon Pflegegrad 1 hatte, kann den Entlastungsbetrag **bis 30.06.2028** weiter nutzen – zweckgebunden für Leistungen nach § 45b Abs. 1 Satz 3 und zusätzlich für ambulante Pflegedienste im Bereich der Selbstversorgung. **Neue** PG-1-Fälle ab 2027 haben keinen Anspruch. | § 144 Abs. 8 neu, PNOG-BE, S. 110; Begründung S. 167 und 171 |
+| Pflegehilfsmittel zum Verbrauch (§ 40) | Anspruch bleibt für Pflegebedürftige bis zum vollendeten 25. Lebensjahr; sonst über das Pflegegeld | Begründung PNOG-BE, S. 165–166 |
+| Pflegebegleitung | Start **01.07.2028** (Entwurf: 01.01.2029) | PNOG-BE, Art. 15 Abs. 3, S. 144; Begründung S. 163 |
 
-> [!warning] Offen
-> Was für Menschen gilt, die erst ab 2027 Pflegegrad 1 bekommen, sagt das Einigungspapier nicht ausdrücklich. Der Referentenentwurf sah die Streichung des Entlastungsbetrags bei PG 1 vor. Siehe [[pnog-einigung-2026-12-03]] und [[pnog-uebergang-und-bestandsschutz]].
-
-Die geplanten neuen Schwellenwerte für die Pflegegrade stehen auf [[pnog-schwellenwerte]].
+Die neuen Schwellenwerte für die Pflegegrade stehen auf [[pnog-schwellenwerte]], der Bestandsschutz auf [[pnog-uebergang-und-bestandsschutz]].
 
 ## Verwandte Seiten
 
@@ -183,4 +179,5 @@ Die geplanten neuen Schwellenwerte für die Pflegegrade stehen auf [[pnog-schwel
 ## Quellen
 
 - Kursunterlage zur Pflegebegutachtung, Stand 2025 (nicht öffentlich), Kapitel 2, S. 24–50, Leistungstabelle S. 27–29; S. 205–207.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses, Drucksache 21/9687 vom 09.12.2026, S. 11, 66–70, 82, 110, 113–114, 144; Bericht S. 163–167, 171.
 - PNOG-Einigungspapier vom 03.12.2026, nicht amtlich, siehe [[pnog-einigung-2026-12-03]].

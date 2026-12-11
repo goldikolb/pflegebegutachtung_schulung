@@ -2,8 +2,8 @@
 typ: konzept
 titel: Pflegegrade und Schwellenwerte
 kurz: Die fünf Pflegegrade mit Punktbereichen und gesetzlicher Bezeichnung nach § 15 SGB XI, die Sonderregel für Kinder bis 18 Monate und der PNOG-Ausblick.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_14.md, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_15.md, raw/sgb_xi/sgb_xi_par_14.md, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/pnog/referententwurf_alt.pdf]
 tags: [pflegegrad, schwellenwert, gesamtpunkte, kinder, paragraf-15]
 pnog: ja
 ---
@@ -105,8 +105,8 @@ Siehe [[f5-ergebnis-der-begutachtung]], [[hoeherstufungsantrag]], [[rueckstufung
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Angaben beschreiben einen Gesetzentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Angaben beschreiben einen Gesetzentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt Schwellenwerte und Anlage 2 unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 Der Referentenentwurf fasst § 15 Abs. 3 Satz 4 und Abs. 7 SGB XI neu. Die unteren drei Schwellen steigen. Die Bezeichnungen der Pflegegrade bleiben gleich (PNOG-RefE, S. 31–32, Art. 1 Nr. 16).
 
@@ -132,9 +132,9 @@ Der Referentenentwurf fasst § 15 Abs. 3 Satz 4 und Abs. 7 SGB XI neu. Die unter
 Weitere Punkte aus dem Entwurf:
 
 - Der Entwurf ersetzt auch die Anlage 2 (Punktbereiche der Module) (PNOG-RefE, S. 63, Art. 1 Nr. 89).
-- Der Entwurf sieht eine Übergangsregelung „zur Anpassung der Schwellenwerte zum 1. Januar 2027“ vor (§ 142b des Entwurfs). Danach bleibt die bisherige Zuordnung bis zu einer Neubegutachtung bestehen. Die neue Einstufung kann nicht allein wegen der geänderten Schwellenwerte zum Verlust des bestehenden Pflegegrads führen (PNOG-RefE, S. 62).
+- Der Entwurf sieht eine Übergangsregelung „zur Anpassung der Schwellenwerte zum 1. Januar 2027“ vor (§ 142b des Entwurfs). Danach bleibt die bisherige Zuordnung bis zu einer Neubegutachtung bestehen. Die neue Einstufung kann nicht allein wegen der geänderten Schwellenwerte zum Verlust des bestehenden Pflegegrads führen (PNOG-RefE, S. 62). In der Fassung des Gesundheitsausschusses gilt das auch für alle künftigen Einstufungen, also dauerhaft (PNOG-BE, S. 108).
 
-Einzelheiten, Begründung und Folgen stehen auf [[pnog-schwellenwerte]] und [[pnog-uebergang-und-bestandsschutz]]. Was die höheren Schwellen für Menschen knapp über einer Grenze bedeuten, steht auf [[schwellenwert-effekt]]. Den Stand der politischen Einigung zeigt [[pnog-einigung-2026-12-03]].
+Einzelheiten, Begründung und Folgen stehen auf [[pnog-schwellenwerte]] und [[pnog-uebergang-und-bestandsschutz]]. Was die höheren Schwellen für Menschen knapp über einer Grenze bedeuten, steht auf [[schwellenwert-effekt]]. Den aktuellen Stand zeigt [[pnog-beschlussempfehlung-2026-12-09]].
 
 ## Verwandte Seiten
 
@@ -154,3 +154,4 @@ Einzelheiten, Begründung und Folgen stehen auf [[pnog-schwellenwerte]] und [[pn
 - [Anlage 1 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_1.md) und [Anlage 2 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_2.md)
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 98–99 (Pflegegrade Erwachsene), S. 146–148 (Sonderregelungen Kinder bis 18 Monate), S. 203 und S. 206 (Pflegegrad bei Kindern), S. 274 (Formulargutachten Kinder, Ergebnis)
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 31–32 (Art. 1 Nr. 16), S. 62 (§ 142b), S. 63 (Art. 1 Nr. 89) – nur für den Abschnitt „Änderung durch das PNOG“
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171

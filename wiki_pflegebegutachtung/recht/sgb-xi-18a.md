@@ -2,8 +2,8 @@
 typ: recht
 titel: § 18a SGB XI – Begutachtungsverfahren
 kurz: § 18a regelt Hausbesuch, Ausnahmen, verkürzte Fristen (5 und 10 Arbeitstage) und wer begutachten darf. Das PNOG ergänzt eine Informationspflicht.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_18a.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, begutachtungsverfahren, hausbesuch, fristen, mitwirkung, pnog]
 pnog: ja
 ---
@@ -68,15 +68,15 @@ Die Fünf-Tage-Frist kann durch regionale Vereinbarungen verkürzt werden (§ 18
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Fundstellen: Artikel 1 Nummer 19 (PNOG-RefE, S. 33), geplant ab 1. Januar 2027; Artikel 2 Nummer 6 (PNOG-RefE, S. 65), geplant ab 1. Januar 2029 (PNOG-RefE, Art. 11 Abs. 1 und 3, S. 72).
+Fundstellen: Artikel 1 Nummer 19 (PNOG-RefE, S. 33), geplant ab 1. Januar 2027; Artikel 2 Nummer 6 (PNOG-RefE, S. 65), geplant ab 1. Januar 2029 (PNOG-RefE, Art. 11 Abs. 1 und 3, S. 72). **Ausschussfassung:** Inhalt unverändert; Artikel 2 Nummer 6 tritt aber schon am **1. Juli 2028** in Kraft (PNOG-BE, Art. 1 Nr. 19, S. 57; Art. 15 Abs. 3, S. 144).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
 | Abs. 2 Satz 3 | Für die Grenzen der Mitwirkung und die Folgen fehlender Mitwirkung gelten §§ 65 und 66 SGB I. | Gleicher Satz, ergänzt um: „der Versicherte ist vom Medizinischen Dienst **frühzeitig über die möglichen Folgen seiner fehlenden Mitwirkung zu informieren**.“ (Art. 1 Nr. 19 Buchst. a) |
-| Abs. 3 Satz 3 und Abs. 8 Satz 1 | Verweis auf „§ 7a“ | ab 2027: „§ 7a in der am 31. Dezember 2026 geltenden Fassung“ (Art. 1 Nr. 19 Buchst. b); ab 2029: statt „Erstellen eines individuellen Versorgungsplans nach § 7a …“ heißt es „Gestalten eines stabilen Versorgungsarrangements nach § 7c“ (Art. 2 Nr. 6) |
+| Abs. 3 Satz 3 und Abs. 8 Satz 1 | Verweis auf „§ 7a“ | ab 2027: „§ 7a in der am 31. Dezember 2026 geltenden Fassung“ (Art. 1 Nr. 19 Buchst. b); ab 2029 (Ausschussfassung: ab 01.07.2028): statt „Erstellen eines individuellen Versorgungsplans nach § 7a …“ heißt es „Gestalten eines stabilen Versorgungsarrangements nach § 7c“ (Art. 2 Nr. 6) |
 | übrige Absätze (Hausbesuch, Ausnahmen, Eilfristen, Qualifikation) | – | im Entwurf keine Änderung gefunden |
 
 **Begründung** (PNOG-RefE, S. 194–195):
@@ -100,5 +100,6 @@ Fundstellen: Artikel 1 Nummer 19 (PNOG-RefE, S. 33), geplant ab 1. Januar 2027; 
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Art. 1 Nr. 19 (S. 57), Art. 15 Abs. 3 (S. 144)
 - [§ 18a SGB XI](../../raw/sgb_xi/sgb_xi_par_18a.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 19 (S. 33), Art. 2 Nr. 6 (S. 65), Art. 11 (S. 72), Begründung (S. 194–195)

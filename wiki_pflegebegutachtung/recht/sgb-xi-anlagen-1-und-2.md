@@ -2,8 +2,8 @@
 typ: recht
 titel: Anlagen 1 und 2 zu § 15 SGB XI – Einzelpunkte und Bewertungssystematik
 kurz: Anlage 1 nennt die Einzelpunkte aller Kriterien, Anlage 2 rechnet sie in gewichtete Punkte um. Das PNOG will Anlage 2 in den Modulen 1, 4 und 6 ändern.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_anlage_1.md, raw/sgb_xi/sgb_xi_anlage_2.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, anlage-1, anlage-2, einzelpunkte, gewichtete-punkte, bewertungssystematik, pnog]
 pnog: ja
 ---
@@ -240,12 +240,12 @@ Höchstens 18 Einzelpunkte. Fachliches: [[modul-6-alltagsleben]].
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern. Bis dahin gilt die oben gezeigte Anlage 2.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht. Bis dahin gilt die oben gezeigte Anlage 2.
 
 **Anlage 1: im Entwurf keine Änderung gefunden.** Die Einzelpunkte je Kriterium bleiben nach dem Entwurf gleich.
 
-**Anlage 2 wird vollständig ersetzt.** Fundstelle: Artikel 1 Nummer 89 (PNOG-RefE, S. 63–64). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72). Die Tabelle wurde am Seitenbild der PDF geprüft.
+**Anlage 2 wird vollständig ersetzt.** Fundstelle: Artikel 1 Nummer 89 (PNOG-RefE, S. 63–64). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143). Die Tabelle wurde am Seitenbild der PDF geprüft.
 
 Geändert sind nur die Punktbereiche (Summe der Einzelpunkte) in den **Modulen 1, 4 und 6**:
 
@@ -278,6 +278,7 @@ Vollständige neue Tabelle, Beispiele und Begründung: [[pnog-schwellenwerte]].
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - [Anlage 1 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_1.md), Abruf 07.12.2026
 - [Anlage 2 SGB XI](../../raw/sgb_xi/sgb_xi_anlage_2.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 89 (S. 63–64), Begründung (S. 238–239)

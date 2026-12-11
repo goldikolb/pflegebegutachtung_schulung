@@ -2,8 +2,8 @@
 typ: recht
 titel: § 14 SGB XI – Begriff der Pflegebedürftigkeit
 kurz: Wer gilt als pflegebedürftig? § 14 nennt die Voraussetzungen und die sechs Bereiche mit allen Kriterien. Das PNOG will die Dauer-Prognose verschärfen.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_14.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_14.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, pflegebeduerftigkeit, module, pnog]
 pnog: ja
 ---
@@ -51,10 +51,10 @@ Wer den Haushalt nicht mehr ohne Hilfe führen kann, bekommt dafür keine eigene
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern. Bis dahin gilt das oben beschriebene Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht. Bis dahin gilt das oben beschriebene Recht.
 
-Fundstelle: Artikel 1 Nummer 15 (PNOG-RefE, S. 31). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstelle: Artikel 1 Nummer 15 (PNOG-RefE, S. 31). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 | | Geltende Fassung | Geplante Fassung |
 |---|---|---|
@@ -85,5 +85,6 @@ Zusammen damit soll auch die Befristung von Pflegegraden häufiger werden, siehe
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - [§ 14 SGB XI](../../raw/sgb_xi/sgb_xi_par_14.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 15 (S. 31), Begründung (S. 190), Art. 11 (S. 72)

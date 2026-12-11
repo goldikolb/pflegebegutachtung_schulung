@@ -2,7 +2,7 @@
 typ: statistik
 titel: Pflegeprävalenz – warum die Zahl der Pflegebedürftigen so stark steigt (IGES 2026)
 kurz: IGES-Studie – 7,6 % der Versicherten sind pflegebedürftig; Hauptgrund sind mehr Anträge jüngerer, weniger beeinträchtigter Menschen und niedrige Schwellenwerte.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/studien/IGES_Entwicklung_Pflegepraevalenz_Abschlussbericht.pdf]
 tags: [pflegepraevalenz, iges, schwellenwerte, pflegegrad-1, expertenbeirat, statistik, pnog]
 pnog: ja
@@ -279,8 +279,8 @@ IGES ordnet selbst ein: Schwächen des Instruments und des Verfahrens tragen im 
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Aussagen betreffen einen Gesetzentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Aussagen betreffen einen Gesetzentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt Schwellenwerte und Anlage 2 unverändert ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - Die IGES-Studie gilt in diesem Wiki als Begründungsgrundlage für die geplante Anhebung der Schwellenwerte im PNOG. Die konkreten Werte, die Paragrafen und die Übergangsregeln stehen nicht in der IGES-Studie. Sie stehen auf [[pnog-schwellenwerte]], [[pnog-paragrafen-synopse]] und [[pnog-uebergang-und-bestandsschutz]].
 - Die Studie selbst empfiehlt nur, die Bewertungssystematik zu überprüfen und eine Umstellung auf die Werte des Expertenbeirats in Betracht zu ziehen (IGES 2026, S. 19–20, S. 109–110). Sie enthält keinen Gesetzestext.

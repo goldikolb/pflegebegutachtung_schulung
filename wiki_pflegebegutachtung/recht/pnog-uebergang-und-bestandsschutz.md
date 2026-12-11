@@ -1,67 +1,76 @@
 ---
 typ: recht
 titel: PNOG – Übergangsregeln und Bestandsschutz (§ 142b)
-kurz: Was der PNOG-Entwurf für bestehende Pflegegrade, laufende Anträge, Höherstufung, Wiederholungsbegutachtung und Widerspruch regelt – und was er offen lässt.
-stand: 2026-12-07
-quellen: [raw/pnog/referententwurf_alt.pdf, raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/sgb_xi/sgb_xi_par_18c.md]
-tags: [pnog, uebergang, bestandsschutz, schwellenwerte, antrag, hoeherstufung, wiederholungsbegutachtung, widerspruch, fristen]
+kurz: Was das PNOG in der Fassung des Gesundheitsausschusses für bestehende Pflegegrade, laufende Anträge, Höherstufung, Kassenwechsel und Fristen regelt – und was offen bleibt.
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/pnog/referententwurf_alt.pdf, raw/pnog/aenderungen_referentenentwurf_vorl.pdf, raw/sgb_xi/sgb_xi_par_18c.md]
+tags: [pnog, uebergang, bestandsschutz, schwellenwerte, antrag, hoeherstufung, wiederholungsbegutachtung, widerspruch, fristen, kassenwechsel]
 pnog: ja
 ---
 
 # PNOG – Übergangsregeln und Bestandsschutz (§ 142b)
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist **nicht beschlossen**. Diese Seite beschreibt den Entwurf mit Stand 30.09.2026. Alles kann sich bis zur Verkündung ändern. Die Seite trennt streng: Was steht im Entwurf? Was ist nur eine Schlussfolgerung? Was ist offen?
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Der Gesundheitsausschuss des Bundestags hat am 09.12.2026 empfohlen, das PNOG in geänderter Fassung anzunehmen (PNOG-BE, S. 11). Der Bundestag hat es am 11.12.2026 in dieser Fassung beschlossen (Angabe des Projekts). Diese Seite beschreibt diese Fassung. In Kraft ist sie erst nach Bundesrat und Verkündung im Bundesgesetzblatt. Die Seite trennt streng: Was steht im Text? Was ist nur eine Schlussfolgerung? Was ist offen? Siehe auch [[pnog-beschlussempfehlung-2026-12-09]].
 
 ## Kurz gesagt
 
-Wer schon einen Pflegegrad hat, soll ihn **nicht allein wegen der neuen Schwellenwerte verlieren** (PNOG-RefE, § 142b Abs. 2, S. 62). Für neue Anträge entscheidet das **Datum der Antragstellung**, welches Recht gilt (PNOG-RefE, § 142b Abs. 1, S. 62). Von Januar bis April 2027 soll die 25-Arbeitstage-Frist der Pflegekasse für die meisten Anträge nicht gelten (PNOG-RefE, § 142b Abs. 3, S. 62).
+Wer schon einen Pflegegrad nach altem Recht hat, verliert ihn **nicht allein wegen der neuen Schwellenwerte und der neuen Anlage 2** – und zwar **dauerhaft**, auch nach einer Höherstufung und auch nach einem Kassenwechsel (PNOG-BE, § 142b Abs. 2, S. 108–109; Begründung S. 170–171). Für neue Anträge entscheidet das **Datum der Antragstellung**, welches Recht gilt (§ 142b Abs. 1). Von Januar bis April 2027 gilt die 25-Arbeitstage-Frist der Pflegekasse für die meisten Anträge nicht (§ 142b Abs. 3).
 
-## Der Wortlaut des geplanten § 142b
+> [!tip] Was sich gegenüber dem Entwurf geändert hat
+> Der Ausschuss hat Absatz 2 deutlich erweitert: „diese sowie künftige weitere Einstufungen“ statt nur „diese Einstufung“, dazu der Schutz beim Kassenwechsel. In Absatz 3 kam ein Satz zur Zusatzzahlung hinzu. Absatz 1 ist unverändert (PNOG-BE, S. 108–109). Im Gesetzentwurf heißt die Fundstelle jetzt Artikel 1 Nummer 85 statt 86.
 
-Fundstelle: Artikel 1 Nummer 86 (PNOG-RefE, S. 61–62). Überschrift: „Übergangsregelung zur Anpassung der Schwellenwerte zum 1. Januar 2027“.
+## Der Wortlaut des § 142b (Fassung des Ausschusses)
+
+Fundstelle: Artikel 1 Nummer 85 (PNOG-BE, S. 108–109). Überschrift: „Übergangsregelung zur Anpassung der Schwellenwerte zum 1. Januar 2027“.
 
 | Absatz | Wortlaut (wörtlich zitiert) | Kurz erklärt |
 |---|---|---|
 | 1 | „Die Feststellung des Vorliegens von Pflegebedürftigkeit erfolgt jeweils auf der Grundlage des zum Zeitpunkt der Antragstellung geltenden Rechts; im Fall von Wiederholungsbegutachtungen ist der Tag der Begutachtung maßgeblich.“ | Antrag: Antragsdatum zählt. Wiederholungsbegutachtung: Tag der Begutachtung zählt. |
-| 2 | „Die Zuordnung zu den Pflegegraden nach dem bis zum 31. Dezember 2026 geltenden Recht bleibt bis zur Vornahme einer Neubegutachtung und der nachfolgenden Einstufung durch die Pflegekasse bestehen; diese Einstufung kann nicht zu dem Verlust des bestehenden Pflegegrades allein aufgrund der Anpassung der Schwellenwerte nach § 15 Absatz 3 Satz 4 und Absatz 7 und der Bewertungssystematik in Anlage 2 führen.“ | Bestandsschutz für alte Pflegegrade. |
-| 3 | „Die Frist nach § 18c Absatz 1 Satz 1 ist vom 1. Januar 2027 bis zum 30. April 2027 unbeachtlich.“ Ausnahme: bei „besonders dringliche[m] Entscheidungsbedarf“ Entscheidung spätestens 25 Arbeitstage nach Antragseingang. Der Spitzenverband Bund der Pflegekassen entwickelt bundesweit einheitliche Kriterien. Die Kassen berichten darüber in der Statistik nach § 18d Abs. 4. | Vier Monate ohne 25-Tage-Frist, außer in dringenden Fällen. |
+| 2 Satz 1 | „Die Zuordnung zu den Pflegegraden nach dem bis zum 31. Dezember 2026 geltenden Recht bleibt bis zur Vornahme einer Neubegutachtung und der nachfolgenden Einstufung durch die Pflegekasse bestehen; diese sowie künftige weitere Einstufungen können nicht zu dem Verlust des bestehenden Pflegegrades allein aufgrund der Anpassung der Schwellenwerte nach § 15 Absatz 3 Satz 4 und Absatz 7 und der Bewertungssystematik in Anlage 2 führen.“ | Bestandsschutz für alte Pflegegrade, bei jeder künftigen Einstufung. |
+| 2 Satz 2–5 | „§ 140 Absatz 3 bleibt unberührt.“ Satz 1 gilt auch, wenn die Mitgliedschaft ab 1. Januar 2027 endet und „die neue Mitgliedschaft unmittelbar im Anschluss begründet wird“. Die alte Pflegekasse teilt der neuen die bisherige Einstufung „rechtzeitig schriftlich“ mit. Das gilt auch beim Wechsel zwischen privaten Versicherern und zwischen sozialer und privater Pflegeversicherung. | Bestandsschutz bleibt beim Kassenwechsel. Der Schutz aus der Überleitung 2017 bleibt daneben bestehen. |
+| 3 | „Die Frist nach § 18c Absatz 1 Satz 1 ist vom 1. Januar 2027 bis zum 30. April 2027 unbeachtlich.“ Ausnahme: bei „besonders dringliche[m] Entscheidungsbedarf“ Entscheidung spätestens 25 Arbeitstage nach Antragseingang. Der Spitzenverband Bund der Pflegekassen entwickelt bundesweit einheitliche Kriterien; die Kassen berichten darüber in der Statistik nach § 18d Abs. 4. **Neu:** „Wurde die Frist nach § 18c Absatz 1 Satz 1 bereits vor dem 1. Januar 2027 überschritten, bleibt § 18c Absatz 5 Satz 1 bis 3 für die Zeit vom 1. Januar 2027 bis zum 30. April 2027 unberührt.“ | Vier Monate ohne 25-Tage-Frist, außer in dringenden Fällen. Schon laufende Zusatzzahlungen laufen weiter. |
 
 ## Was gilt für wen? – Übersicht
 
-| Situation | Was der Entwurf sagt | Sicherheit |
+| Situation | Was das Gesetz in der Ausschussfassung sagt | Sicherheit |
 |---|---|---|
-| **Pflegegrad besteht schon** (nach Recht bis 31.12.2026), es passiert nichts | Der Pflegegrad bleibt. Es gibt keine Neubegutachtung nur wegen der Reform. | Wortlaut § 142b Abs. 2; Begründung S. 236 |
+| **Pflegegrad besteht schon** (nach Recht bis 31.12.2026), es passiert nichts | Der Pflegegrad bleibt. Keine Neubegutachtung nur wegen der Reform. | Wortlaut § 142b Abs. 2; Begründung RefE S. 236 |
 | **Antrag bis 31.12.2026 gestellt**, Begutachtung oder Bescheid erst 2027 | Altes Recht: Schwellen 12,5 / 27 / 47,5 und alte Anlage 2. Maßgeblich ist das Recht „zum Zeitpunkt der Antragstellung“. | Wortlaut § 142b Abs. 1 |
-| **Erstantrag ab 01.01.2027** | Neues Recht: Schwellen 15 / 30 / 50 und neue Anlage 2. | Wortlaut § 142b Abs. 1 mit Art. 11 Abs. 1 |
-| **Wiederholungsbegutachtung ab 01.01.2027** bei bestehendem Pflegegrad | Neues Recht, weil der Tag der Begutachtung zählt. Aber: Der bestehende Pflegegrad geht nicht verloren, wenn er nach altem Recht noch fortbestehen würde („rechnerische Parallelbetrachtung nach alter Rechtslage“). | Wortlaut § 142b Abs. 1 und 2; Begründung S. 236 |
-| **Höherstufungsantrag ab 01.01.2027** | Es ist ein Antrag, also gilt das Recht am Antragsdatum: neues Recht. Der bestehende Pflegegrad ist nach Abs. 2 geschützt. | Schlussfolgerung aus dem Wortlaut; in der Begründung nicht eigens behandelt |
-| **Widerspruch** gegen einen Bescheid | Im Entwurf nicht ausdrücklich geregelt. | offen, siehe unten |
-| **Besserung des Zustands** (auch nach altem Recht niedrigerer oder kein Pflegegrad) | Kein Schutz. Herabstufung oder Wegfall bleibt möglich. | Begründung S. 236 |
+| **Erstantrag ab 01.01.2027** | Neues Recht: Schwellen 15 / 30 / 50 und neue Anlage 2. | Wortlaut § 142b Abs. 1 mit Art. 15 Abs. 1 (PNOG-BE, S. 143) |
+| **Wiederholungsbegutachtung ab 01.01.2027** bei bestehendem Pflegegrad | Neues Recht, weil der Tag der Begutachtung zählt. Der alte Pflegegrad geht aber nur verloren, wenn das auch nach altem Recht so wäre. | Wortlaut § 142b Abs. 1 und 2; Begründung PNOG-BE, S. 170–171 |
+| **Höherstufung ab 01.01.2027** | Neues Recht für den Antrag. Der **alte** Pflegegrad bleibt trotzdem geschützt, auch bei späteren Begutachtungen. Der **neu erreichte** höhere Pflegegrad ist nicht geschützt. | Begründung PNOG-BE, S. 170 (mit Beispiel) |
+| **Zweite, dritte … Begutachtung** nach 2027 | Der Schutz gilt weiter. Er ist „zeitlich nicht begrenzt“. | Wortlaut Abs. 2 („künftige weitere Einstufungen“); Begründung S. 171 |
+| **Kassenwechsel** ab 01.01.2027 | Schutz bleibt, wenn die neue Mitgliedschaft unmittelbar anschließt. Auch zwischen sozialer und privater Pflegeversicherung. | Wortlaut Abs. 2 Satz 3–5; Begründung S. 171 |
+| **Widerspruch** gegen einen Bescheid | Nicht ausdrücklich geregelt. | offen, siehe unten |
+| **Besserung des Zustands** (auch nach altem Recht niedrigerer oder kein Pflegegrad) | Kein Schutz. Herabstufung oder Wegfall bleibt möglich. | Begründung PNOG-BE, S. 171; RefE S. 236 |
 
 ## Der Bestandsschutz im Einzelnen
 
 ### Was geschützt ist
 
-- Geschützt sind Pflegebedürftige, „die nach dem bis zum 31. Dezember 2026 geltenden Recht einen Pflegegrad erhalten haben“ (PNOG-RefE, S. 236).
-- „Neubegutachtungen allein wegen der gesetzlichen Änderungen am Begutachtungsinstrument sollen für diese Personengruppe nicht durchgeführt werden“ (PNOG-RefE, S. 236).
-- Kommt es aus anderem Grund zu einer Begutachtung, gilt: „Eine Herabstufung infolge einer erneuten Begutachtung ist ausgeschlossen, wenn nach dem bis zum 31. Dezember 2026 geltenden Recht die Einstufung in den jeweiligen Pflege[g]rad noch fortbestehen würde“ (PNOG-RefE, S. 236).
-- Der Maßstab ist eine **Parallelrechnung**: „Wenn eine rechnerische Parallelbetrachtung nach alter Rechtslage nicht auch zu dem Verlust des Pflegegrades führt, bleibt dieser somit erhalten“ (PNOG-RefE, S. 236).
+- Geschützt sind Pflegegrade, die **nach altem Recht** (bis 31.12.2026) zugewiesen wurden. „Der Bestandsschutz bezieht sich nur auf nach altem Recht zugewiesene Pflegegrade“ (PNOG-BE, Begründung S. 170).
+- „Neubegutachtungen allein wegen der gesetzlichen Änderungen am Begutachtungsinstrument sollen für diese Personengruppe nicht durchgeführt werden“ (PNOG-RefE, Begründung S. 236).
+- Der Schutz hängt nicht an einem bestimmten Bescheid. Er bleibt „auch dann bestehen …, wenn zwischenzeitlich eine Höherstufung nach der ab dem 1. Januar 2027 geltenden Rechtslage erfolgt ist“ (PNOG-BE, Begründung S. 170).
+- Geschützt ist nicht nur der Pflegegrad selbst, sondern auch der Schutz vor einem Sturz um **mehrere** Pflegegrade. Bei Pflegegrad 3 nach altem Recht sind deshalb auch die Pflegegrade 1 und 2 „als davon umfassten Besitzstand“ geschützt (PNOG-BE, Begründung S. 170).
+- Der Maßstab ist eine **Parallelrechnung** nach altem Recht. Sie ist dauerhaft nötig: „Der Bestandsschutz ist zeitlich nicht begrenzt, sodass die beschriebene hypothetische Betrachtung dauerhaft einen zusätzlichen Rechenschritt bei den Medizinischen Diensten notwendig machen wird“ (PNOG-BE, Begründung S. 171).
+- Der Bestandsschutz aus der Überleitung 2017 (§ 140 Abs. 3) „besteht … fort“ (PNOG-BE, Begründung S. 171). Siehe [[sgb-xi-140]].
 
 ### Was nicht geschützt ist
 
-- „Der Verlust eines Pflegegrades aufgrund der Wiedererlangung der Selbständigkeit oder der Fähigkeiten, zu dem es auch nach alter Rechtslage gekommen wäre, bleibt aber möglich und ist vom Bestandsschutz nicht umfasst“ (PNOG-RefE, S. 236).
-- Begründung dafür: Ein Bestandsschutz auch in diesen Fällen würde die Bemühungen um Prävention und Rehabilitation „konterkarieren“ (PNOG-RefE, S. 236).
+- Ein Verlust des Pflegegrads bleibt möglich, wenn er „auf eine Verbesserung der Selbständigkeit oder der Fähigkeiten auch nach alter Rechtslage zurückzuführen“ ist (PNOG-BE, Begründung S. 171).
+- Ein Pflegegrad, der erst **nach neuem Recht** erreicht wurde (zum Beispiel durch eine Höherstufung 2027), ist nicht geschützt (PNOG-BE, Begründung S. 170).
+- Begründung des Entwurfs: Ein Bestandsschutz auch bei echter Besserung würde die Bemühungen um Prävention und Rehabilitation „konterkarieren“ (PNOG-RefE, S. 236).
 
 ### Beispiele
 
-Eigene Rechenbeispiele auf Grundlage von § 142b Abs. 2 und der Begründung (PNOG-RefE, S. 62 und 236). Die neuen Tabellen stehen auf [[pnog-schwellenwerte]].
+Eigene Rechenbeispiele auf Grundlage von § 142b Abs. 2 und der Begründung. Beispiel D folgt dem Beispiel der Begründung (PNOG-BE, S. 170). Beispiel E zeigt, dass für den Aufstieg die neuen Schwellen gelten. Die neuen Tabellen stehen auf [[pnog-schwellenwerte]].
 
 > [!example] Beispiel A – Schutz greift
 > Frau A. hat seit 2025 Pflegegrad 2 mit 28,75 Punkten. Wiederholungsbegutachtung im Mai 2027, Zustand unverändert.
 > Nach neuem Recht: 28,75 Punkte liegen unter 30, das wäre Pflegegrad 1.
 > Parallelrechnung nach altem Recht: 28,75 Punkte, Pflegegrad 2 bestünde fort.
-> Ergebnis nach dem Entwurf: **Pflegegrad 2 bleibt.**
+> Ergebnis: **Pflegegrad 2 bleibt** – auch bei jeder weiteren Begutachtung, solange sich der Zustand nicht bessert.
 
 > [!example] Beispiel B – Schutz greift auch bei der neuen Anlage 2
 > Herr B. hat Pflegegrad 2 mit 31,25 Punkten, darunter 8 Einzelpunkte in Modul 4 (heute 20 gewichtete Punkte). Wiederholungsbegutachtung 2027, Zustand unverändert.
@@ -72,57 +81,72 @@ Eigene Rechenbeispiele auf Grundlage von § 142b Abs. 2 und der Begründung (PNO
 > [!example] Beispiel C – kein Schutz bei echter Besserung
 > Frau C. hat Pflegegrad 2 mit 30 Punkten. Nach einer Reha ist sie selbständiger. Begutachtung 2027: nach altem Recht 20 Punkte.
 > Parallelrechnung nach altem Recht: Pflegegrad 1.
-> Ergebnis: **Herabstufung möglich.** Der Verlust wäre auch nach altem Recht eingetreten (PNOG-RefE, S. 236).
+> Ergebnis: **Herabstufung möglich.** Der Verlust wäre auch nach altem Recht eingetreten.
+
+> [!example] Beispiel D – Höherstufung, dann Wiederholungsbegutachtung
+> Herr D. hat seit 2024 Pflegegrad 3 nach altem Recht. Höherstufungsantrag 2027: Pflegegrad 4 nach neuem Recht. 2029 Wiederholungsbegutachtung.
+> Pflegegrad 4 ist nicht geschützt; er wurde nach neuem Recht erreicht.
+> Pflegegrad 3 bleibt aber geschützt: Unter Pflegegrad 3 kann Herr D. nur fallen, wenn das auch nach altem Recht so wäre (PNOG-BE, Begründung S. 170).
+
+> [!example] Beispiel E – Höherstufung 2027: neue Schwellen für den Aufstieg
+> Herr E. hat seit 2026 Pflegegrad 2 nach altem Recht mit 27,5 Punkten. Er stellt **2027** einen Höherstufungsantrag. Für den Antrag gilt neues Recht (§ 142b Abs. 1).
+> - **Ergebnis wieder 27,5 Punkte:** Nach neuem Recht wäre das Pflegegrad 1 (unter 30). Die Parallelrechnung nach altem Recht ergibt Pflegegrad 2. Er **behält Pflegegrad 2** (§ 142b Abs. 2).
+> - **Ergebnis 47,5 Punkte:** Nach altem Recht wäre das Pflegegrad 3, nach neuem Recht Pflegegrad 2 (unter 50). Er **bleibt bei Pflegegrad 2**. Der Bestandsschutz sichert nur den alten Pflegegrad nach unten ab, er überträgt nicht die alten Schwellen auf den Aufstieg (PNOG-BE, Begründung S. 170).
+> - **Ergebnis 50 Punkte:** Pflegegrad 3 nach neuem Recht. Dieser neue Pflegegrad 3 ist selbst nicht geschützt; geschützt bleibt Pflegegrad 2.
+> - Zusätzlich zählt ab 2027 die neue Anlage 2. Derselbe Zustand kann dann weniger gewichtete Punkte ergeben als nach altem Recht ([[pnog-schwellenwerte]]).
+> - Hätte Herr E. den Antrag **bis 31.12.2026** gestellt, gälte altes Recht: Dann reichen 47,5 Punkte für Pflegegrad 3 (§ 142b Abs. 1).
 
 ## Fristen im Übergang (§ 142b Abs. 3)
 
 | Punkt | Regelung | Fundstelle |
 |---|---|---|
-| Regel | Die 25-Arbeitstage-Frist nach § 18c Abs. 1 Satz 1 ist vom **1. Januar 2027 bis 30. April 2027 unbeachtlich**. | § 142b Abs. 3 Satz 1, S. 62 |
-| Ausnahme | Bei **besonders dringlichem Entscheidungsbedarf** bleibt es bei 25 Arbeitstagen. | § 142b Abs. 3 Satz 2, S. 62 |
-| Wer legt „dringlich“ fest? | Der Spitzenverband Bund der Pflegekassen, bundesweit einheitlich, laut Begründung unter Beteiligung des Medizinischen Dienstes Bund. | § 142b Abs. 3 Satz 3, S. 62; Begründung S. 237 |
-| Mögliche Kriterien | Erstanträge mit Antrag auf ambulante Sachleistungen; schnell verschlechternder Krankheitsverlauf; nicht sichergestellte Pflege; Begutachtungen von Kindern. | Begründung S. 237 (als Beispiele genannt) |
-| Verkürzte Fristen | „Antragssituationen, für die eine verkürzte Frist gilt, bleiben hiervon unberührt.“ Gemeint sind die Eilfälle (5 und 10 Arbeitstage, § 18a Abs. 5 und 6). | Begründung S. 237 |
-| Grund | Erhöhtes Begutachtungsaufkommen durch „Vorzieheffekte“ erwartet. | Begründung S. 236 |
+| Regel | Die 25-Arbeitstage-Frist nach § 18c Abs. 1 Satz 1 ist vom **1. Januar 2027 bis 30. April 2027 unbeachtlich**. | § 142b Abs. 3 Satz 1 (PNOG-BE, S. 109) |
+| Auch alte Anträge | Gilt auch für Anträge von 2026, deren Frist am 1. Januar 2027 noch nicht abgelaufen ist. | Begründung PNOG-BE, S. 171 |
+| Ausnahme | Bei **besonders dringlichem Entscheidungsbedarf** bleibt es bei 25 Arbeitstagen. | § 142b Abs. 3 Satz 2 |
+| Wer legt „dringlich“ fest? | Der Spitzenverband Bund der Pflegekassen, bundesweit einheitlich, laut Begründung des Entwurfs unter Beteiligung des Medizinischen Dienstes Bund. | § 142b Abs. 3 Satz 3; RefE Begründung S. 237 |
+| Mögliche Kriterien | Erstanträge mit Antrag auf ambulante Sachleistungen; schnell verschlechternder Krankheitsverlauf; nicht sichergestellte Pflege; Begutachtungen von Kindern. | RefE Begründung S. 237 (als Beispiele genannt) |
+| Zusatzzahlung (70 Euro je Woche) | War die Frist **schon vor dem 1. Januar 2027** überschritten, läuft die Zusatzzahlung nach § 18c Abs. 5 auch in den vier Monaten weiter, solange die Kasse die Verzögerung zu vertreten hat. | § 142b Abs. 3 Satz 5 neu; Begründung PNOG-BE, S. 171 |
+| Verkürzte Fristen | „Antragssituationen, für die eine verkürzte Frist gilt, bleiben hiervon unberührt.“ Gemeint sind die Eilfälle (5 und 10 Arbeitstage, § 18a Abs. 5 und 6). | RefE Begründung S. 237 |
+| Grund | Erhöhtes Begutachtungsaufkommen durch „Vorzieheffekte“ erwartet. | RefE Begründung S. 236 |
 
 Geltendes Recht zu den Fristen: [[sgb-xi-18c]], [[fristen]].
 
-## Weitere Übergangs- und Besitzstandsregeln im Entwurf
+## Weitere Übergangs- und Besitzstandsregeln
 
-| Thema | Regelung | Fundstelle |
+| Thema | Regelung (Ausschussfassung) | Fundstelle |
 |---|---|---|
-| Neuer Gutachtenabschnitt (§ 18b Abs. 1 Satz 1 Nr. 3) | Erst bei Anträgen ab **1. Januar 2029** Pflicht (neuer § 142c). Grund: Zeit für Richtlinien und Schulungen. | Art. 1 Nr. 86, S. 62; Begründung S. 237 |
-| Pflegeberatung nach §§ 7a, 7b | Alte Fassung gilt bis einschließlich **31. Dezember 2028** weiter, ebenso die Pflegeberatungs-Richtlinien. | § 144 Abs. 4 neu; Art. 1 Nr. 87, S. 62 |
-| Pflegegrad 1 im Heim: Zuschuss nach § 43 Abs. 3 (laut Begründung 131 Euro monatlich) | Entfällt für Neufälle. Wer ihn 2026 bezogen hat, behält ihn (Besitzstandsschutz). | § 144 Abs. 7 neu; Art. 1 Nr. 87, S. 62–63; Begründung S. 237 |
-| Pflegegrad 1 und § 146a | Für Personen mit Pflegegrad 1, deren Anspruch 2026 auf die Höhe des Betrags nach § 43 Abs. 3 begrenzt war, gilt die alte Fassung weiter. | § 146a Abs. 3 neu; Art. 1 Nr. 88, S. 63 |
-| Überschrift des Abschnitts | Der Abschnitt mit §§ 140 ff. heißt künftig zusätzlich „sowie weitere Übergangsregelungen im Begutachtungsverfahren“. | Art. 1 Nr. 85, S. 61 |
-| Personal in Pflegeheimen | Wegen des Bestandsschutzes erwartet der Entwurf Änderungen der Pflegegradverteilung in Heimen „nur schrittweise und auf langfristige Sicht“. | Begründung S. 231 |
-
-**Aus dem Einigungspapier vom 03.12.2026 (nicht amtlich):** Pflegebedürftige mit Pflegegrad 1, die 2026 Anspruch auf den Entlastungsbetrag nach § 45b hatten, sollen ihn bis einschließlich 30.06.2028 behalten (PNOG-Einigung, Nr. 3, S. 2). Das betrifft Leistungen, nicht die Einstufung. Siehe [[pnog-einigung-2026-12-03]].
+| Neuer Gutachtenabschnitt (§ 18b Abs. 1 Satz 1 Nr. 3) | Pflicht erst bei Anträgen ab **1. Juli 2028** (Entwurf: 1. Januar 2029). Grund: Die Pflegebegleitung startet früher. | § 142c (PNOG-BE, S. 109); Begründung S. 171 |
+| Pflegeberatung nach §§ 7a, 7b | Alte Fassung gilt bis einschließlich **30. Juni 2028** weiter (Entwurf: 31. Dezember 2028), ebenso die Pflegeberatungs-Richtlinien. | § 144 Abs. 4 (PNOG-BE, S. 109–110) |
+| Pflegegrad 1 im Heim: Zuschuss nach § 43 Abs. 3 | Entfällt für Neufälle. Wer ihn 2026 bezogen hat, behält ihn. | § 144 Abs. 7 (PNOG-BE, S. 110) |
+| Pflegegrad 1: Entlastungsbetrag | Der Entlastungsbetrag gilt ab 2027 nur für Pflegegrad 2 bis 5. Wer am 31.12.2026 schon Pflegegrad 1 hatte, kann ihn **bis 30. Juni 2028** weiter nutzen – zweckgebunden für Leistungen nach § 45b Abs. 1 Satz 3, zusätzlich für Leistungen ambulanter Pflegedienste im Bereich der Selbstversorgung. | § 144 Abs. 8 neu (PNOG-BE, S. 110); Begründung S. 171 und S. 167 |
+| Pflegegrad 1 und § 146a | Für Personen mit Pflegegrad 1, deren Anspruch 2026 auf die Höhe des Betrags nach § 43 Abs. 3 begrenzt war, gilt die alte Fassung weiter. | § 146a Abs. 3 (PNOG-BE, S. 110, unverändert) |
+| Personal in Pflegeheimen | Wegen des Bestandsschutzes erwartet der Entwurf Änderungen der Pflegegradverteilung in Heimen „nur schrittweise und auf langfristige Sicht“. | RefE Begründung S. 231 |
 
 ## Offene Fragen
 
-> [!warning] Offen – im Entwurf nicht ausdrücklich geregelt
-> 1. **Widerspruch.** Der Entwurf nennt Widersprüche in § 142b nicht. Schlussfolgerung aus Abs. 1: Für einen Widerspruch gegen den Bescheid über einen Antrag, der bis 31.12.2026 gestellt wurde, bleibt das alte Recht maßgeblich, weil es auf den Zeitpunkt der Antragstellung ankommt. Das steht so nicht im Entwurf.
-> 2. **Höherstufung.** Erreicht jemand 2027 mit einem Höherstufungsantrag zum Beispiel 48,75 Punkte, wäre das nach altem Recht Pflegegrad 3, nach neuem Recht Pflegegrad 2. Nach dem Wortlaut von Abs. 1 gilt neues Recht; Abs. 2 schützt nur den **bestehenden** Pflegegrad. Die Begründung behandelt diesen Fall nicht eigens.
-> 3. **Dauer des Schutzes.** Der Pflegegrad bleibt „bis zur Vornahme einer Neubegutachtung und der nachfolgenden Einstufung“ bestehen. Ob die Parallelrechnung auch bei der zweiten und dritten Begutachtung nach 2027 gilt, sagt der Wortlaut nicht eindeutig.
-> 4. **Befristete Pflegegrade,** die 2027 auslaufen: nicht eigens geregelt.
-> 5. **Kassenwechsel** und Wechsel zwischen sozialer und privater Pflegeversicherung: Anders als in § 140 Abs. 3 SGB XI gibt es dazu in § 142b keine Aussage.
-> 6. **Zusatzzahlung von 70 Euro** (§ 18c Abs. 5): Der Entwurf sagt nicht ausdrücklich, ob sie in den vier Monaten entfällt. Sie knüpft an die 25-Tage-Frist an, die „unbeachtlich“ sein soll.
-> 7. **Anträge nach 2027 gestellt, aber Pflegebedürftigkeit schon 2026 eingetreten:** Nach Abs. 1 zählt das Antragsdatum. Eine Sonderregel wie in § 140 Abs. 4 SGB XI gibt es nicht.
-> 8. **Endgültige Fassung.** Ob § 142b unverändert bleibt, ist offen. Das Einigungspapier erwähnt ihn nicht.
+> [!warning] Offen – auch in der Ausschussfassung nicht ausdrücklich geregelt
+> 1. **Widerspruch.** § 142b nennt Widersprüche nicht. Schlussfolgerung aus Abs. 1: Für einen Widerspruch gegen den Bescheid über einen Antrag, der bis 31.12.2026 gestellt wurde, bleibt das alte Recht maßgeblich, weil es auf den Zeitpunkt der Antragstellung ankommt. Das steht so nicht im Text.
+> 2. **Höherstufung knapp über einer alten Schwelle.** Erreicht jemand mit Pflegegrad 2 im Jahr 2027 mit einem Höherstufungsantrag 48,75 Punkte, wäre das nach altem Recht Pflegegrad 3, nach neuem Recht Pflegegrad 2. Es gilt neues Recht (Abs. 1); geschützt ist nur der alte Pflegegrad 2. Eine Höherstufung nach altem Maßstab gibt es also nicht. Das ist eine Schlussfolgerung aus Wortlaut und Begründung (PNOG-BE, S. 170).
+> 3. **Befristete Pflegegrade,** die 2027 auslaufen: nicht eigens geregelt.
+> 4. **Anträge ab 2027, Pflegebedürftigkeit schon 2026 eingetreten:** Nach Abs. 1 zählt das Antragsdatum. Eine Sonderregel wie in § 140 Abs. 4 SGB XI gibt es nicht.
+> 5. **Kassenwechsel mit Lücke:** Der Schutz gilt nur, wenn die neue Mitgliedschaft „unmittelbar im Anschluss“ beginnt. Was bei einer Lücke gilt, sagt der Text nicht.
+> 6. **Dokumentation der Parallelrechnung** im Gutachten: Wie der MD sie ausweist, regelt das Gesetz nicht. Das dürfte in den Begutachtungs-Richtlinien folgen.
 
 ## Für die Beratung
 
-- **Ruhe bei Bestandsfällen.** Der Entwurf will keinen Pflegegrad allein wegen der Reform entziehen (§ 142b Abs. 2).
-- **Antragsdatum sichern.** Nach dem Entwurf entscheidet das Datum der Antragstellung über das anwendbare Recht (§ 142b Abs. 1). Der Antrag sollte nachweisbar bei der Kasse eingehen. Zum Leistungsbeginn: [[sgb-xi-33]].
+- **Ruhe bei Bestandsfällen.** Kein Pflegegrad nach altem Recht geht allein wegen der Reform verloren – auch nicht später (§ 142b Abs. 2).
+- **Höherstufung ist kein Risiko für den alten Pflegegrad.** Der alte Pflegegrad bleibt als Untergrenze geschützt. Nur der neu erreichte höhere Pflegegrad ist nicht geschützt.
+- **Für den Aufstieg gelten ab 2027 die neuen Schwellen.** Wer 2027 eine Höherstufung beantragt, braucht für Pflegegrad 3 mindestens 50 Punkte, auch wenn der alte Pflegegrad geschützt ist (Beispiel E). Ein Höherstufungsantrag bis 31.12.2026 läuft noch nach altem Recht.
+- **Bei Kassenwechsel** darauf achten, dass die neue Mitgliedschaft lückenlos anschließt, und den alten Bescheid aufbewahren.
+- **Antragsdatum sichern.** Für einen Antrag gilt das Recht am Tag der Antragstellung (§ 142b Abs. 1). Der Antrag sollte nachweisbar bei der Kasse eingehen. Zum Leistungsbeginn: [[sgb-xi-33]].
 - **Kein Antrag „ins Blaue“.** Auch nach altem Recht muss Pflegebedürftigkeit auf Dauer vorliegen ([[sgb-xi-14]]).
-- **Nach der Reform im Gutachten nach der Parallelrechnung suchen.** Bei einer Wiederholungsbegutachtung sollte erkennbar sein, was nach altem Recht herausgekommen wäre. Wie das dokumentiert wird, ist noch nicht geregelt.
+- **Im Gutachten nach der Parallelrechnung suchen.** Bei einer Begutachtung nach 2027 sollte erkennbar sein, was nach altem Recht herausgekommen wäre.
 - **Längere Wartezeiten Anfang 2027 einplanen** und dringende Fälle ausdrücklich als dringend begründen (§ 142b Abs. 3).
-- Vergleich mit der Überleitung 2017: [[sgb-xi-140]]. Damals wurde ohne Begutachtung übergeleitet und der Pflegegrad dauerhaft geschützt.
+- Vergleich mit der Überleitung 2017: [[sgb-xi-140]]. Auch damals wurde der Pflegegrad dauerhaft geschützt.
 
 ## Verwandte Seiten
 
+- [[pnog-beschlussempfehlung-2026-12-09]] – was der Ausschuss gegenüber dem Entwurf geändert hat
 - [[pnog-schwellenwerte]] – die neuen Werte
 - [[pnog-uebersicht]], [[pnog-paragrafen-synopse]], [[pnog-einigung-2026-12-03]]
 - [[sgb-xi-15]], [[sgb-xi-18c]], [[sgb-xi-18d]], [[sgb-xi-33]], [[sgb-xi-140]]
@@ -131,6 +155,7 @@ Geltendes Recht zu den Fristen: [[sgb-xi-18c]], [[fristen]].
 
 ## Quellen
 
-- [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf): Art. 1 Nr. 85–88 (S. 61–63), Art. 11 (S. 72), Begründung zu § 113c (S. 231), zu §§ 142b, 142c, 144 (S. 236–237)
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung S. 11; Art. 1 Nr. 85–87 (S. 108–110); Art. 15 (S. 143–144); Bericht, Begründung zu §§ 45b, 142b, 142c, 144 (S. 167, 170–171)
+- [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf): Art. 1 Nr. 85–88 (S. 61–63), Begründung zu § 113c (S. 231), zu §§ 142b, 142c, 144 (S. 236–237)
 - [PNOG-Einigung](../../raw/pnog/aenderungen_referentenentwurf_vorl.pdf), Nr. 3 (S. 2)
 - [§ 18c SGB XI](../../raw/sgb_xi/sgb_xi_par_18c.md), [§ 140 SGB XI](../../raw/sgb_xi/sgb_xi_par_140.md), Abruf 07.12.2026

@@ -2,8 +2,8 @@
 typ: recht
 titel: § 33 SGB XI – Leistungsvoraussetzungen
 kurz: Leistungen gibt es nur auf Antrag und ab dem Antragsmonat. § 33 regelt auch Befristung und Vorversicherungszeit. Das PNOG will Befristungen erleichtern.
-stand: 2026-12-07
-quellen: [raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/sgb_xi/sgb_xi_par_33.md, raw/pnog/referententwurf_alt.pdf]
 tags: [recht, sgb-xi, antrag, leistungsbeginn, befristung, vorversicherungszeit, pnog]
 pnog: ja
 ---
@@ -54,10 +54,10 @@ Ohne Antrag gibt es keine Leistung. Leistungen beginnen frühestens im Monat des
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist noch nicht beschlossen. Bis zur Verkündung kann sich der Text ändern.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Der Bundestag hat es am 11.12.2026 in der vom Gesundheitsausschuss empfohlenen Fassung beschlossen (Angabe des Projekts; Fassung: [[pnog-beschlussempfehlung-2026-12-09]]). Bundesrat und Verkündung stehen aus. Bis zur Verkündung im Bundesgesetzblatt gilt das geltende Recht.
 
-Fundstelle: Artikel 1 Nummer 26 (PNOG-RefE, S. 38). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72).
+Fundstelle: Artikel 1 Nummer 26 (PNOG-RefE, S. 38). Geplantes Inkrafttreten: 1. Januar 2027 (PNOG-RefE, Art. 11 Abs. 1, S. 72; Ausschussfassung unverändert: Art. 15 Abs. 1, PNOG-BE, S. 143).
 
 | Stelle | Geltende Fassung | Geplante Fassung |
 |---|---|---|
@@ -88,5 +88,6 @@ Die Änderung gehört zusammen mit der strengeren Dauer-Prognose in [[sgb-xi-14]
 
 ## Quellen
 
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, Art. 15 (S. 143–144)
 - [§ 33 SGB XI](../../raw/sgb_xi/sgb_xi_par_33.md), Abruf 07.12.2026
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), Art. 1 Nr. 26 (S. 38), Begründung (S. 200)

@@ -2,7 +2,7 @@
 typ: quelle
 titel: Quelle – Entwurf des Pflegeneuordnungsgesetzes (PNOG-RefE)
 kurz: Steckbrief des 249-seitigen PNOG-Entwurfs mit Stand 30.09.2026: Aufbau, Fundstellen der begutachtungsrelevanten Änderungen, Verlässlichkeit und Auffälligkeiten.
-stand: 2026-12-07
+stand: 2026-12-11
 quellen: [raw/pnog/referententwurf_alt.pdf]
 tags: [quelle, pnog, gesetzentwurf, reform, schwellenwerte]
 pnog: ja
@@ -10,8 +10,8 @@ pnog: ja
 
 # Quelle – Entwurf des Pflegeneuordnungsgesetzes (PNOG-RefE)
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Stand 07.12.2026: Das PNOG ist nicht beschlossen. Diese Quelle ist ein Entwurf. Sie zeigt, was geplant ist, nicht was gilt.
+> [!warning] PNOG: noch nicht in Kraft
+> Stand 11.12.2026: Das PNOG ist noch nicht in Kraft. Diese Quelle ist ein Entwurf. Sie zeigt, was geplant war, nicht was gilt. Jünger und maßgeblich ist die Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026 ([[quelle-pnog-beschlussempfehlung]]). Die Spalte „Entwurf“ dort ist der Regierungsentwurf (Drucksachen 21/8869 und 21/9361); sie stimmt in allen begutachtungsrelevanten Punkten mit dieser Datei überein. Was sich zwischen Referenten- und Regierungsentwurf sonst geändert hat, lässt sich mit den vorliegenden Dateien nicht prüfen.
 
 ## Kurz gesagt
 

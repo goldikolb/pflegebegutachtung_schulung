@@ -2,8 +2,8 @@
 typ: konzept
 titel: Wiederholungsbegutachtung
 kurz: Erneute Begutachtung ohne Antrag der versicherten Person – wann sie zulässig ist, wie F 9 (Prognose) sie vorbereitet und wann sie entfällt.
-stand: 2026-12-07
-quellen: [raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
+stand: 2026-12-11
+quellen: [raw/pnog/beschlussfassung_pnog_111226.pdf, raw/bri/BRi_pflegebegutachtung_1026.pdf, raw/sgb_xi/sgb_xi_par_18a.md, raw/sgb_xi/sgb_xi_par_33.md, raw/sgb_xi/sgb_xi_par_142.md, raw/sgb_xi/sgb_xi_par_142a.md, raw/pnog/referententwurf_alt.pdf]
 tags: [antragsarten, wiederholungsbegutachtung, prognose, f9, befristung]
 pnog: ja
 ---
@@ -127,12 +127,12 @@ Für Personen, die nach § 140 SGB XI von einer Pflegestufe in einen Pflegegrad 
 
 ## Änderung durch das PNOG
 
-> [!warning] Entwurf, noch nicht verabschiedet
-> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht.
+> [!warning] PNOG: noch nicht in Kraft
+> Die folgenden Punkte stammen aus dem Referentenentwurf. Sie sind kein geltendes Recht. Die Fassung des Gesundheitsausschusses vom 09.12.2026 übernimmt sie; Abweichungen sind vermerkt ([[pnog-beschlussempfehlung-2026-12-09]]).
 
 - **Wiederholung auf Veranlassung der Pflegeeinrichtung.** Die Richtlinien sollen regeln, wann die Pflegekasse nach erfolgreichen aktivierenden oder rehabilitativen Maßnahmen eine Wiederholung der Begutachtung auch auf Veranlassung der Pflegeeinrichtung beauftragt (PNOG-RefE, S. 33, § 18 Abs. 1a neu). Die Begründung bezieht das auf die Fälle des § 87a Abs. 4 SGB XI (PNOG-RefE, S. 194).
 - **Maßgeblicher Tag.** Bei Wiederholungsbegutachtungen soll der Tag der Begutachtung bestimmen, welches Recht gilt – weil es keinen neuen Antrag gibt (PNOG-RefE, S. 62, § 142b Abs. 1; S. 236).
-- **Bestandsschutz.** Der Pflegegrad soll nicht allein wegen der neuen Schwellenwerte verloren gehen. Ein Verlust wegen wiedererlangter Selbständigkeit, zu dem es auch nach altem Recht gekommen wäre, bleibt möglich (PNOG-RefE, S. 62, § 142b Abs. 2; S. 236).
+- **Bestandsschutz.** Der Pflegegrad soll nicht allein wegen der neuen Schwellenwerte verloren gehen. Ein Verlust wegen wiedererlangter Selbständigkeit, zu dem es auch nach altem Recht gekommen wäre, bleibt möglich (PNOG-RefE, S. 62, § 142b Abs. 2; S. 236). **Ausschussfassung:** Der Schutz gilt auch für „künftige weitere Einstufungen“, ist zeitlich nicht begrenzt und bleibt auch nach einer Höherstufung und beim Kassenwechsel bestehen (PNOG-BE, S. 108–109; Begründung S. 170–171). Nach einer Höherstufung ist nur der **alte** Pflegegrad geschützt, nicht der neu erreichte höhere (PNOG-BE, Begründung S. 170).
 
 Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-uebersicht]].
 
@@ -148,3 +148,4 @@ Mehr: [[pnog-uebergang-und-bestandsschutz]], [[pnog-uebersicht]].
 - [BRi 2026](../../raw/bri/BRi_pflegebegutachtung_1026.pdf), S. 22 (Kapitel 3.1), S. 30–31 (Kapitel 3.2.6, 3.2.7), S. 44, S. 46, S. 98, S. 143 (Kapitel 5.14, F 9), S. 221–224, S. 226.
 - SGB XI: [§ 18a](../../raw/sgb_xi/sgb_xi_par_18a.md) Abs. 2, [§ 33](../../raw/sgb_xi/sgb_xi_par_33.md) Abs. 1, [§ 142](../../raw/sgb_xi/sgb_xi_par_142.md), [§ 142a](../../raw/sgb_xi/sgb_xi_par_142a.md).
 - [PNOG-RefE](../../raw/pnog/referententwurf_alt.pdf), S. 33, 62, 194, 236.
+- [PNOG-BE](../../raw/pnog/beschlussfassung_pnog_111226.pdf): Beschlussempfehlung des Gesundheitsausschusses vom 09.12.2026, S. 58, 108–109; Begründung S. 170–171
